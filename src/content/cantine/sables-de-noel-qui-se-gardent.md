@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["recette", "biscuit", "noel", "conservation", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/sables-de-noel-qui-se-gardent.jpg"
-image_alt: "Illustration rétro d'une cuisine en décembre : sablés en étoile qui refroidissent sur une grille, boîte à biscuits en fer ouverte, rouleau à pâtisserie et couronne de l'Avent allumée à la fenêtre"
+image_alt: "Illustration rétro : sablés en étoile sur une grille, boîte à biscuits en fer ouverte, rouleau à pâtisserie et bougie allumée près d'un brin de sapin"
 temps_prep: "30 min (+ 1 h de repos au frais)"
 temps_cuisson: "2 plaques de 10 à 12 min"
 personnes: 8
