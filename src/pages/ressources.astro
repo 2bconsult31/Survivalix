@@ -8,9 +8,9 @@ const termes = [
   { mot: "EDC (Every Day Carry)", categorie: "materiel", def: "Ce que tu portes sur toi au quotidien : couteau, lampe, briquet, batterie externe. Pas besoin d'en faire trop — ton téléphone chargé est déjà un EDC redoutable." },
   { mot: "PSC1", categorie: "acronymes", def: "Prévention et Secours Civiques de niveau 1, rebaptisée « Premiers Secours Citoyen » (PSC) en 2024. La formation de base aux premiers secours en France : environ une journée, accessible dès 10 ans.", lien: "/manuel/premiers-secours-gestes-qui-sauvent", lienTexte: "Voir notre guide premiers secours" },
   { mot: "PLS", categorie: "acronymes", def: "Position Latérale de Sécurité. La position à adopter pour une personne inconsciente qui respire, afin d'éviter qu'elle s'étouffe." },
-  { mot: "Prepper / Prepping", categorie: "concepts", def: "De l'anglais \"to prepare\". Désigne une personne qui se prépare de manière réfléchie aux imprévus — sans forcément se revendiquer \"survivaliste\"." },
+  { mot: "Prepper / Prepping", categorie: "concepts", def: "De l'anglais \"to prepare\". Désigne une personne qui se prépare de manière réfléchie aux imprévus — sans forcément se revendiquer \"survivaliste\".", lien: "/manuel/prepping-par-ou-commencer", lienTexte: "Prepping : par où commencer" },
   { mot: "Résilience", categorie: "concepts", def: "La capacité à encaisser un coup dur et à revenir à un état stable rapidement. Le mot le plus utilisé (et parfois le plus galvaudé) du milieu." },
-  { mot: "SHTF", categorie: "acronymes", def: "\"Shit Hits The Fan\" — l'expression un peu vulgaire mais universelle pour désigner le moment où tout part en vrille en même temps." },
+  { mot: "SHTF", categorie: "acronymes", def: "Acronyme anglais familier (on te laisse deviner le mot du milieu) qui désigne le moment où tout part en vrille en même temps." },
   { mot: "WROL", categorie: "acronymes", def: "\"Without Rule of Law\". Situation théorique d'effondrement des institutions. Concept surtout américain, très rarement pertinent en contexte français." },
   { mot: "Off the grid", categorie: "concepts", def: "Vivre déconnecté des réseaux publics (électricité, eau, internet). Un mode de vie choisi par certains, pas un objectif nécessaire pour être bien préparé." },
   { mot: "Ferrocérium", categorie: "materiel", def: "L'alliage utilisé dans les allume-feux à étincelles. Apprécié pour sa robustesse quand l'humidité s'en mêle, là où une boîte d'allumettes rend vite les armes." },
@@ -34,6 +34,7 @@ const termes = [
   <div class="lexique-header">
     <h1>Le Lexique</h1>
     <p class="lexique-desc">Tous les mots bizarres que tu vas croiser en lisant sur la survie et le prepping — expliqués sans jargon, sans te faire sentir idiot de ne pas déjà les connaître.</p>
+    <p class="lexique-desc">Tu débutes et tu te demandes quel équipement acheter ? Commence par notre guide <a href="/manuel/prepping-par-ou-commencer">prepping : par où commencer sans excès</a>, puis suis la <a href="/manuel/liste-courses-prepper-debutant">liste de courses du prepper débutant</a>, qui étale les achats sur cinq semaines. Le détail du matériel à réunir est dans le <a href="/manuel/kit-urgence-72h">kit d'urgence 72 h</a>.</p>
   </div>
 
   <div class="lexique-controls">
@@ -155,6 +156,9 @@ const termes = [
     margin: 0 auto;
     line-height: 1.7;
   }
+
+  .lexique-desc + .lexique-desc { margin-top: 1rem; opacity: 0.9; }
+  .lexique-desc a { color: #F5A623; text-decoration: underline; text-underline-offset: 2px; }
 
   .lexique-controls {
     max-width: 900px;
