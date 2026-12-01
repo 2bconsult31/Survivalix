@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["recette", "sans-cuisson", "vegetarien", "energie", "kit-72h", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/barres-energetiques-sans-cuisson.jpg"
-image_alt: "Barres énergétiques maison aux dattes, flocons d'avoine et amandes, coupées sur une planche avec un bocal de fruits secs"
+image_alt: "Illustration rétro d'une cuisine le soir : des mains tassent une pâte de dattes et d'avoine dans un plat, à côté d'un mini hachoir, de bocaux de fruits secs, de barres découpées et d'un sac à dos"
 temps_prep: "20 min"
 temps_cuisson: "Aucune (1 h de repos au frais)"
 personnes: 12
@@ -99,7 +99,7 @@ Et si quelqu'un à la maison est allergique, cette recette concentre plusieurs d
 
 Une barre maison n'a pas de date imprimée, contrairement aux ingrédients que tu as achetés. Les flocons, les dattes et les fruits secs portent une date de durabilité minimale (« à consommer de préférence avant »), qui renseigne sur la qualité et pas sur la sécurité, selon la DGCCRF. Une fois mélangés et humidifiés par la pâte de dattes, ils ne suivent plus cette date.
 
-La règle simple : réfrigérateur, dans une [boîte hermétique](https://www.amazon.fr/s?k=boite+hermetique+alimentaire&tag=survivalix31-21), et une consommation dans les jours qui suivent. Pour une réserve, le congélateur est la bonne option : emballe chaque barre, mets-les dans une boîte, sors-en une la veille. Les fruits à coque contiennent des graisses qui finissent par rancir : une odeur de vieille huile ou un goût âcre, et la barre part à la poubelle.
+La règle simple : réfrigérateur, dans une boîte hermétique, et une consommation dans les jours qui suivent. Pour une réserve, le congélateur est la bonne option : emballe chaque barre, mets-les dans une boîte, sors-en une la veille. Les fruits à coque contiennent des graisses qui finissent par rancir : une odeur de vieille huile ou un goût âcre, et la barre part à la poubelle.
 
 Pour un [kit d'urgence 72 h](/manuel/kit-urgence-72h) qu'on ne touche pas pendant des mois, ces barres ne remplacent pas les produits du commerce scellés, qui portent une date fixée par le fabricant. Elles sont faites pour la rotation : tu en prépares une fournée, tu la manges dans la semaine (randonnée, goûter, journée chargée), tu recommences. Et le jour d'une coupure de courant, celles du congélateur se décongèlent sans rien allumer.
 

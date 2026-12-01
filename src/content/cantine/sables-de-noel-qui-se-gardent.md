@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["recette", "biscuit", "noel", "conservation", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/sables-de-noel-qui-se-gardent.jpg"
-image_alt: "Sablés de Noël en forme d'étoile à la cannelle rangés dans une boîte en fer ancienne, sur une table de cuisine"
+image_alt: "Illustration rétro d'une cuisine en décembre : sablés en étoile qui refroidissent sur une grille, boîte à biscuits en fer ouverte, rouleau à pâtisserie et couronne de l'Avent allumée à la fenêtre"
 temps_prep: "30 min (+ 1 h de repos au frais)"
 temps_cuisson: "2 plaques de 10 à 12 min"
 personnes: 8
@@ -73,9 +73,9 @@ C'est la même logique que le [hardtack](/cantine/hardtack-survie), le biscuit d
 
 **Le repos.** Aplatis la boule en disque, emballe-la et laisse-la une heure au réfrigérateur. Une pâte froide s'étale sans coller et garde la forme des étoiles à la cuisson.
 
-Pendant ce temps, résiste à l'envie de goûter la pâte crue. La FDA, l'autorité sanitaire américaine, déconseille de manger toute pâte crue : la farine n'est pas traitée contre les bactéries avant la cuisson, et l'œuf cru peut porter des salmonelles. Seule la cuisson règle le problème.
+Pendant ce temps, résiste à l'envie de goûter la pâte crue. L'ANSES recommande d'éviter les préparations crues à base de farine, comme la pâte à cookies : la farine peut porter des bactéries E. coli dangereuses, et l'œuf cru des salmonelles. Seule la cuisson règle le problème.
 
-**L'étalage.** Préchauffe le four à 180 °C. Étale la pâte sur 4 mm d'épaisseur entre deux feuilles de papier cuisson, avec un [rouleau à pâtisserie](https://www.amazon.fr/s?k=rouleau+a+patisserie&tag=survivalix31-21). Découpe à l'[emporte-pièce](https://www.amazon.fr/s?k=emporte+piece+noel&tag=survivalix31-21), rassemble les chutes, étale à nouveau. Dépose les sablés sur une plaque chemisée et, si tu veux qu'ils brillent, badigeonne-les de jaune d'œuf battu avec une goutte d'eau.
+**L'étalage.** Préchauffe le four à 180 °C. Étale la pâte sur 4 mm d'épaisseur entre deux feuilles de papier cuisson, au rouleau. Découpe à l'emporte-pièce, rassemble les chutes, étale à nouveau. Dépose les sablés sur une plaque chemisée et, si tu veux qu'ils brillent, badigeonne-les de jaune d'œuf battu avec une goutte d'eau.
 
 **La cuisson.** 10 à 12 minutes, une plaque à la fois. Les bords doivent être juste blonds : le centre paraît encore pâle et durcit en refroidissant. Un sablé trop cuit devient amer, un sablé pas assez cuit reste mou à cœur et se garde mal.
 
@@ -95,10 +95,10 @@ Range les boîtes au frais et au sec, loin du four et du radiateur. Ouvre-les le
 
 Les sablés de Noël se donnent, c'est le principe. Deux réflexes rendent le cadeau plus sûr. Colle une étiquette avec la date de cuisson, pour que la personne sache depuis quand ils attendent. Et liste les ingrédients : cette recette contient du gluten, du lait (le beurre) et des œufs, trois des allergènes que la réglementation européenne impose de signaler sur les produits emballés. Pour un voisin allergique, l'information compte plus que le joli ruban.
 
-Si tu veux une réserve qui dure vraiment, sans surveillance, le biscuit de Noël reste un plaisir de saison. Pour le placard de crise, mieux vaut des produits du commerce avec une date de durabilité minimale, ou des recettes taillées pour ça comme le [bannock](/cantine/bannock-survie) à cuire à la poêle. Et pour remplir ce placard sans te ruiner, notre [liste de courses pour débuter](/manuel/liste-courses-prepper-debutant) donne l'ordre des achats.
+Le sablé de Noël reste un plaisir de saison. Pour une réserve qui tient des mois sans surveillance, mieux vaut des produits du commerce avec une date de durabilité minimale, le [hardtack](/cantine/hardtack-survie) qui a été conçu pour ça, ou le [bannock](/cantine/bannock-survie), dont les ingrédients secs attendent au placard et qui se cuit à la poêle le jour venu. Et pour remplir ce placard sans te ruiner, notre [liste de courses pour débuter](/manuel/liste-courses-prepper-debutant) donne l'ordre des achats.
 
 Ce week-end, fais une fournée, garde trois sablés à part dans un petit bocal et goûte-en un chaque semaine jusqu'à Noël : tu sauras exactement combien de temps ta cuisine et ta boîte les gardent croquants.
 
-*Sources : Ville de Strasbourg, site « Strasbourg Capitale de Noël » (recettes de Noël, bredele) ; gouvernement du Manitoba, Agriculture, « Water Content and Water Activity: Two Factors That Affect Food Safety » ; FDA (« Handling Flour Safely: What You Need to Know ») ; sante.fr (« Allergènes alimentaires », règlement européen INCO n° 1169/2011).*
+*Sources : Ville de Strasbourg, site « Strasbourg Capitale de Noël » (recettes de Noël, bredele) ; gouvernement du Manitoba, Agriculture, « Water Content and Water Activity: Two Factors That Affect Food Safety » ; ANSES (« Que sont les Escherichia coli entérohémorragiques (EHEC) et comment s'en prémunir ? ») ; sante.fr (« Allergènes alimentaires », règlement européen INCO n° 1169/2011).*
 
 *Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

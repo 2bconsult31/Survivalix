@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["prepping", "debuter", "kit-72h", "preparation", "manuel"]
 rubrique: "manuel"
 image: "/images/manuel/prepping-par-ou-commencer.jpg"
-image_alt: "Illustration rétro d'un placard d'entrée d'appartement bien rangé : sac à dos, packs d'eau, radio, lampe frontale et classeur de documents"
+image_alt: "Illustration rétro d'une entrée d'appartement : un homme range un placard avec des bouteilles d'eau, des conserves, un sac à dos, une lampe frontale, une radio à manivelle et une trousse de secours"
 ---
 
 Oublie le bunker, la tenue camouflage et les rations militaires pour dix ans. Le prepping, dans sa version utile, ressemble plutôt à un placard bien rangé : de l'eau, de quoi manger sans cuisiner, une radio à piles, une lampe et quelques papiers à portée de main. Le mot vient de l'anglais *to prepare*, se préparer, et il désigne simplement le fait d'anticiper les coups durs avant qu'ils arrivent.
@@ -32,7 +32,7 @@ La plupart des débutants commencent par acheter. C'est le mauvais bout. Un kit 
 
 Dix minutes suffisent. Tape ton adresse sur Géorisques, le site officiel de l'État, pour voir les risques de ta commune : inondation, risque industriel, retrait des argiles, séisme. Notre guide sur les [risques près de chez soi](/manuel/risques-pres-de-chez-soi) t'accompagne pas à pas.
 
-Ensuite, mets-toi d'accord avec ton foyer sur trois questions : qui récupère les enfants, où se retrouver si le téléphone ne passe plus, qui prévenir à l'extérieur. Le [plan familial de mise en sûreté](/manuel/plan-familial-mise-en-surete) fait exactement ça, sur une page à remplir.
+Ensuite, mets-toi d'accord avec ton foyer sur trois questions : qui récupère les enfants une fois l'alerte levée (pendant l'alerte, l'école les garde à l'abri), où se retrouver si le téléphone ne passe plus, qui prévenir à l'extérieur. Le [plan familial de mise en sûreté](/manuel/plan-familial-mise-en-surete) fait exactement ça, sur une page à remplir.
 
 Et si tu veux un seul investissement qui ne coûte rien en stockage, apprends les gestes de premiers secours. Des associations agréées comme la Croix-Rouge française ou la Protection civile proposent des formations grand public ; en attendant, notre page sur les [gestes qui sauvent](/manuel/premiers-secours-gestes-qui-sauvent) pose les bases.
 
@@ -42,7 +42,7 @@ C'est le cœur du sujet, et c'est la partie qui se fait le plus vite. Tu as déj
 
 Notre [liste complète du kit d'urgence 72 h](/manuel/kit-urgence-72h) détaille chaque poste avec ses sources. Si tu préfères une liste adaptée à ton foyer, le [générateur de kit 72 h](/outils/generateur-kit-72h) la calcule pour toi.
 
-Deux objets reviennent dans toutes les listes officielles et manquent souvent dans les placards : une [radio à piles ou à manivelle](https://www.amazon.fr/s?k=radio+manivelle+dynamo&tag=survivalix31-21), pour suivre les consignes quand Internet tombe, et une [lampe frontale](https://www.amazon.fr/s?k=lampe+frontale+led&tag=survivalix31-21), qui laisse les deux mains libres dans un escalier sans lumière.
+Deux objets reviennent dans les listes officielles et manquent souvent dans les placards : une [radio à piles ou à manivelle](https://www.amazon.fr/s?k=radio+manivelle+dynamo&tag=survivalix31-21), pour suivre les consignes quand Internet tombe, et une lampe. Prends-la frontale : elle laisse les deux mains libres dans un escalier sans lumière.
 
 ### Troisième étage : le placard qui tourne
 
