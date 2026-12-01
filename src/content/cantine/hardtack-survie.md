@@ -3,7 +3,7 @@ title: "Hardtack : le biscuit qui a survécu à des siècles de guerres (et il e
 seo_title: "Recette du hardtack, le biscuit de survie des soldats"
 description: "Hardtack, cousin du pain de guerre des poilus : la recette pas à pas de ce biscuit de soldat et de marin à trois ingrédients, qui se garde des années."
 date: 2025-03-01
-updated: 2026-10-30
+updated: 2026-12-01
 tags: ["recette", "biscuit", "conservation", "historique", "survie", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/hardtack-survie.jpg"
@@ -57,6 +57,16 @@ Dès l'époque de l'Armada, en 1588, chaque marin anglais avait droit en théori
 Pendant la Guerre de Sécession, les soldats de l'Union en touchaient généralement neuf ou dix par ration. Ils le surnommaient "tooth dullers" (émousse-dents), "sheet iron" (tôle de fer), ou "worm castles" (châteaux à vers), parce que les infestations d'insectes n'étaient pas rares dans les stocks mal conservés. Les soldats cassaient leur hardtack et le faisaient tremper dans leur café du matin. Les insectes remontaient à la surface, ils les écumaient, et ils mangeaient les biscuits. Dans ses souvenirs de guerre, l'artilleur nordiste John D. Billings assure même que les bestioles ne donnaient pas de goût particulier au café.
 
 On t'a dit que la survie était glamour ? Non. Mais on t'a dit qu'elle fonctionnait.
+
+## Biscuit de survie, biscuit de soldat, pain de guerre : de quoi parle-t-on ?
+
+Ces trois expressions arrivent souvent ensemble dans les recherches, sans désigner exactement la même chose.
+
+**Biscuit de soldat** et **biscuit de survie** sont les noms français les plus proches du hardtack : un biscuit sec, sans matière grasse, cuit pour durer, qu'on distribuait aux marins et aux soldats quand le pain frais ne pouvait pas suivre.
+
+**Pain de guerre** est plus large. Côté français, pendant la Grande Guerre, l'expression désigne une ration de pain sec qui se garde longtemps : le Musée de l'Armée compte des paquets de pain de guerre parmi les pièces du paquetage des poilus, et un livret de recettes de guerre publié sur Chemins de mémoire, le site du ministère des Armées, raconte qu'on l'écrasait dans la soupe pour le rendre mangeable. Côté allemand, l'Historial de la Grande Guerre de Péronne expose un « pain de guerre » d'un autre genre, le pain K.K., un pain de rationnement vendu en boulangerie à partir de 1915.
+
+Le hardtack est donc un cousin du pain de guerre des poilus : même principe (une pâte très sèche, cuite pour tenir des mois), avec sa propre recette. Celle de cet article est la version des marins britanniques et des soldats américains, à trois ingrédients.
 
 ## Pourquoi le Hardtack est le saint graal du stockage
 
@@ -148,4 +158,4 @@ Pour un stock longue durée sérieux, fabrique plusieurs fournées, laisse refro
 
 **Petite vérification pratique :** un bon Hardtack prêt au stockage longue durée sonne creux quand tu le tapes. S'il sonne sourd ou s'il fléchit légèrement, il n'est pas encore assez sec : remets-le au four 15 minutes de plus.
 
-*Sources : Royal Museums Greenwich (« The ship's biscuit ») ; National Park Service (« Hardtack during the Civil War ») ; Smithsonian National Museum of American History (« Civil War Soldier's Mess ») ; Texas Historical Commission (recette de hardtack) ; FAO (conservation des grains et des farines) ; National Museum of Civil War Medicine ; The Prepared, Art of Manliness, An Off Grid Life, Bread Dad.*
+*Sources : Royal Museums Greenwich (« The ship's biscuit ») ; National Park Service (« Hardtack during the Civil War ») ; Smithsonian National Museum of American History (« Civil War Soldier's Mess ») ; Texas Historical Commission (recette de hardtack) ; FAO (conservation des grains et des farines) ; National Museum of Civil War Medicine ; The Prepared, Art of Manliness, An Off Grid Life, Bread Dad ; Musée de l'Armée (paquetage du soldat de 1914-1918, pain de guerre) ; ministère des Armées, Chemins de mémoire (livret « Recettes de guerre ») ; Historial de la Grande Guerre (« Pain de guerre, dit pain K.K. »).*
