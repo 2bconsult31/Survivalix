@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["prepping", "debuter", "kit-72h", "preparation", "manuel"]
 rubrique: "manuel"
 image: "/images/manuel/prepping-par-ou-commencer.jpg"
-image_alt: "Illustration rétro d'une entrée d'appartement : un homme range un placard avec des bouteilles d'eau, des conserves, un sac à dos, une lampe frontale, une radio à manivelle et une trousse de secours"
+image_alt: "Illustration rétro : une main range une bouteille d'eau dans un placard avec des conserves, une radio, un sac à dos, une lampe frontale et une trousse de secours"
 ---
 
 Oublie le bunker, la tenue camouflage et les rations militaires pour dix ans. Le prepping, dans sa version utile, ressemble plutôt à un placard bien rangé : de l'eau, de quoi manger sans cuisiner, une radio à piles, une lampe et quelques papiers à portée de main. Le mot vient de l'anglais *to prepare*, se préparer, et il désigne simplement le fait d'anticiper les coups durs avant qu'ils arrivent.

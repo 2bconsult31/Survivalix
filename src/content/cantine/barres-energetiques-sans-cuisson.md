@@ -7,7 +7,7 @@ updated: 2026-12-01
 tags: ["recette", "sans-cuisson", "vegetarien", "energie", "kit-72h", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/barres-energetiques-sans-cuisson.jpg"
-image_alt: "Illustration rétro d'une cuisine le soir : des mains tassent une pâte de dattes et d'avoine dans un plat, à côté d'un mini hachoir, de bocaux de fruits secs, de barres découpées et d'un sac à dos"
+image_alt: "Illustration rétro : deux mains tassent une pâte de dattes et d'avoine dans un plat en terre cuite, à côté de barres découpées, d'un bocal d'amandes et d'un sac à dos kaki"
 temps_prep: "20 min"
 temps_cuisson: "Aucune (1 h de repos au frais)"
 personnes: 12
