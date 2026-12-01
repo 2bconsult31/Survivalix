@@ -48,7 +48,7 @@ Son goût est franchement rustique ; ce qui rend le pemmican unique, c'est le ra
 
 ## Pourquoi ça marche aussi bien pour un kit 72h
 
-Le sac d'évacuation classique contient souvent des barres de céréales ou des conserves : correct, mais lourd ou périssable au bout de quelques mois. Le pemmican bien préparé se garde bien plus longtemps qu'un sandwich, mais pour une version maison, vise plutôt quelques semaines dans un placard frais et sec, et range le gros de ta réserve au réfrigérateur ou au congélateur. Il ne demande aucune cuisson au moment de le manger : tu ouvres, tu manges, tu repars.
+Le sac d'évacuation classique contient souvent des barres de céréales ou des conserves : correct, mais lourd ou périssable au bout de quelques mois. Le pemmican bien préparé se garde bien plus longtemps qu'un sandwich, mais pour une version maison, vise plutôt quelques semaines dans un placard frais et sec, et range le gros de ta réserve au réfrigérateur ou au congélateur. Il ne demande aucune cuisson au moment de le manger : tu ouvres, tu manges, tu repars. Pour composer de vrais repas froids autour de lui pendant une panne, notre guide [manger sans cuisson pendant une coupure](/manuel/manger-sans-cuisson-coupure) liste le placard à garder. Et si la viande séchée ne te tente pas, la [barre énergétique sans cuisson](/cantine/barres-energetiques-sans-cuisson) en est la version végétale, prête en vingt minutes.
 
 C'est aussi une manière de valoriser ce que tu as peut-être déjà à la maison si tu fais du bannock (l'autre grand classique de la survie). Les deux se complètent bien dans une même réserve, l'un apportant les glucides, l'autre la densité calorique.
 
