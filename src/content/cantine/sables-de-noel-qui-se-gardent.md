@@ -100,5 +100,3 @@ Le sablé de Noël reste un plaisir de saison. Pour une réserve qui tient des m
 Ce week-end, fais une fournée, garde trois sablés à part dans un petit bocal et goûte-en un chaque semaine jusqu'à Noël : tu sauras exactement combien de temps ta cuisine et ta boîte les gardent croquants.
 
 *Sources : Ville de Strasbourg, site « Strasbourg Capitale de Noël » (recettes de Noël, bredele) ; gouvernement du Manitoba, Agriculture, « Water Content and Water Activity: Two Factors That Affect Food Safety » ; ANSES (« Que sont les Escherichia coli entérohémorragiques (EHEC) et comment s'en prémunir ? ») ; sante.fr (« Allergènes alimentaires », règlement européen INCO n° 1169/2011).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

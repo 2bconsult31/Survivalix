@@ -63,5 +63,3 @@ Si tu vois une personne sans abri en difficulté dans la rue, appelle le **115**
 Dès que la vigilance passe à l'orange chez toi, vérifie ton chauffage et tes grilles d'aération, puis appelle la personne âgée ou isolée de ton entourage qui vit seule.
 
 *Sources : Météo-France (vigilance météorologique, 9 phénomènes et 4 niveaux) ; sante.fr, RecoSanté (« Quels gestes adopter en période de grand froid ? », « Qu'est-ce que la vigilance météorologique ? », « Que faire en cas de vigilance météo neige et verglas ? ») ; Santé publique France et ministère de la Santé (« Survenue d'un épisode de grand froid durable : les précautions à prendre », dossier « Grand froid »).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

@@ -85,5 +85,3 @@ Applique les quatre gestes, sans chercher d'abord à comprendre pourquoi il sonn
 > **Le monoxyde de carbone ne se voit pas et ne se sent pas.** Maux de tête, nausées ou vertiges chez plusieurs personnes du même logement : aère, arrête les appareils, sors, appelle le 15, le 18 ou le 112, et ne rentre qu'avec le feu vert des secours. Cette semaine, vérifie la date du dernier entretien de ta chaudière et dégage tes bouches d'aération.
 
 *Sources : Direction générale de la santé, Santé publique France et ANSES (communiqué « Intoxications au monoxyde de carbone. Adopter les bons gestes peut sauver des vies », 26 novembre 2025) ; Santé publique France (« Monoxyde de carbone ») ; agences régionales de santé (dépliants de prévention des intoxications au monoxyde de carbone) ; Assemblée nationale (proposition de loi n° 606 visant à rendre obligatoire l'installation de détecteurs de monoxyde de carbone, 19 novembre 2024) ; Légifrance (loi n° 2010-238 du 9 mars 2010 relative aux détecteurs de fumée).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

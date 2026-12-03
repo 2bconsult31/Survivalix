@@ -64,5 +64,3 @@ Pour une ouverture large ou très exposée au vent, superposer une planche de bo
 Range-les à côté de ton [kit d'urgence 72h](/manuel/kit-urgence-72h) : ils serviront le jour où un ballon, une tempête ou une mauvaise surprise transformera ta soirée en chantier improvisé.
 
 *Sources : Code des assurances, article L113-2 (Légifrance) ; DGCCRF (« Assurance multirisque habitation : renseignez-vous ») ; ministère de l'Intérieur (portail Ma Sécurité, plainte en ligne) ; INRS (« Risques de coupure : solutions de prévention ») ; Allianz, Matmut, ChronoServe, Le Juste Pro.*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

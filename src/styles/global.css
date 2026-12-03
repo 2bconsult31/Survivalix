@@ -740,3 +740,12 @@ button {
   text-decoration-thickness: 3px;
   text-underline-offset: 3px;
 }
+
+/* Mention d'affiliation ajoutée automatiquement en bas des articles qui ont un lien Amazon
+   (src/integrations/rehype-affiliation.mjs) : petite et discrète, à la demande de Boris. */
+.article-content p.mention-affiliation {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin-top: 2rem;
+  opacity: 0.75;
+}
