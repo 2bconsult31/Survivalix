@@ -79,5 +79,3 @@ Une fois cette base construite, notre [évaluateur de préparation](/outils/eval
 Et le jour où tu auras envie de passer des conserves achetées aux conserves faites maison, notre recette de [sauce tomate en bocaux](/cantine/sauce-tomate-conserve-maison) est un bon premier pas.
 
 *Sources : Géorisques (« Mon kit d'urgence 72H ») ; info.gouv.fr (« Se préparer à une situation d'urgence ») ; guide ["Tous responsables"](https://www.sgdsn.gouv.fr/publications/guide-tous-responsables), Secrétariat général de la Défense et de la Sécurité nationale (SGDSN), novembre 2025.*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

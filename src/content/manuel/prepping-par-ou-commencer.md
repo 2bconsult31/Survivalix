@@ -73,5 +73,3 @@ Les 72 heures recommandées par l'État et par l'Union européenne sont un minim
 Ouvre Géorisques, tape ton adresse et note les deux risques principaux de ta commune. Puis fais l'[évaluation de ta préparation](/outils/evaluateur-preparation) : en quelques questions, tu sauras lequel des trois étages attaquer en premier.
 
 *Sources : Commission européenne, stratégie pour une Union de la préparation (JOIN(2025) 130, 26 mars 2025) ; SGDSN, guide « Tous responsables » (20 novembre 2025) ; info.gouv.fr (« Se préparer à une situation d'urgence ») ; Géorisques (ministère de la Transition écologique) ; DGCCRF (« Date limite de consommation et date de durabilité minimale »).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

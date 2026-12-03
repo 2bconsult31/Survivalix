@@ -86,5 +86,3 @@ Garde l'original avec ton kit d'urgence et une copie dans un endroit que tout le
 Pour garder tes copies de documents au sec, une [pochette étanche pour documents](https://www.amazon.fr/s?k=pochette+etanche+documents&tag=survivalix31-21) suffit.
 
 *Sources : DREAL Nouvelle-Aquitaine (« Plan familial de mise en sûreté (PFMS) ») ; ministère de l'Intérieur (« Comment se préparer ») ; ministère de l'Éducation nationale, Éduscol (« Le plan particulier de mise en sûreté » et consignes aux familles) ; info.gouv.fr (« Se préparer à une situation d'urgence » ; « FR-Alert, comment ça marche ? ») ; Géorisques.*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

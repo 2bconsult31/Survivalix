@@ -112,5 +112,3 @@ Dans un [sac d'évacuation](/manuel/sac-evacuation), mieux vaut des barres du co
 Ce soir, ouvre ton placard : si tu as des dattes et des flocons d'avoine, tu as déjà la moitié de la recette.
 
 *Sources : info.gouv.fr (« Se préparer à une situation d'urgence ») ; ANSES (« Pas de miel pour les enfants de moins d'un an ») ; DGCCRF (« Date limite de consommation et date de durabilité minimale ») ; sante.fr (« Allergènes alimentaires », règlement européen INCO n° 1169/2011).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

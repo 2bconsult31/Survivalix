@@ -86,5 +86,3 @@ Le kit d'urgence officiel vise 72 heures d'autonomie, soit trois jours de repas 
 Pour ne jamais rester coincé devant une boîte, glisse un [ouvre-boîte manuel](https://www.amazon.fr/s?k=ouvre+boite+manuel&tag=survivalix31-21) dans un tiroir ou dans ton kit.
 
 *Sources : info.gouv.fr (« Se préparer à une situation d'urgence ») ; SGDSN, guide « Tous responsables » (novembre 2025) ; ministère de l'Agriculture (« À la maison, les bons gestes d'hygiène font toute la différence ») ; ANSES (« Conseils d'hygiène dans la cuisine » ; « Le botulisme : de quoi s'agit-il et comment s'en prémunir ? »).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

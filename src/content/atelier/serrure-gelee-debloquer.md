@@ -71,5 +71,3 @@ Garde aussi dans la voiture de quoi attendre au chaud si tu restes bloqué sur l
 Ce soir, glisse un dégivrant pour serrure dans ton sac ou ta boîte aux lettres : demain matin, c'est là que tu le chercheras, pas dans la voiture.
 
 *Sources : sante.fr (« Que faire en cas de vigilance météo neige et verglas ? » ; « Comment éviter une intoxication au monoxyde de carbone ? ») ; INRS (« Gel hydroalcoolique : se prémunir de tout risque d'incendie-explosion ») ; ANSM (recommandations sur les produits hydroalcooliques, conservation à l'écart des flammes) ; Automobile Club Association (« Protéger sa voiture du froid »).*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*

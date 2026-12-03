@@ -74,5 +74,3 @@ Toutes les fuites ne se règlent pas soi-même, et il ne faut pas s'entêter dan
 Dans tous les autres cas, une réparation provisoire bien posée tient largement le temps d'attendre un rendez-vous en semaine avec le plombier, sans inondation d'ici lundi. (Pour une inondation due à une crue ou à de fortes pluies, c'est une autre histoire : lis notre guide [inondation dans son logement](/manuel/inondation-logement-que-faire).)
 
 *Sources : GRDF (« Que faire en cas d'urgence gaz ? ») ; ministère de l'Intérieur, Sécurité civile (« Inondation ») ; Eau de Paris (règlement du service de l'eau) ; Castorama, EkoEnergy, MesDépanneurs.fr, Kolb Décoration.*
-
-*Les liens Amazon de cet article sont des liens affiliés : si tu achètes après avoir cliqué, Survivalix touche une petite commission, sans surcoût pour toi.*
