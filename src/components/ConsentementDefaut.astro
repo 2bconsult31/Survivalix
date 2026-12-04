@@ -2,6 +2,7 @@
 // Google Consent Mode v2 : tout est refusé par défaut, AVANT tout script Google.
 // Puis, si le visiteur a déjà accepté la mesure d'audience dans notre bandeau (BandeauCookies.astro)
 // il y a moins de 6 mois, on l'applique tout de suite. La publicité reste toujours refusée.
+// Le script Google Analytics lui-même n'est chargé qu'après accord (MesureAudience.astro).
 // Partagé par Layout.astro et ArticleSEO.astro : une seule source.
 ---
 <script is:inline>
