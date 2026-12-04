@@ -159,7 +159,7 @@ Passe une nuit sans électricité chez toi volontairement. Tu vas découvrir ce 
 
 En 5 semaines, sans te ruiner, tu as un kit solide.
 
-Ce parcours est détaillé semaine par semaine dans notre [liste de courses du débutant](/manuel/liste-courses-prepper-debutant).
+Ce parcours est détaillé semaine par semaine dans notre [liste de courses du débutant](/manuel/liste-courses-prepper-debutant). Et pour savoir par quelle semaine commencer, fais le test en 10 questions de notre [évaluateur de préparation](/outils/evaluateur-preparation) : il pointe tes manques, dans l'ordre.
 
 ## Télécharge la checklist complète
 
