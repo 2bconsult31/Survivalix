@@ -1,0 +1,36 @@
+---
+// Google Analytics 4, chargé UNIQUEMENT après l'accord du visiteur (mode « de base » du Consent Mode,
+// la lecture la plus prudente des règles de la CNIL : aucun script de mesure, aucun envoi à Google
+// tant que le visiteur n'a pas accepté dans le bandeau BandeauCookies.astro).
+// Durée de vie des cookies limitée à 13 mois, le maximum recommandé par la CNIL (390 jours).
+// À placer juste après ConsentementDefaut. Partagé par Layout.astro et ArticleSEO.astro.
+interface Props { apresChargement?: boolean }
+const { apresChargement = false } = Astro.props;
+---
+<script is:inline define:vars={{ apresChargement }}>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PPFYTX79ND', { cookie_expires: 33696000 });
+  var gaCharge = false;
+  // Renvoie true si le script vient d'être chargé (il envoie alors lui-même la page vue).
+  window.sxChargerMesure = function () {
+    if (gaCharge) return false;
+    gaCharge = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-PPFYTX79ND';
+    document.head.appendChild(s);
+    return true;
+  };
+  try {
+    var choix = JSON.parse(localStorage.getItem('sx-consentement') || 'null');
+    if (choix && choix.mesure === true && Date.now() - choix.date < 182 * 864e5) {
+      if (apresChargement && document.readyState !== 'complete') {
+        window.addEventListener('load', function () { window.sxChargerMesure(); }, { once: true });
+      } else {
+        window.sxChargerMesure();
+      }
+    }
+  } catch (e) {}
+</script>

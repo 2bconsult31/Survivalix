@@ -1,5 +1,6 @@
 ---
 import ConsentementDefaut from './ConsentementDefaut.astro';
+import MesureAudience from './MesureAudience.astro';
 import { imageDispo } from '../utils/image';
 import { existsSync } from 'node:fs';
 // Balises SEO communes à TOUS les articles (manuel, radar, cantine, atelier).
@@ -137,14 +138,5 @@ if (estRecette) {
 
 <ConsentementDefaut />
 
-<!-- Google AdSense -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3877882826995901" crossorigin="anonymous"></script>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PPFYTX79ND"></script>
-<script is:inline>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-PPFYTX79ND');
-</script>
+<!-- Google Analytics : chargé seulement après l'accord du visiteur. AdSense en pause depuis le 4 décembre 2026 (refus « contenu à faible valeur ») : aucun script publicitaire. -->
+<MesureAudience />

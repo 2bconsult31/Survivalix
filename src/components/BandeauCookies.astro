@@ -1,7 +1,9 @@
 ---
-// Bandeau de consentement « maison », limité à la mesure d'audience (Google Analytics).
-// Mis en place tant que le site n'est pas validé par AdSense (le bandeau RGPD de Google ne s'affiche pas).
-// À RETIRER dès que le bandeau de Google s'affiche, pour ne jamais en montrer deux (voir CLAUDE.md).
+// Bandeau de consentement du site, limité à la mesure d'audience (Google Analytics).
+// Le site n'affiche pas de publicité (AdSense en pause depuis le 4 décembre 2026).
+// Si AdSense est un jour réactivé et que son bandeau certifié s'affiche, retirer celui-ci pour ne
+// jamais en montrer deux (voir CLAUDE.md).
+// Google Analytics n'est chargé qu'après « Accepter » (MesureAudience.astro).
 // Règles CNIL : refuser aussi simple qu'accepter (deux boutons identiques), choix gardé 6 mois,
 // modifiable à tout moment (bouton « Gérer mes cookies » du pied de page).
 ---
@@ -41,7 +43,11 @@
     const avant = lire();
     try { localStorage.setItem(CLE, JSON.stringify({ mesure, date: Date.now() })); } catch { /* stockage indisponible */ }
     gtag('consent', 'update', { analytics_storage: mesure ? 'granted' : 'denied' });
-    if (mesure && !avant?.mesure) gtag('event', 'page_view');
+    if (mesure) {
+      // Premier accord : on charge Google Analytics, qui compte lui-même la page vue.
+      const vientDeCharger = (window as unknown as { sxChargerMesure?: () => boolean }).sxChargerMesure?.();
+      if (!vientDeCharger && !avant?.mesure) gtag('event', 'page_view');
+    }
     if (!mesure) effacerCookiesGA();
     if (bandeau) bandeau.hidden = true;
   }
