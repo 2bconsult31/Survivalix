@@ -65,7 +65,7 @@ Le plan prépare, les consignes du moment décident. Pendant une alerte, écoute
 
 ## Le garder à jour
 
-Un plan rempli il y a trois ans, avec l'ancien numéro de la nounou, induit en erreur. Relis-le **deux fois par an**, au même moment que ton kit d'urgence, que info.gouv.fr recommande de vérifier à ce rythme. Change ce qui a bougé : nouveau téléphone, nouvelle école, nouveau traitement.
+Un plan rempli il y a trois ans, avec l'ancien numéro de la nounou, induit en erreur. Relis-le **deux fois par an**, au même moment que ton kit d'urgence, que info.gouv.fr recommande de vérifier à ce rythme. Change ce qui a bougé : nouveau téléphone, nouvelle école, nouveau traitement. Profites-en pour refaire notre [test de préparation en 10 questions](/outils/evaluateur-preparation) : il dit ce qui manque encore à la maison.
 
 <p class="cta-article"><a class="bouton-article" href="/outils/plan-familial">Remplir mon plan en ligne</a></p>
 

@@ -121,7 +121,7 @@ Un sac d'évacuation évolue avec vous, avec les saisons, avec l'endroit où vou
 
 ---
 
-Pas besoin de tout acheter d'un coup : constituez votre sac catégorie par catégorie (eau et filtration, nourriture, abri, éclairage et communication, trousse de secours, divers), en commençant par l'eau. Un investissement à faire progressivement, dont seule une partie se renouvelle chaque année.
+Pas besoin de tout acheter d'un coup : constituez votre sac catégorie par catégorie (eau et filtration, nourriture, abri, éclairage et communication, trousse de secours, divers), en commençant par l'eau. Un investissement à faire progressivement, dont seule une partie se renouvelle chaque année. Pour savoir où vous en êtes avant de commencer, notre [évaluateur de préparation](/outils/evaluateur-preparation) fait le point en 10 questions.
 
 ## Questions fréquentes
 
