@@ -9,4 +9,3 @@ Pour publier un brouillon :
 
 | Fichier | Rubrique | Image (déjà dans public/) | Publication prévue |
 |---|---|---|---|
-| vague-grand-froid-vigilance.md | radar | /images/radar/vague-grand-froid-vigilance.jpg | à la première vigilance grand froid de Météo-France, ou vers le 10 décembre 2026 |

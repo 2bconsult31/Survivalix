@@ -1,7 +1,7 @@
 ---
 title: "Vague de grand froid : ce que change la vigilance, et ce qu'il faut faire chez soi"
 seo_title: "Grand froid : ce que change la vigilance, les bons gestes"
-description: "Vigilance grand froid orange ou rouge : ce que signifie l'alerte de Météo-France, les gestes officiels chez soi et dehors, et les erreurs de chauffage à éviter."
+description: "Veille grand froid jusqu'au 31 mars : ce que change une vigilance orange ou rouge de Météo-France, et les gestes officiels chez soi et dehors pour se protéger."
 date: 2026-12-10
 updated: 2026-12-10
 tags: ["grand-froid", "vigilance", "hiver", "meteo", "radar"]
@@ -11,7 +11,7 @@ image_alt: "Illustration rétro : par grand froid, des mains gantées tendent un
 source: "Météo-France, sante.fr, Santé publique France"
 ---
 
-Ton département passe en orange « grand froid » sur la carte de Météo-France. L'alerte ne parle pas seulement de la température affichée sur ton téléphone, et elle change les consignes du quotidien pendant quelques jours.
+Depuis le 1er novembre et jusqu'au 31 mars, les autorités sanitaires sont en veille saisonnière « grand froid » : chaque jour, elles s'appuient sur la vigilance de Météo-France, département par département. Ce cadre peut même être avancé ou prolongé si la météo l'exige. Le jour où ton département passe en orange « grand froid », l'alerte ne parle pas seulement de la température affichée sur ton téléphone : elle change les consignes du quotidien pendant quelques jours.
 
 ## Ce que mesure le grand froid
 
@@ -62,4 +62,4 @@ Si tu vois une personne sans abri en difficulté dans la rue, appelle le **115**
 
 Dès que la vigilance passe à l'orange chez toi, vérifie ton chauffage et tes grilles d'aération, puis appelle la personne âgée ou isolée de ton entourage qui vit seule.
 
-*Sources : Météo-France (vigilance météorologique, 9 phénomènes et 4 niveaux) ; sante.fr, RecoSanté (« Quels gestes adopter en période de grand froid ? », « Qu'est-ce que la vigilance météorologique ? », « Que faire en cas de vigilance météo neige et verglas ? ») ; Santé publique France et ministère de la Santé (« Survenue d'un épisode de grand froid durable : les précautions à prendre », dossier « Grand froid »).*
+*Sources : Météo-France (vigilance météorologique, 9 phénomènes et 4 niveaux) ; ARS Île-de-France (« Vagues de froid : prévention des impacts sanitaires et sociaux », veille saisonnière du 1er novembre au 31 mars) ; info.gouv.fr (« Vagues de froid ») ; sante.fr, RecoSanté (« Quels gestes adopter en période de grand froid ? », « Qu'est-ce que la vigilance météorologique ? », « Que faire en cas de vigilance météo neige et verglas ? ») ; Santé publique France et ministère de la Santé (« Survenue d'un épisode de grand froid durable : les précautions à prendre », dossier « Grand froid »).*
