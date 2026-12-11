@@ -3,7 +3,7 @@ title: "Réagir en cas d'incendie domestique : la seule décision qui compte"
 seo_title: "Incendie domestique : réagir en 2 minutes"
 description: "Évacuer ou rester derrière une porte fermée ? Détecteur, extincteur, plan de sortie : ce qui se joue réellement dans les toutes premières minutes d'un feu."
 date: 2026-08-10
-updated: 2026-10-16
+updated: 2026-12-11
 tags: ["incendie", "urgence", "maison", "famille"]
 rubrique: "manuel"
 image: "/images/articles/reagir-incendie-domestique.jpg"
@@ -65,15 +65,15 @@ Tout se joue dans l'usage. Un détecteur mal placé, à pile morte ou vieux de d
 
 **La durée de vie.** Environ 10 ans, capteur compris. Regarde la date imprimée au dos du tien ce soir ; s'il est plus vieux, remplace-le. Un [détecteur de fumée conforme NF EN 14604](https://www.amazon.fr/s?k=detecteur+de+fumee+nf+en+14604&tag=survivalix31-21) se trouve pour une quinzaine d'euros.
 
-À part : le monoxyde de carbone. C'est un risque différent, invisible et inodore, lié aux appareils de combustion (chaudière, poêle, chauffe-eau gaz, chauffage d'appoint). Un détecteur de fumée ne le voit pas. Si tu as un appareil à combustion chez toi, il te faut un [détecteur de monoxyde de carbone](https://www.amazon.fr/s?k=detecteur+monoxyde+de+carbone&tag=survivalix31-21) en plus, installé en suivant les indications de sa notice. Les sources, les symptômes et les bons réflexes sont rassemblés dans notre article sur le [monoxyde de carbone dans le logement](/manuel/monoxyde-carbone-logement).
+À part : le monoxyde de carbone. C'est un risque différent, invisible et inodore, lié aux appareils de combustion (chaudière, poêle, chauffe-eau gaz, chauffage d'appoint). Un détecteur de fumée ne le voit pas. Si tu as un appareil à combustion chez toi, il te faut un détecteur de monoxyde de carbone en plus, installé en suivant les indications de sa notice. Les sources, les symptômes et les bons réflexes sont rassemblés dans notre article sur le [monoxyde de carbone dans le logement](/manuel/monoxyde-carbone-logement).
 
 ## Extincteur et couverture anti-feu : utiles, mais pas dans le rôle qu'on imagine
 
 Un extincteur domestique sert à traiter un départ de feu de la taille d'une corbeille à papier, dans les toutes premières secondes, quand tu as la sortie dans le dos. Il ne sert pas à combattre un incendie déclaré. Dès que les flammes montent au plafond ou que la fumée s'accumule, on lâche l'extincteur et on sort.
 
-Pour un logement, un [extincteur à poudre ABC de 2 kg](https://www.amazon.fr/s?k=extincteur+poudre+abc+2kg&tag=survivalix31-21) est le modèle qu'on croise le plus souvent dans les logements : sa poudre dite polyvalente vise les feux de solides, de liquides et de gaz. Avant d'acheter, vérifie sur l'étiquette les classes de feu et les usages prévus par le fabricant, notamment près d'appareils sous tension. La poudre est salissante : c'est le prix de la polyvalence, et un détail face à un feu.
+Pour un logement, un extincteur à poudre ABC de 2 kg est le modèle qu'on croise le plus souvent dans les logements : sa poudre dite polyvalente vise les feux de solides, de liquides et de gaz. Avant d'acheter, vérifie sur l'étiquette les classes de feu et les usages prévus par le fabricant, notamment près d'appareils sous tension. La poudre est salissante : c'est le prix de la polyvalence, et un détail face à un feu.
 
-En cuisine, la friteuse et la poêle d'huile méritent une règle à part : **jamais d'eau sur de l'huile en feu.** L'eau se vaporise instantanément et projette l'huile enflammée en une gerbe de flammes. On coupe la source de chaleur, et on étouffe avec un couvercle ou une [couverture anti-feu certifiée EN 1869](https://www.amazon.fr/s?k=couverture+anti+feu+en+1869&tag=survivalix31-21). Une couverture accrochée au mur de la cuisine est probablement l'achat le plus rentable de cette liste.
+En cuisine, la friteuse et la poêle d'huile méritent une règle à part : **jamais d'eau sur de l'huile en feu.** L'eau se vaporise instantanément et projette l'huile enflammée en une gerbe de flammes. On coupe la source de chaleur, et on étouffe avec un couvercle ou une couverture anti-feu certifiée EN 1869. Une couverture accrochée au mur de la cuisine est probablement l'achat le plus rentable de cette liste.
 
 Le geste connexe à connaître : où couper l'électricité. Si tu ne sais pas identifier ton disjoncteur général en dix secondes, dans le noir, va lire [comment lire ton tableau électrique](/atelier/comprendre-tableau-electrique-disjoncteur) : une compétence de vingt minutes qui sert bien au-delà du cas incendie.
 

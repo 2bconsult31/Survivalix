@@ -55,7 +55,7 @@ Compresse directement la plaie avec une compresse, un tissu propre, ou simplemen
 
 Un objet planté dans une plaie (couteau, éclat de verre), on le laisse où il est : l'arracher peut aggraver la blessure et relancer le saignement. On n'y touche pas et on laisse les secours gérer.
 
-Dans les cas les plus graves, où la compression ne suffit pas sur un membre, un [garrot hémostatique](https://www.amazon.fr/s?k=garrot+hemostatique+premiers+secours&tag=survivalix31-21) posé au-dessus de la plaie peut être nécessaire. Note l'heure de pose : c'est une information que les secours te demanderont.
+Dans les cas les plus graves, où la compression ne suffit pas sur un membre, un garrot hémostatique posé au-dessus de la plaie peut être nécessaire. Note l'heure de pose : c'est une information que les secours te demanderont.
 
 ### Un arrêt cardiaque
 

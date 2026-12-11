@@ -1,9 +1,9 @@
 ---
 title: "Liste de courses prepper débutant : par où commencer sans se ruiner"
-seo_title: "Liste de Courses Prepper Débutant : Budget et Priorités"
+seo_title: "Liste de courses du prepper débutant : budget et priorités"
 description: "Ce qu'il faut acheter en premier, dans quel ordre et sans exploser son budget : un parcours étalé sur 5 semaines plutôt qu'une grosse commande qu'on regrette."
 date: 2025-03-12
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["debutant", "budget", "nourriture", "kit"]
 rubrique: "manuel"
 image: "/images/articles/liste-courses-prepper-debutant.jpg"
@@ -35,20 +35,20 @@ Si tu veux calculer précisément ton besoin selon la taille de ton foyer, notre
 Toujours en supermarché classique :
 - Conserves de légumineuses, thon, sardines
 - Biscuits secs, fruits secs, barres de céréales
-- Un [ouvre-boîte manuel](https://www.amazon.fr/s?k=ouvre-boite+manuel&tag=survivalix31-21), le détail que tout le monde oublie et sans lequel une conserve ne sert à rien
+- Un ouvre-boîte manuel, le détail que tout le monde oublie et sans lequel une conserve ne sert à rien
 
 Pour ne pas acheter au hasard, notre [calculateur de rations alimentaires](/outils/calculateur-rations-alimentaires) te donne une quantité précise selon ton foyer et la durée visée.
 
 ### Semaine 3 : la lumière et l'énergie
 
 Première sortie du rayon supermarché classique :
-- Une [lampe frontale à LED](https://www.amazon.fr/s?k=lampe+frontale+led&tag=survivalix31-21) avec piles de rechange
-- Une [batterie externe 20 000 mAh minimum](https://www.amazon.fr/s?k=batterie+externe+20000+mah&tag=survivalix31-21)
-- Une [radio à piles ou à manivelle](https://www.amazon.fr/s?k=radio+manivelle+urgence&tag=survivalix31-21) pour rester informé si le réseau mobile flanche (voir notre article sur [comment communiquer en situation de crise](/manuel/communiquer-situation-crise))
+- Une lampe frontale à LED avec piles de rechange
+- Une batterie externe 20 000 mAh minimum
+- Une radio à piles ou à manivelle pour rester informé si le réseau mobile flanche (voir notre article sur [comment communiquer en situation de crise](/manuel/communiquer-situation-crise))
 
 ### Semaine 4 : la chaleur et les premiers secours
 
-- Une ou deux [couvertures de survie](https://www.amazon.fr/s?k=couverture+de+survie&tag=survivalix31-21), un des articles les moins chers de toute la liste
+- Une ou deux couvertures de survie, un des articles les moins chers de toute la liste
 - Une trousse de premiers secours basique (pansements, désinfectant, paracétamol). Pour la composer sans payer le superflu des trousses du commerce, suis notre guide de la [trousse de premiers secours maison](/atelier/trousse-premiers-secours) ; et notre [guide des gestes qui sauvent](/manuel/premiers-secours-gestes-qui-sauvent) détaille ce qu'il faut savoir faire avec
 
 ### Semaine 5 : les documents et le sac lui-même

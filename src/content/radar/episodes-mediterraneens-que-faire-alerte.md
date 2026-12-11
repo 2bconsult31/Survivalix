@@ -3,7 +3,7 @@ title: "Épisode méditerranéen : ce qu'il faut faire quand l'alerte tombe"
 seo_title: "Épisode méditerranéen (cévenol) : que faire en cas d'alerte"
 description: "Pluies cévenoles : les 8 consignes officielles expliquées, le vrai piège de la voiture et ce qu'il faut préparer avant la prochaine alerte. Saison en cours."
 date: 2026-10-06
-updated: 2026-10-16
+updated: 2026-12-11
 tags: ["episode mediterraneen", "pluie-inondation", "cevenol", "vigilance", "radar"]
 rubrique: "radar"
 image: "/images/radar/episodes-mediterraneens-que-faire-alerte.jpg"
@@ -50,9 +50,9 @@ Trois choses se font maintenant, à froid, en vingt minutes.
 
 D'abord, sache si ton logement est exposé. Le risque d'inondation dépend de ta rue, pas seulement de ton département : notre guide sur [les risques près de chez soi](/manuel/risques-pres-de-chez-soi) montre comment le vérifier. Inscris-toi aussi au système d'alerte de ta commune s'il existe, et repère la station [Vigicrues](https://www.vigicrues.gouv.fr) du cours d'eau le plus proche.
 
-Ensuite, prépare de quoi tenir sans bouger. Quand la consigne est de rester chez soi, il faut pouvoir le faire sereinement, y compris si le courant coupe : lampe, eau, batterie chargée. Notre [kit d'urgence 72 h](/manuel/kit-urgence-72h) donne la liste complète. Garde une [lampe frontale](https://www.amazon.fr/s?k=lampe+frontale+led&tag=survivalix31-21) à portée de main et une [batterie externe](https://www.amazon.fr/s?k=batterie+externe+20000mah&tag=survivalix31-21) chargée pour ton téléphone.
+Ensuite, prépare de quoi tenir sans bouger. Quand la consigne est de rester chez soi, il faut pouvoir le faire sereinement, y compris si le courant coupe : lampe, eau, batterie chargée. Notre [kit d'urgence 72 h](/manuel/kit-urgence-72h) donne la liste complète. Garde une lampe frontale à portée de main et une batterie externe chargée pour ton téléphone.
 
-Enfin, mets tes papiers à l'abri de l'eau. Si un jour l'ordre d'évacuer tombe, tu n'auras pas le temps de chercher ta carte d'identité. Une [pochette étanche](https://www.amazon.fr/s?k=pochette+etanche+documents&tag=survivalix31-21) rangée dans ton [sac d'évacuation](/manuel/sac-evacuation) règle la question une fois pour toutes.
+Enfin, mets tes papiers à l'abri de l'eau. Si un jour l'ordre d'évacuer tombe, tu n'auras pas le temps de chercher ta carte d'identité. Une pochette étanche rangée dans ton [sac d'évacuation](/manuel/sac-evacuation) règle la question une fois pour toutes.
 
 L'automne méditerranéen ne prévient pas longtemps à l'avance : dès la prochaine vigilance orange pluie-inondation, relis les réflexes ci-dessus avant de prendre la route.
 

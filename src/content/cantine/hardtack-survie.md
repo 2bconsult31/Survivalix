@@ -3,7 +3,7 @@ title: "Hardtack : le biscuit qui a survécu à des siècles de guerres (et il e
 seo_title: "Biscuit de survie : la recette du hardtack, 3 ingrédients"
 description: "Hardtack, cousin du pain de guerre des poilus : la recette pas à pas de ce biscuit de soldat et de marin à trois ingrédients, qui se garde des années."
 date: 2025-03-01
-updated: 2026-12-01
+updated: 2026-12-11
 tags: ["recette", "biscuit", "conservation", "historique", "survie", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/hardtack-survie.jpg"
@@ -160,4 +160,4 @@ Pour un stock longue durée sérieux, fabrique plusieurs fournées, laisse refro
 
 Le jour d'une coupure, le hardtack trempé dans une soupe froide ou servi avec une boîte de sardines fait partie d'un repas. Pour le reste du menu sans gaz ni électricité, notre guide [manger sans cuisson pendant une coupure](/manuel/manger-sans-cuisson-coupure) donne le placard à prévoir.
 
-*Sources : Royal Museums Greenwich (« The ship's biscuit ») ; National Park Service (« Hardtack during the Civil War ») ; Smithsonian National Museum of American History (« Civil War Soldier's Mess ») ; Texas Historical Commission (recette de hardtack) ; FAO (conservation des grains et des farines) ; National Museum of Civil War Medicine ; The Prepared, Art of Manliness, An Off Grid Life, Bread Dad ; Musée de l'Armée (paquetage du soldat de 1914-1918, pain de guerre) ; ministère des Armées, Chemins de mémoire (livret « Recettes de guerre ») ; Historial de la Grande Guerre (« Pain de guerre, dit pain K.K. »).*
+*Sources : Royal Museums Greenwich (« The ship's biscuit ») ; National Park Service (« Hardtack during the Civil War ») ; Smithsonian National Museum of American History (« Civil War Soldier's Mess ») ; Texas Historical Commission (recette de hardtack) ; FAO (conservation des grains et des farines) ; National Museum of Civil War Medicine ; Musée de l'Armée (paquetage du soldat de 1914-1918, pain de guerre) ; ministère des Armées, Chemins de mémoire (livret « Recettes de guerre ») ; Historial de la Grande Guerre (« Pain de guerre, dit pain K.K. »).*

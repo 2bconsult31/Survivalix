@@ -1,6 +1,6 @@
 ---
 title: "La trousse de secours voiture : ce qui la différencie de celle de la maison"
-seo_title: "Trousse de Secours Voiture : Contenu et Où la Ranger"
+seo_title: "Trousse de secours voiture : contenu et où la ranger"
 description: "Triangle, gilet, trousse de secours : ce qui est obligatoire en France, ce qui est conseillé, et pourquoi le coffre n'est pas toujours le bon endroit."
 date: 2025-05-21
 updated: 2026-10-17

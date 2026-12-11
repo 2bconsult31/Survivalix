@@ -1,9 +1,9 @@
 ---
 title: "Pemmican : la recette amérindienne des réserves longue durée"
-seo_title: "Pemmican : la Recette de Survie Longue Conservation"
+seo_title: "Pemmican : la recette de survie longue conservation"
 description: "Recette du pemmican : viande séchée et graisse fondue pour une réserve d'énergie compacte, à préparer chez soi en respectant les règles d'hygiène."
 date: 2025-02-26
-updated: 2026-11-11
+updated: 2026-12-11
 tags: ["recette", "viande-sechee", "longue-conservation", "energie", "kit-72h", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/pemmican-survie.jpg"
@@ -89,7 +89,7 @@ Le point de vigilance principal, c'est la qualité de la graisse au départ : un
 
 ## Où acheter du pemmican ?
 
-Pas envie de passer ton dimanche devant le four ? Il existe du pemmican prêt à consommer, vendu en ligne sous forme de barres ou de blocs : une recherche « [pemmican](https://www.amazon.fr/s?k=pemmican&tag=survivalix31-21) » sur Amazon donne un bon aperçu de l'offre. Avant de commander, lis l'étiquette : la liste des ingrédients (viande, graisse, fruits secs, et parfois sucre ou additifs), la date indiquée par le fabricant et les conditions de conservation.
+Pas envie de passer ton dimanche devant le four ? Il existe du pemmican prêt à consommer, vendu en ligne sous forme de barres ou de blocs : une recherche « pemmican » chez les revendeurs en ligne donne un bon aperçu de l'offre. Avant de commander, lis l'étiquette : la liste des ingrédients (viande, graisse, fruits secs, et parfois sucre ou additifs), la date indiquée par le fabricant et les conditions de conservation.
 
 Fait maison ou acheté ? Le pemmican du commerce sort d'une fabrication encadrée et porte une date fixée par le fabricant : c'est l'option la plus simple pour une réserve que tu ne surveilles pas tous les jours. Le fait maison te laisse choisir chaque ingrédient, mais sa conservation dépend entièrement de ton hygiène et de ton séchage : garde-le pour la rando ou le plaisir de le faire soi-même, en suivant les règles de sécurité vues plus haut, plutôt que pour un stock de longue durée.
 

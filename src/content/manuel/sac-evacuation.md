@@ -1,9 +1,9 @@
 ---
 title: "Le sac d'évacuation : tout ce qu'il faut mettre dedans (et ce qu'il ne faut pas)"
-seo_title: "Sac d'Évacuation : Que Mettre Dedans et Comment le Préparer"
+seo_title: "Sac d'évacuation : que mettre dedans et comment le préparer"
 description: "Incendie, inondation, évacuation d'urgence : votre sac doit être prêt à partir à tout moment. Contenu, poids, erreurs à éviter. Guide sourcé, sans détour."
 date: 2025-12-15
-updated: 2026-11-13
+updated: 2026-12-11
 tags: ["evacuation", "sac", "bug-out-bag", "urgence", "kit", "debutant"]
 rubrique: "manuel"
 image: "/images/articles/sac-evacuation.jpg"
@@ -129,4 +129,4 @@ Pas besoin de tout acheter d'un coup : constituez votre sac catégorie par caté
 
 Prévoyez un sac par adulte, et un petit sac à dos par enfant s'il est en âge de le porter, avec son doudou, une tenue de rechange et un en-cas. Les adultes portent l'essentiel : de l'eau pour toute la famille, les médicaments et ordonnances des enfants, leur carnet de santé avec les papiers, des vêtements chauds et de quoi les occuper. Pour un bébé, ajoutez le lait infantile, les couches et le nécessaire de change, comme détaillé dans notre guide du [kit d'urgence bébé](/manuel/kit-urgence-bebe-nourrisson). Gardez les sacs légers : avec des enfants à porter ou à tenir par la main, chaque kilo compte.
 
-*Sources : SGDSN/ORSEC, Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr), Croix-Rouge française (« Le sac d'urgence »), FEMA, Ready.gov, NoPanic.fr, Mouton-Résilient.com, Urban Survival District, La Débrouille, Survivalisme-France.com.*
+*Sources : SGDSN/ORSEC, Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr), Croix-Rouge française (« Le sac d'urgence »), FEMA, Ready.gov.*

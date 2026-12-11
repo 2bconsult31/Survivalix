@@ -3,7 +3,7 @@ title: "Panne de chauffage en hiver : ce que dit la loi (et ce qu'elle ne dit pa
 seo_title: "Panne de chauffage en hiver : que faire, quels droits"
 description: "Chauffage en panne en plein hiver ? Ce que dit vraiment la loi, les gestes qui dépannent, le piège du monoxyde de carbone et les recours du locataire."
 date: 2026-09-19
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["chauffage", "hiver", "panne", "locataire", "manuel"]
 rubrique: "manuel"
 image: "/images/articles/panne-chauffage-hiver-que-faire.jpg"
@@ -60,7 +60,7 @@ Si un foyer avec un enfant en bas âge, une personne âgée ou une personne mala
 
 Une panne de chauffage ne prévient jamais. Quelques éléments simples, gardés à portée de main, évitent de gérer l'urgence en même temps que le froid.
 
-Une [couverture chauffante électrique](https://www.amazon.fr/s?k=couverture+chauffante+electrique&tag=survivalix31-21) te réchauffe toi plutôt que tout l'air de la pièce, et suffit souvent pour tenir une soirée ou une nuit en attendant le dépannage. Un [radiateur d'appoint électrique soufflant](https://www.amazon.fr/s?k=radiateur+appoint+electrique+soufflant&tag=survivalix31-21) (jamais un modèle à combustion en intérieur) dépanne une pièce unique sans les risques d'un chauffage au gaz improvisé. Et comme évoqué plus haut, un [détecteur de monoxyde de carbone](https://www.amazon.fr/s?k=detecteur+monoxyde+de+carbone&tag=survivalix31-21) reste la meilleure assurance contre le risque le plus silencieux de cet article.
+Une [couverture chauffante électrique](https://www.amazon.fr/s?k=couverture+chauffante+electrique&tag=survivalix31-21) te réchauffe toi plutôt que tout l'air de la pièce, et suffit souvent pour tenir une soirée ou une nuit en attendant le dépannage. Un radiateur d'appoint électrique soufflant (jamais un modèle à combustion en intérieur) dépanne une pièce unique sans les risques d'un chauffage au gaz improvisé. Et comme évoqué plus haut, un détecteur de monoxyde de carbone reste la meilleure assurance contre le risque le plus silencieux de cet article.
 
 Range ces trois éléments avec ton [kit d'urgence 72h](/manuel/kit-urgence-72h) : la chaleur fait partie des priorités de base, hiver ou pas.
 

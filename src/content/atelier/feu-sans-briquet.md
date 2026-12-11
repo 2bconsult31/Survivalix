@@ -1,9 +1,9 @@
 ---
 title: "Faire du feu sans briquet : les 3 méthodes qui marchent vraiment, expliquées pas à pas"
-seo_title: "Faire du Feu Sans Briquet : 3 Méthodes qui Marchent"
+seo_title: "Faire du feu sans briquet : 3 méthodes qui marchent"
 description: "Firesteel, silex, lentille : apprends à faire du feu sans briquet ni allumettes. Les vraies techniques, les erreurs à éviter et comment t'entraîner sans risque."
 date: 2025-03-15
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["feu", "survie", "bushcraft", "autonomie", "atelier"]
 rubrique: "atelier"
 image: "/images/atelier/feu-sans-briquet.jpg"
@@ -126,4 +126,4 @@ Pour un kit de survie cohérent, la règle est "1 c'est 0, 2 c'est 1" : aie touj
 
 **Le coton vaseliné maison :** imbibe des boules de coton de vaseline pure (la vraie, pas une crème contre les brûlures), puis range-les dans un petit contenant hermétique. C'est l'un des amadous les plus faciles à faire prendre au firesteel et il tolère bien l'humidité. Une boîte de coton et un pot de vaseline suffisent pour un bon stock, pour un budget minuscule.
 
-*Sources : ministère de la Transition écologique (« Ayons les bons réflexes pour prévenir les feux de forêt », « Tout savoir sur les feux de forêt et de végétation en France ») ; Géorisques (« Bons réflexes feu de forêt ») ; ONF (obligations légales de débroussaillement) ; base de données publique des médicaments (Biafine) ; WildTactic, Briquet-Tek, France Survivalisme, Instinct de Survie, Projet13.*
+*Sources : ministère de la Transition écologique (« Ayons les bons réflexes pour prévenir les feux de forêt », « Tout savoir sur les feux de forêt et de végétation en France ») ; Géorisques (« Bons réflexes feu de forêt ») ; ONF (obligations légales de débroussaillement) ; base de données publique des médicaments (Biafine).*

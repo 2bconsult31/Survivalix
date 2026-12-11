@@ -1,6 +1,6 @@
 ---
 title: "Comprendre les risques près de chez soi : l'outil gratuit que personne n'utilise"
-seo_title: "Risques Près de Chez Soi : Outil Gratuit Géorisques"
+seo_title: "Risques près de chez soi : l'outil gratuit Géorisques"
 description: "Inondations, séismes, risques industriels : comment identifier en quelques minutes les vrais dangers de ta zone, grâce à un outil officiel gratuit et méconnu."
 date: 2025-03-26
 updated: 2026-10-17
