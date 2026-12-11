@@ -1,9 +1,9 @@
 ---
 title: "Vitre cassée : la colmater en urgence avant l'intervention du vitrier"
-seo_title: "Vitre Cassée : Réparation Provisoire en Attendant le Vitrier"
+seo_title: "Vitre cassée : la colmater en attendant le vitrier"
 description: "Carton, bâche ou contreplaqué : ce qui tient vraiment face au vent et à la pluie en attendant le vitrier, et ce qui lâche en quelques heures."
 date: 2025-05-07
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["reparation", "urgence", "appartement", "securite"]
 rubrique: "atelier"
 duree: "15 min"
@@ -57,10 +57,10 @@ Pour une ouverture large ou très exposée au vent, superposer une planche de bo
 ## Le matériel à garder sous la main
 
 - [Bâche ou film polyéthylène épais](https://www.amazon.fr/s?k=bache+polyethylene+protection+fenetre&tag=survivalix31-21)
-- [Ruban adhésif toilé résistant extérieur](https://www.amazon.fr/s?k=ruban+adhesif+toile+exterieur+resistant&tag=survivalix31-21)
+- Ruban adhésif toilé résistant extérieur
 - Une chute de contreplaqué de taille correcte, gardée au garage ou à la cave
 - Gants épais dédiés au ramassage de débris
 
 Range-les à côté de ton [kit d'urgence 72h](/manuel/kit-urgence-72h) : ils serviront le jour où un ballon, une tempête ou une mauvaise surprise transformera ta soirée en chantier improvisé.
 
-*Sources : Code des assurances, article L113-2 (Légifrance) ; DGCCRF (« Assurance multirisque habitation : renseignez-vous ») ; ministère de l'Intérieur (portail Ma Sécurité, plainte en ligne) ; INRS (« Risques de coupure : solutions de prévention ») ; Allianz, Matmut, ChronoServe, Le Juste Pro.*
+*Sources : Code des assurances, article L113-2 (Légifrance) ; DGCCRF (« Assurance multirisque habitation : renseignez-vous ») ; ministère de l'Intérieur (portail Ma Sécurité, plainte en ligne) ; INRS (« Risques de coupure : solutions de prévention »).*

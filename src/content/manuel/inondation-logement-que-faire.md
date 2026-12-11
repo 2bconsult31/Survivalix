@@ -3,7 +3,7 @@ title: "Inondation dans son logement : les bons réflexes avant, pendant et apr�
 seo_title: "Inondation du logement : que faire avant, pendant, après"
 description: "Inondation : le vrai danger, ce sont les mauvais réflexes. Consignes officielles avant, pendant et après, sécurité au retour et démarches d'assurance."
 date: 2026-10-16
-updated: 2026-10-16
+updated: 2026-12-11
 tags: ["inondation", "pluie-inondation", "crue", "logement", "assurance", "catastrophe naturelle"]
 rubrique: "manuel"
 image: "/images/manuel/inondation-logement-que-faire.jpg"
@@ -44,7 +44,7 @@ Le gouvernement diffuse chaque année les consignes « pluie-inondation ». Plut
 - Tu restes à l'intérieur et tu ne descends pas au sous-sol, au garage ou au parking souterrain, même pour la voiture.
 - Si l'eau monte, tu te réfugies en hauteur, à l'étage, avec ton kit d'urgence.
 - Si c'est possible sans te mettre en danger, tu coupes le gaz, l'électricité et le chauffage.
-- Tu t'informes en continu : consignes de la mairie et des secours, Vigicrues, Météo-France. Une [radio à manivelle](https://www.amazon.fr/s?k=radio+dynamo+manivelle+urgence&tag=survivalix31-21) continue de fonctionner quand le courant et la batterie du téléphone ont lâché.
+- Tu t'informes en continu : consignes de la mairie et des secours, Vigicrues, Météo-France. Une radio à manivelle continue de fonctionner quand le courant et la batterie du téléphone ont lâché.
 - Tu n'évacues que sur ordre des autorités.
 - Tu évites de téléphoner, pour laisser les lignes libres aux secours.
 

@@ -3,7 +3,7 @@ title: "Coupure d'électricité longue : tout ce qu'il faut faire (et préparer 
 seo_title: "Coupure d'électricité longue : que faire et s'y préparer"
 description: "Chauffage, nourriture, éclairage, téléphone : que faire lors d'une longue panne de courant ? Le guide pour tenir plusieurs jours sans électricité."
 date: 2025-11-15
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["electricite", "panne", "coupure", "appartement", "kit-72h", "debutant"]
 rubrique: "manuel"
 image: "/images/articles/coupure-electricite-longue.jpg"
@@ -109,4 +109,4 @@ Une coupure d'électricité qui dure plus de 72 heures change de catégorie et d
 
 Le kit 72h est pensé pour cette durée : il intègre éclairage, communication, alimentation sans frigo et de quoi rester au chaud. Si vous l'avez, vous traversez ces 72 premières heures sans stress. Si vous ne l'avez pas, c'est le moment de le constituer.
 
-*Sources : Enedis (« Je n'ai plus d'électricité : les bons gestes à adopter »), Santé publique France (« Comment réduire le risque d'intoxication au monoxyde de carbone ? »), Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr), Generali, Résilience-Urbaine.com, Mouton-Résilient.com, Darty, EcoFlow.*
+*Sources : Enedis (« Je n'ai plus d'électricité : les bons gestes à adopter »), Santé publique France (« Comment réduire le risque d'intoxication au monoxyde de carbone ? »), Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr).*

@@ -1,9 +1,9 @@
 ---
 title: "Trousse de premiers secours maison : ce qu'il faut vraiment dedans (et ce qu'on peut virer)"
-seo_title: "Trousse de Premiers Secours Maison : Ce qu'il Faut Vraiment"
+seo_title: "Trousse de premiers secours maison : ce qu'il faut vraiment"
 description: "Ce que la vraie trousse de premiers secours doit contenir, pourquoi la trousse du commerce ne suffit pas, et comment la monter soi-même sans se ruiner."
 date: 2025-04-15
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["premiers-secours", "trousse", "survie", "urgence", "kit", "atelier"]
 rubrique: "atelier"
 image: "/images/atelier/trousse-premiers-secours.jpg"
@@ -20,7 +20,7 @@ Monter une trousse de premiers secours vraiment efficace coûte peu et se fait v
 
 ## Pourquoi la trousse du commerce ne suffit pas
 
-En France, les sapeurs-pompiers mettent en moyenne 15 minutes et 9 secondes à arriver sur les lieux, toutes interventions confondues (statistiques 2025 de la DGSCGC, ministère de l'Intérieur). Ta trousse doit te permettre de stabiliser une situation pendant ce temps d'attente : le but est de tenir jusqu'à l'arrivée des secours, sans jouer au chirurgien.
+Entre ton appel et l'arrivée des secours, il s'écoule toujours plusieurs minutes, et parfois bien plus selon l'endroit où tu vis et la charge des équipes ce jour-là. Ta trousse doit te permettre de stabiliser une situation pendant ce temps d'attente : le but est de tenir jusqu'à l'arrivée des secours, sans jouer au chirurgien.
 
 Les kits du commerce ont deux défauts majeurs. D'abord, ils sont calibrés pour les accidents bénins du quotidien (petite coupure, ampoule) mais rarement pour les situations qui comptent vraiment (hémorragie, brûlure étendue, choc). Ensuite, ils contiennent souvent du matériel inutile qui prend de la place et mange le budget au détriment de ce qui est réellement utile.
 
@@ -126,4 +126,4 @@ La liste complète tient sur une image : imprime-la, puis glisse-la dans ta trou
 
 [Télécharger la fiche technique](/ressources/atelier/trousse-premiers-secours.png)
 
-*Sources : Légifrance, arrêté du 24 décembre 1998 (thermomètres médicaux à mercure), DGSCGC, statistiques des services d'incendie et de secours (données 2025), Croix-Rouge française (« Trousse de secours : que doit-elle contenir ? », « Que faire en cas de brûlure ? »), Sifflet de Survie, La Boutique du Survivaliste, Matériel-Aventure, France-Pharmacies, HiFamilies.*
+*Sources : Légifrance, arrêté du 24 décembre 1998 (thermomètres médicaux à mercure), Croix-Rouge française (« Trousse de secours : que doit-elle contenir ? », « Que faire en cas de brûlure ? »).*

@@ -1,9 +1,9 @@
 ---
 title: "Riz aux haricots façon survie : le duo qui a nourri des générations"
-seo_title: "Recette Survie : Riz aux Haricots Sans Électricité"
+seo_title: "Recette de survie : riz aux haricots sans électricité"
 description: "Deux ingrédients, une casserole, zéro électricité : une recette de survie à toute épreuve, prête en 40 min, avec des ingrédients qui tiennent des années."
 date: 2025-02-01
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["recette", "survie", "riz", "haricots", "sans-electricite", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/riz-haricots-survie.jpg"
@@ -134,4 +134,4 @@ Une page suffit pour toute la recette : affiche-la près des plaques ou range-la
 
 [Télécharger la fiche recette riz aux haricots](/ressources/recettes/riz-haricots-survie.png)
 
-*Sources : Santé publique France (« 50 petites astuces pour manger mieux et bouger plus ») ; Santé Canada (« Les lectines dans les légumineuses sèches ») ; USDA FSIS (« Shelf-Stable Food Safety ») ; Backdoor Survival, Modern Survival Blog, Ask a Prepper, Survival Sullivan.*
+*Sources : Santé publique France (« 50 petites astuces pour manger mieux et bouger plus ») ; Santé Canada (« Les lectines dans les légumineuses sèches ») ; USDA FSIS (« Shelf-Stable Food Safety »).*

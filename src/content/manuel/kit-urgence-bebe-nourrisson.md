@@ -3,7 +3,7 @@ title: "Kit d'urgence bébé et nourrisson : ce que le kit standard ne couvre pa
 seo_title: "Kit d'urgence bébé : ce que le kit 72h ne prévoit pas"
 description: "La liste officielle du kit 72h prévoit petits pots et lait infantile, et c'est à peu près tout. Voici comment compléter ton kit par âge, du biberon au stock."
 date: 2026-08-13
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["kit urgence", "bébé", "nourrisson", "biberon", "manuel"]
 rubrique: "manuel"
 image: "/images/articles/kit-urgence-bebe-nourrisson.jpg"
@@ -66,7 +66,7 @@ Une boîte de lait en poudre entamée ne se garde qu'environ un mois (parfois mo
 
 Ce module bébé complète ton [kit d'urgence 72h](/manuel/kit-urgence-72h) déjà en place, et se transporte facilement dans ton [sac d'évacuation](/manuel/sac-evacuation) si vous devez partir vite. Pour la partie eau du foyer, notre guide sur [stocker l'eau en appartement](/manuel/stocker-eau-appartement) t'aide à calculer les volumes au-delà du seul biberon. Et si un incident survient malgré tout, les [gestes de premiers secours](/manuel/premiers-secours-gestes-qui-sauvent) restent la même base, adaptée à la fragilité d'un nourrisson.
 
-Côté matériel, quelques repères concrets : du [lait infantile 1er âge en poudre](https://www.amazon.fr/s?k=lait+infantile+1er+age+poudre&tag=survivalix31-21) en format voyage pour le stock d'urgence, une [eau minérale spéciale nourrissons](https://www.amazon.fr/s?k=eau+minerale+nourrisson&tag=survivalix31-21) à garder à part du reste du foyer, une [gigoteuse chaude](https://www.amazon.fr/s?k=gigoteuse+hiver+bebe&tag=survivalix31-21) pour les nuits sans chauffage, à la place d'une couverture, et un [thermomètre électronique bébé à embout souple](https://www.amazon.fr/s?k=thermometre+electronique+bebe+embout+souple&tag=survivalix31-21) pour une mesure fiable.
+Côté matériel, quelques repères concrets : du [lait infantile 1er âge en poudre](https://www.amazon.fr/s?k=lait+infantile+1er+age+poudre&tag=survivalix31-21) en format voyage pour le stock d'urgence, une eau minérale spéciale nourrissons à garder à part du reste du foyer, une gigoteuse chaude pour les nuits sans chauffage, à la place d'une couverture, et un thermomètre électronique bébé à embout souple pour une mesure fiable.
 
 Revois le module bébé à chaque changement de tranche d'âge : ce stock suit la croissance de l'enfant, bien plus vite que celle du reste de la famille.
 

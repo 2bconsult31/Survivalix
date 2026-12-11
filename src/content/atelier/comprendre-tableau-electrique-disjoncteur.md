@@ -1,9 +1,9 @@
 ---
 title: "Ton disjoncteur a sauté : comprendre ton tableau électrique et le réarmer sans risque"
-seo_title: "Disjoncteur qui Saute : Comprendre et Réarmer son Tableau"
+seo_title: "Disjoncteur qui saute : comprendre et réarmer son tableau"
 description: "Différentiel, divisionnaire, disjoncteur de branchement : à quoi sert chaque élément de ton tableau électrique, et comment réarmer sans te mettre en danger."
 date: 2025-04-23
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["electricite", "tableau", "reparation", "appartement"]
 rubrique: "atelier"
 duree: "8 min"
@@ -62,4 +62,4 @@ Si le disjoncteur a sauté à cause d'une panne plus large ou d'une coupure de c
 
 Et pour les autres pépins qui tombent toujours un dimanche soir, l'Atelier a aussi ses tutos [fuite d'eau](/atelier/reparer-fuite-eau-urgence) et [vitre cassée](/atelier/vitre-cassee-reparation-urgence).
 
-*Sources : Enedis (« Qu'est-ce que le disjoncteur de branchement ? A quoi sert-il ? », « Le compteur Linky disjoncte et affiche le message PUISS DEPASSEE, que faire ? ») ; INRS (« Risques électriques. Accidents d'origine électrique », « L'électricité ») ; Promotelec ; Legrand, ENGIE, Selectra, Sparx Élec.*
+*Sources : Enedis (« Qu'est-ce que le disjoncteur de branchement ? A quoi sert-il ? », « Le compteur Linky disjoncte et affiche le message PUISS DEPASSEE, que faire ? ») ; INRS (« Risques électriques. Accidents d'origine électrique », « L'électricité ») ; Promotelec.*

@@ -3,7 +3,7 @@ title: "Canicule et réseau électrique : pourquoi ton courant peut sauter cet �
 seo_title: "Canicule 2026 : Risque de Coupure de Courant, le Réflexe"
 description: "Canicule de l'été 2026, câbles souterrains qui surchauffent, des dizaines de milliers de foyers déjà privés de courant : ce qu'il faut savoir et faire."
 date: 2026-07-14
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["canicule", "electricite", "2026", "radar"]
 rubrique: "radar"
 image: "/images/radar/canicule-reseau-electrique-2026.jpg"
@@ -44,4 +44,4 @@ Pour tenir plusieurs heures ou plusieurs jours sans électricité en appartement
 
 Une coupure de courant en pleine canicule cumule les problèmes : plus de ventilateur (un [ventilateur à batterie](https://www.amazon.fr/s?k=ventilateur+portable+batterie&tag=survivalix31-21) chargé à l'avance prend le relais), plus de frigo pour garder l'eau fraîche, parfois plus d'ascenseur pour les personnes à mobilité réduite dans les étages. Notre article sur [comment tenir la chaleur en appartement](/radar/canicule-ville-2026) reste la référence pour la partie santé et confort thermique : garde-le sous la main avec celui-ci si un épisode combine chaleur et coupure.
 
-*Sources : Santé publique France (bulletins canicule régionaux 2026), RTE (communiqué de juin 2026, schéma décennal de développement du réseau 2025), Enedis (cité par l'AFP, juin 2026), Météo-France (vigilance canicule), Santé publique France (bulletins canicule 2026), FDA (« Sécurité sanitaire des aliments lors de pannes d'électricité »), L'EnerGeek, Hello Watt, Selectra (juillet 2026).*
+*Sources : Santé publique France (bulletins canicule régionaux 2026), RTE (communiqué de juin 2026, schéma décennal de développement du réseau 2025), Enedis (cité par l'AFP, juin 2026), Météo-France (vigilance canicule), Santé publique France (bulletins canicule 2026), FDA (« Sécurité sanitaire des aliments lors de pannes d'électricité »).*

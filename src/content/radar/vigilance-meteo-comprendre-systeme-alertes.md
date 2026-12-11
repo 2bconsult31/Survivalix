@@ -3,7 +3,7 @@ title: "Vigilance orange, rouge, jaune : ce que le système d'alerte météo dit
 seo_title: "Vigilance météo France : comprendre les couleurs d'alerte"
 description: "Orages en série fin août 2026 : ce que chaque couleur de vigilance météo signifie vraiment, et ce qu'il faut faire selon le niveau annoncé sur la carte."
 date: 2026-08-31
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["vigilance", "meteo", "alerte", "orages", "radar"]
 rubrique: "radar"
 image: "/images/radar/vigilance-meteo-comprendre-systeme-alertes.jpg"
@@ -40,7 +40,7 @@ Le rouge, lui, ne se négocie pas : suis les consignes diffusées, quelles qu'el
 
 ## Où consulter la vraie carte
 
-La carte officielle est mise à jour au moins deux fois par jour, à 6h et 16h, sur vigilance.meteofrance.fr, la seule source à considérer comme fiable en temps réel, devant les relais presse qui peuvent avoir un train de retard sur les mises à jour. Une [radio météo à piles](https://www.amazon.fr/s?k=radio+meteo+a+piles&tag=survivalix31-21) reste une bonne option de secours pour recevoir les bulletins si internet et électricité flanchent en même temps.
+La carte officielle est mise à jour au moins deux fois par jour, à 6h et 16h, sur vigilance.meteofrance.fr, la seule source à considérer comme fiable en temps réel, devant les relais presse qui peuvent avoir un train de retard sur les mises à jour. Une radio météo à piles reste une bonne option de secours pour recevoir les bulletins si internet et électricité flanchent en même temps.
 
 Le guide « Tous responsables », publié par le gouvernement fin 2025, renvoie d'ailleurs vers la carte de vigilance dans ses réflexes face aux risques ([on l'a décortiqué ici](/radar/guide-gouvernement-france-2025)) : comprendre ce système fait partie des réflexes de base. Ouvre la carte dès aujourd'hui et repère ton département.
 

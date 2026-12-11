@@ -1,9 +1,9 @@
 ---
 title: "Stocker l'eau en appartement : combien, comment, et dans quoi (guide complet)"
-seo_title: "Stocker l'Eau en Appartement : Guide Complet 2025"
+seo_title: "Stocker l'eau en appartement : le guide complet"
 description: "Bouteilles, verre ou robinet ? Tout ce qu'il faut savoir pour constituer une vraie réserve d'eau potable en appartement. Guide pratique, sources vérifiées."
 date: 2025-11-01
-updated: 2026-11-13
+updated: 2026-12-11
 tags: ["eau", "stockage", "appartement", "kit-72h", "debutant"]
 rubrique: "manuel"
 image: "/images/articles/stocker-eau-appartement.jpg"
@@ -137,4 +137,4 @@ Le repère officiel est de 6 litres par personne pour 72 heures, soit 2 litres p
 
 Gardez des bouteilles du commerce fermées, dans un endroit frais et sombre : sous un lit, au fond d'un placard ou d'une armoire, recouvertes d'un drap ou d'un carton. Tenez-les à distance des sources de chaleur et des produits ménagers, et ne les posez pas directement sur un sol froid. Elles se conservent jusqu'à la date imprimée : consommez les plus anciennes et remplacez-les au fur et à mesure.
 
-*Sources : SGDSN, "Tous responsables" (2025), ANSES (« Bonnes pratiques de consommation de l'eau du robinet »), ARS Guadeloupe (« Procédure de désinfection de l'eau hors réseau », 2017), ARS Mayotte et ARS Provence-Alpes-Côte d'Azur (ébullition 5 minutes à couvert), Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr), Résilience-Urbaine.com, Mouton-Résilient.com, Urban Survival District, La Survie.*
+*Sources : SGDSN, "Tous responsables" (2025), ANSES (« Bonnes pratiques de consommation de l'eau du robinet »), ARS Guadeloupe (« Procédure de désinfection de l'eau hors réseau », 2017), ARS Mayotte et ARS Provence-Alpes-Côte d'Azur (ébullition 5 minutes à couvert), Gouvernement, kit d'urgence 72 h (info.gouv.fr, georisques.gouv.fr).*
