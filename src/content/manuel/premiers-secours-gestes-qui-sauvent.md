@@ -1,9 +1,9 @@
 ---
 title: "Premiers secours : les gestes qui sauvent (expliqués simplement)"
-seo_title: "Premiers secours : les gestes qui sauvent"
+seo_title: "Gestes de premiers secours : les 5 situations à connaître"
 description: "Étouffement, hémorragie, arrêt cardiaque, brûlure : les gestes de premiers secours expliqués simplement, sans jargon. Ce qui compte quand ça compte."
 date: 2025-01-29
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["santé", "urgence", "famille", "debutant"]
 rubrique: "manuel"
 image: "/images/articles/premiers-secours-gestes-qui-sauvent.jpg"
@@ -17,6 +17,8 @@ Dans ces trois secondes-là, personne ne va chercher son téléphone pour lire u
 Et face à un accident, beaucoup de témoins restent les bras ballants. Rarement par indifférence : le plus souvent, personne ne leur a jamais montré, en vrai, les trois ou quatre gestes qui font la différence.
 
 Cet article ne remplace pas une formation. Mais il peut faire la différence entre "je ne savais pas quoi faire" et "j'ai au moins essayé quelque chose".
+
+> **Sur quoi s'appuie cette fiche.** Les gestes décrits ici suivent les recommandations de premiers secours de la Sécurité civile (DGSCGC, ministère de l'Intérieur) et les fiches de la Croix-Rouge française. Ils ont été relus et vérifiés le 11 décembre 2026. En cas d'urgence, appelle d'abord le **15**, le **18** ou le **112** : la personne au bout du fil te guide geste par geste.
 
 ## Avant le geste : la logique PAS
 
@@ -41,7 +43,11 @@ Il porte les mains à sa gorge, ne parvient plus à parler ni à tousser. Le cer
 
 Penche la personne vers l'avant en lui soutenant le thorax, et donne jusqu'à cinq claques franches entre les omoplates, avec le plat de la main. Le bouchon résiste ? Enchaîne avec jusqu'à cinq compressions abdominales (la fameuse méthode de Heimlich) : place-toi derrière elle, un poing fermé au creux de l'estomac, entre le nombril et le bas du sternum, l'autre main par-dessus, et tire d'un coup sec vers toi et vers le haut. Toujours rien ? Alterne claques et compressions. Dès qu'elle tousse, parle ou respire à nouveau, tu arrêtes. Ensuite, direction un avis médical, même si tout a l'air rentré dans l'ordre.
 
-Si elle perd connaissance à un moment donné, allonge-la au sol et commence un massage cardiaque (détaillé juste après) en appelant les secours si ce n'est pas déjà fait.
+Deux cas changent la technique. Pour une femme enceinte en fin de grossesse, ou une personne trop corpulente pour que tes bras fassent le tour de son ventre, les compressions se font sur la poitrine, au même endroit que pour un massage cardiaque, et non sur le ventre. Pour un bébé, les gestes sont différents et plus délicats : appelle immédiatement le 15, qui te guidera, et apprends-les en formation.
+
+Même bien faites, les compressions peuvent abîmer un organe : c'est pour ça que l'avis médical, après coup, n'est pas une option.
+
+Si la personne perd connaissance à un moment donné, allonge-la au sol et commence un massage cardiaque (détaillé juste après) en appelant les secours si ce n'est pas déjà fait.
 
 ### Une hémorragie qui ne ralentit pas
 
@@ -53,7 +59,7 @@ Dans les cas les plus graves, où la compression ne suffit pas sur un membre, un
 
 ### Un arrêt cardiaque
 
-La personne ne réagit à rien, ne respire pas ou émet des sortes de râles irréguliers (des "gasps"). C'est la situation où le massage cardiaque change tout.
+La personne ne réagit à rien, ne respire pas ou émet des sortes de râles irréguliers (des "gasps"). C'est la situation où le massage cardiaque change tout. Appelle le 15, le 18 ou le 112 (mets le haut-parleur pour garder les mains libres) et, si quelqu'un est avec toi, envoie-le chercher un défibrillateur.
 
 Place tes deux mains l'une sur l'autre, au centre de la poitrine, bras tendus. Appuie fort et vite : entre 100 et 120 compressions par minute, sur 5 à 6 centimètres de profondeur. Continue sans t'arrêter jusqu'à l'arrivée des secours, ou jusqu'à épuisement complet.
 
@@ -77,7 +83,7 @@ Elle ne réagit ni à ta voix ni à une stimulation, mais respire sans difficult
 
 Tu viens de lire comment faire un massage cardiaque. Tu ne sais pas encore le faire. Le bon rythme et la bonne pression se sentent avec les mains, et aucun écran ne te les apprendra.
 
-Combler cet écart prend deux heures et peut ne pas coûter un centime. La sensibilisation "Gestes qui sauvent" dure 2 heures, s'adresse à tout le monde dès 10 ans, et des sessions gratuites sont régulièrement organisées par les pompiers, les associations agréées ou les préfectures. Le PSC (Premiers secours citoyen, l'ex-PSC1 rebaptisé en 2024), plus complet, dure au moins 7 heures et est dispensé par la Croix-Rouge, les pompiers et d'autres organismes habilités partout en France.
+Combler cet écart prend deux heures et peut ne pas coûter un centime. La sensibilisation "Gestes qui sauvent" dure 2 heures et s'adresse à tout le monde dès 10 ans, selon le ministère de l'Intérieur. Pompiers, associations agréées, mairies ou préfectures en organisent régulièrement, souvent gratuitement : renseigne-toi auprès de ta mairie ou de la préfecture de ton département. Le PSC (Premiers secours citoyen, l'ex-PSC1 rebaptisé en 2024), plus complet, dure au moins 7 heures et est dispensé par la Croix-Rouge, les pompiers et d'autres organismes habilités partout en France.
 
 Et depuis la loi du 3 juillet 2020, toute personne qui vient bénévolement en aide à quelqu'un en danger grave a le statut de "citoyen sauveteur". Concrètement : on ne peut pas te reprocher un geste imparfait fait pour aider, sauf faute lourde ou intentionnelle. Bref, la maladresse de bonne foi n'est pas un délit.
 
@@ -85,6 +91,6 @@ Une [trousse de premiers secours](https://www.amazon.fr/s?k=trousse+premiers+sec
 
 Un geste imparfait, tenté à temps, vaut toujours mieux qu'aucun geste. Prochaine étape : trouve une session « Gestes qui sauvent » près de chez toi et inscris-toi.
 
-*Sources : Croix-Rouge française (dont « Que faire en cas de brûlure ? »), Fédération française de cardiologie (« Arrêt cardiaque : le pire est de ne rien faire »), Ministère de l'Intérieur — Sécurité civile (dont « Gestes qui sauvent »), DGSCGC (« Recommandations de premiers secours », 2021), SGDSN, Légifrance (loi n° 2020-840 du 3 juillet 2020 sur le citoyen sauveteur ; arrêté du 15 juin 2024 sur les Premiers secours citoyen).*
+*Sources : Croix-Rouge française (dont « Que faire en cas de brûlure ? »), Fédération française de cardiologie (« Arrêt cardiaque : le pire est de ne rien faire »), Ministère de l'Intérieur — Sécurité civile (dont « Gestes qui sauvent »), DGSCGC (« Recommandations de premiers secours », 2021, dont obstruction des voies aériennes), ministère de l'Intérieur (sensibilisation « Gestes qui sauvent », 2024), SGDSN, Légifrance (loi n° 2020-840 du 3 juillet 2020 sur le citoyen sauveteur ; arrêté du 15 juin 2024 sur les Premiers secours citoyen).*
 
 *Cet article est fourni à titre informatif et ne remplace en aucun cas une formation aux premiers secours ni un avis médical professionnel. En cas d'urgence vitale, appelez immédiatement le 15, le 18 ou le 112.*
