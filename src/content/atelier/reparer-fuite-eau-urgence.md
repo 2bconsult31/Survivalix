@@ -1,9 +1,9 @@
 ---
 title: "Réparer une fuite d'eau en urgence, avant l'arrivée du plombier"
-seo_title: "Fuite d'Eau Urgence : Réparation Provisoire Étape par Étape"
+seo_title: "Fuite d'eau : la colmater en urgence avant le plombier"
 description: "Vendredi soir, plombier injoignable avant lundi : voici comment colmater une fuite d'eau en urgence, avec le bon matériel et sans aggraver les dégâts."
 date: 2025-04-09
-updated: 2026-10-17
+updated: 2026-12-11
 tags: ["plomberie", "urgence", "reparation", "appartement"]
 rubrique: "atelier"
 duree: "10 min"
@@ -17,7 +17,7 @@ Les gestes qui suivent limitent les dégâts, et dans pas mal de cas ils suffise
 
 ## Le geste absolu avant tout le reste
 
-Avant de penser réparation, il faut couper l'eau. Toujours. Une fuite qui continue de couler pendant qu'on tente d'agir aggrave les dégâts, complique l'accès à la zone, et, si l'eau approche d'une prise, d'une multiprise ou d'un appareil branché, ajoute un risque d'électrisation et de court-circuit : dans ce cas, coupe aussi le courant au disjoncteur général avant de mettre les mains dans la zone mouillée.
+Avant de penser réparation, il faut couper l'eau. Toujours. Une fuite qui continue de couler pendant qu'on tente d'agir aggrave les dégâts, complique l'accès à la zone, et, si l'eau approche d'une prise, d'une multiprise ou d'un appareil branché, ajoute un risque d'électrisation et de court-circuit : dans ce cas, coupe aussi le courant au disjoncteur général avant de mettre les mains dans la zone mouillée, à condition de pouvoir l'atteindre sans marcher dans l'eau. Si le tableau électrique est lui-même mouillé ou les pieds dans l'eau, n'y touche pas : sors de la zone et appelle les pompiers (18 ou 112).
 
 Localise le robinet d'arrêt général (en général juste à côté du compteur d'eau, à l'entrée du logement ou dans un local technique) et ferme-le : on tourne le volant dans le sens des aiguilles d'une montre, ou, pour une vanne quart de tour, on bascule le levier en travers du tuyau. Si tu ne l'as jamais identifié avant aujourd'hui, note son emplacement une fois la crise passée : un robinet grippé qu'on découvre au pire moment est un classique qu'on peut éviter.
 
@@ -53,10 +53,10 @@ Le collier de réparation en inox avec joint intérieur est la solution provisoi
 
 Comme pour un [kit d'urgence 72h](/manuel/kit-urgence-72h), la meilleure réparation est celle pour laquelle tu es déjà équipé :
 
-- [Ruban auto-amalgamant en silicone](https://www.amazon.fr/s?k=ruban+auto-amalgamant+silicone+plomberie&tag=survivalix31-21)
-- [Mastic époxy bicomposant](https://www.amazon.fr/s?k=mastic+epoxy+bicomposant+plomberie&tag=survivalix31-21)
-- [Collier de réparation inox](https://www.amazon.fr/s?k=collier+de+reparation+inox+plomberie&tag=survivalix31-21)
-- [Ruban téflon (PTFE)](https://www.amazon.fr/s?k=ruban+teflon+ptfe+plomberie&tag=survivalix31-21) pour les filetages
+- Du [ruban auto-amalgamant en silicone](https://www.amazon.fr/s?k=ruban+auto-amalgamant+silicone+plomberie&tag=survivalix31-21)
+- Du mastic époxy bicomposant
+- Un collier de réparation en inox
+- Du ruban téflon (PTFE) pour les filetages
 - Une clé à molette et une pince multiprise
 - Des chiffons absorbants et un récipient pour l'eau résiduelle ; le [ruban adhésif résistant de ton sac d'évacuation](/manuel/sac-evacuation) peut aussi dépanner ponctuellement en attendant mieux
 
@@ -71,6 +71,16 @@ Toutes les fuites ne se règlent pas soi-même, et il ne faut pas s'entêter dan
 - Une canalisation visiblement très corrodée ou fissurée sur une longueur importante
 - Toute odeur de gaz associée à la zone humide : là, on lâche la clé à molette : on ouvre les fenêtres, on ferme l'arrivée de gaz si c'est faisable sans risque, on ne touche ni aux interrupteurs ni aux appareils électriques, on ne fait aucune flamme, puis on sort du logement et on appelle Urgence Sécurité Gaz (0 800 47 33 33, gratuit, 24h/24) depuis l'extérieur, ou le 112 en cas de danger immédiat
 
-Dans tous les autres cas, une réparation provisoire bien posée tient largement le temps d'attendre un rendez-vous en semaine avec le plombier, sans inondation d'ici lundi. (Pour une inondation due à une crue ou à de fortes pluies, c'est une autre histoire : lis notre guide [inondation dans son logement](/manuel/inondation-logement-que-faire).)
+## Le dégât des eaux : prévenir l'assurance et les voisins
 
-*Sources : GRDF (« Que faire en cas d'urgence gaz ? ») ; ministère de l'Intérieur, Sécurité civile (« Inondation ») ; Eau de Paris (règlement du service de l'eau) ; Castorama, EkoEnergy, MesDépanneurs.fr, Kolb Décoration.*
+Si l'eau a abîmé ton logement ou coulé chez le voisin du dessous, la réparation n'est que la moitié du travail. Préviens tout de suite le voisin concerné, et ton syndic ou ton propriétaire si tu es en copropriété ou locataire.
+
+Si tu as une assurance habitation, tu dois déclarer le sinistre dans les 5 jours ouvrés qui suivent sa découverte, selon service-public.fr (le Code des assurances fixe ce délai minimum, ton contrat peut prévoir plus). Un constat amiable « dégât des eaux », rempli avec le voisin s'il est touché, accélère le dossier : chaque assureur a son propre modèle. Avant d'éponger, prends des photos de la fuite et des dégâts, et garde les factures de ce que tu achètes pour la réparation provisoire.
+
+## Le bon réflexe pour la suite
+
+Dans tous les cas hors de ceux listés plus haut, une réparation provisoire bien posée tient largement le temps d'attendre un rendez-vous en semaine avec le plombier, sans inondation d'ici lundi. (Pour une inondation due à une crue ou à de fortes pluies, c'est une autre histoire : lis notre guide [inondation dans son logement](/manuel/inondation-logement-que-faire).)
+
+Ce soir, avant qu'une fuite ne te prenne de court, va repérer ton robinet d'arrêt général et vérifie qu'il tourne sans forcer.
+
+*Sources : GRDF (« Que faire en cas d'urgence gaz ? », Urgence Sécurité Gaz) ; ministère de l'Intérieur, Sécurité civile (« Inondation ») ; Eau de Paris (règlement du service de l'eau) ; service-public.fr (« Dégât des eaux : que faire ? ») ; Code des assurances, article L113-2 ; notices des fabricants pour les temps de durcissement des mastics et rubans.*
