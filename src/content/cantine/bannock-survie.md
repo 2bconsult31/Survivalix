@@ -1,6 +1,6 @@
 ---
 title: "Bannock : le pain de survie qui se fait à la poêle, sans four, sans excuse"
-seo_title: "Bannock : la recette du pain de survie sans four"
+seo_title: "Pain de survie à la poêle : la recette du bannock en 25 min"
 description: "Farine, eau, sel : le Bannock est le pain plat d'origine écossaise adopté par les trappeurs et cuit sur le feu. Recette complète, variantes et conseils."
 date: 2025-02-15
 updated: 2026-12-11
