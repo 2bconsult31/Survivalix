@@ -7,7 +7,7 @@ updated: 2026-12-18
 tags: ["noel", "incendie", "guirlandes", "monoxyde", "radar"]
 rubrique: "radar"
 image: "/images/radar/fetes-guirlandes-bougies-incendie.jpg"
-image_alt: "Illustration rétro d'un salon le soir de Noël : un sapin décoré d'une guirlande lumineuse, une bougie allumée posée loin des branches et une multiprise débranchée au pied du sapin"
+image_alt: "Illustration rétro d'un soir de Noël : un sapin décoré d'une guirlande lumineuse, une bougie allumée posée sur une table à distance des branches, et une main qui débranche la guirlande de la prise murale"
 source: "DGCCRF, ministère de l'Intérieur, Santé publique France"
 ---
 
