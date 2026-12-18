@@ -4,6 +4,11 @@
 // tant que le visiteur n'a pas accepté dans le bandeau BandeauCookies.astro).
 // Durée de vie des cookies limitée à 13 mois, le maximum recommandé par la CNIL (390 jours).
 // À placer juste après ConsentementDefaut. Partagé par Layout.astro et ArticleSEO.astro.
+//
+// Vercel Web Analytics (ajouté le 18 décembre 2026) : comptage des pages vues SANS cookie ni stockage
+// sur l'appareil, identifiant technique recalculé chaque jour, données agrégées. Il compte aussi les
+// visiteurs qui n'ont pas répondu au bandeau, pour connaître la vraie fréquentation. Par prudence
+// (droit d'opposition), rien n'est envoyé si le visiteur a cliqué « Refuser » dans le bandeau.
 interface Props { apresChargement?: boolean }
 const { apresChargement = false } = Astro.props;
 ---
@@ -33,4 +38,15 @@ const { apresChargement = false } = Astro.props;
       }
     }
   } catch (e) {}
+
+  // Vercel Web Analytics : file d'attente, et aucun envoi si le visiteur a refusé la mesure d'audience.
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function (evenement) {
+    try {
+      var c = JSON.parse(localStorage.getItem('sx-consentement') || 'null');
+      if (c && c.mesure === false) return null;
+    } catch (e) {}
+    return evenement;
+  });
 </script>
+<script is:inline defer src="/_vercel/insights/script.js"></script>
