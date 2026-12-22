@@ -259,6 +259,8 @@ export default async function handler(req, res) {
     // de l'assistant pour que le serveur reprenne là où il s'était arrêté (2 reprises au maximum).
     const conversation = [...messages];
     const blocsTexte = [];
+    let conteneur;
+    let refus = false;
     for (let reprise = 0; reprise <= MAX_REPRISES; reprise += 1) {
       const response = await fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
@@ -266,13 +268,20 @@ export default async function handler(req, res) {
           'Content-Type': 'application/json',
           'x-api-key': apiKey,
           'anthropic-version': '2023-06-01',
+          // Si un filtre de sécurité refuse la question, l'API la repose à un autre modèle autorisé.
+          'anthropic-beta': 'server-side-fallback-2026-07-01',
         },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-6',
-          max_tokens: 2000,
+          model: 'claude-sonnet-5-6',
+          // La réflexion du modèle (toujours active) compte dans cette limite : marge large.
+          max_tokens: 16000,
+          output_config: { effort: 'medium' },
+          fallbacks: 'default',
           system: SYSTEM_PROMPT,
           messages: conversation,
-          tools: [{ type: 'web_search_20250305', name: 'web_search' }],
+          tools: [{ type: 'web_search_20260318', name: 'web_search' }],
+          // Après une pause, la reprise doit utiliser le même conteneur que la recherche web.
+          ...(conteneur ? { container: conteneur } : {}),
         }),
       });
 
@@ -283,6 +292,12 @@ export default async function handler(req, res) {
       }
 
       const data = JSON.parse(text);
+      if (data.container?.id) conteneur = data.container.id;
+      if (data.stop_reason === 'refusal') {
+        refus = true;
+        console.error('[bunker] Réponse refusée par un filtre de sécurité :', JSON.stringify(data.stop_details || {}));
+        break;
+      }
       for (const block of data.content || []) {
         if (block.type === 'text' && typeof block.text === 'string') blocsTexte.push(block.text);
       }
@@ -292,6 +307,10 @@ export default async function handler(req, res) {
         break;
       }
       conversation.push({ role: 'assistant', content: data.content });
+    }
+
+    if (refus) {
+      return sendError(res, 422, 'Le Bunker ne peut pas répondre à cette question. En cas d’urgence, appelle le 112, le 15 ou le 18.');
     }
 
     // On ne renvoie au navigateur que le texte, en un seul bloc.
