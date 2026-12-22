@@ -3,7 +3,7 @@ title: "Trousse de premiers secours maison : ce qu'il faut vraiment dedans (et c
 seo_title: "Trousse de premiers secours maison : ce qu'il faut vraiment"
 description: "Ce que la vraie trousse de premiers secours doit contenir, pourquoi la trousse du commerce ne suffit pas, et comment la monter soi-même sans se ruiner."
 date: 2025-04-15
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["premiers-secours", "trousse", "survie", "urgence", "kit", "atelier"]
 rubrique: "atelier"
 image: "/images/atelier/trousse-premiers-secours.jpg"
@@ -12,6 +12,8 @@ difficulte: "Facile"
 duree: "15 min à assembler"
 materiel: "Boîte hermétique · Pansements · Désinfectant · Garrot"
 fiche_png: "/ressources/atelier/trousse-premiers-secours.png"
+en_bref:
+  texte: "Une trousse de premiers secours contient d'abord de quoi soigner une plaie : compresses stériles, pansements, sparadrap, bandes, désinfectant et sérum physiologique. Ajoute des gants jetables, un coussin hémostatique pour les gros saignements, une couverture de survie, des ciseaux, une pince à épiler et un thermomètre. Range-la au sec, hors de portée des enfants, et contrôle régulièrement les dates de péremption."
 ---
 
 La trousse de secours en plastique rouge offerte à Noël il y a six ans, jamais ouverte depuis, ne te servira pas à grand-chose. Les pansements sont périmés, le désinfectant a séché, et il manque précisément ce dont tu aurais besoin le jour où ça compte vraiment.

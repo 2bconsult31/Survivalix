@@ -3,11 +3,14 @@ title: "Les numéros d'urgence en France : lequel appeler, et pourquoi ça compt
 seo_title: "Numéros d'urgence en France : lequel appeler ?"
 description: "15, 17, 18, 112, 114 et six autres numéros que beaucoup ignorent. Le guide complet pour savoir lequel appeler en cas d'urgence, sans hésiter une seconde."
 date: 2026-09-18
-updated: 2026-10-16
+updated: 2026-12-22
 tags: ["numeros urgence", "15", "17", "18", "112", "manuel"]
 rubrique: "manuel"
 image: "/images/articles/numeros-urgence-france-lequel-appeler.jpg"
 image_alt: "Illustration vintage d'une main composant un numéro sur un téléphone à cadran, avec une liste de numéros d'urgence affichée à côté"
+en_bref:
+  texte: "Appelle le 15 pour une urgence médicale, le 17 pour la police, le 18 pour les pompiers. En cas de doute, ou ailleurs en Europe, compose le 112. Si tu es sourd ou malentendant, ou si parler te met en danger, écris un SMS au 114. Tous ces numéros sont gratuits."
+  source: "Service-public.fr ; urgence114.fr"
 ---
 
 La France compte bien plus que trois ou quatre numéros d'urgence : on en a retenu onze à garder sous le coude. Beaucoup de gens n'en connaissent qu'une partie, et hésitent entre deux d'entre eux au pire moment, celui où chaque seconde d'hésitation compte.

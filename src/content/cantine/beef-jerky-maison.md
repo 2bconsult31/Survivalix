@@ -3,7 +3,7 @@ title: "Beef Jerky maison : la viande séchée qui tient deux semaines sans frig
 seo_title: "Beef jerky maison : recette de viande séchée facile"
 description: "Recette de beef jerky maison : du bœuf maigre, une marinade relevée et un four à basse température pour un snack de rando qui se passe de frigo un moment."
 date: 2025-03-19
-updated: 2026-11-11
+updated: 2026-12-22
 tags: ["recette", "viande-sechee", "longue-conservation", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/beef-jerky-maison.jpg"
@@ -42,6 +42,9 @@ keywords:
   - "beef jerky"
   - "longue conservation"
   - "en-cas de randonnée"
+en_bref:
+  texte: "Le beef jerky est du bœuf maigre mariné, puis séché. Coupe-le en lanières de 3 à 4 mm, laisse-le mariner au moins 4 heures au réfrigérateur, puis fais-le bouillir 5 minutes dans sa marinade pour atteindre 71 °C à cœur. Sèche-le ensuite environ 4 heures au four à 70 °C. Il se garde environ 2 semaines à température ambiante, dans un contenant hermétique."
+  source: "USDA FSIS, « Jerky and Food Safety » ; National Center for Home Food Preservation"
 ---
 
 Aux États-Unis, le beef jerky se trouve couramment en sachet dans les stations-service, entre les chips et les barres chocolatées. Ce qu'on oublie souvent, c'est que ce snack ultra-populaire est directement hérité d'une technique de conservation vieille de plusieurs siècles. Les mêmes principes permettaient aux trappeurs et aux peuples des Andes (le "charqui", venu du quechua et ancêtre du mot "jerky") de faire voyager de la viande sans la moindre réfrigération.
