@@ -10,7 +10,8 @@ const {
   title, 
   description = "Survivalix — Le site de survie pour tout le monde. Guides pratiques, recettes, outils interactifs et humour post-apo.",
   image = "/og-image.jpg",
-  robots = "index, follow"
+  robots = "index, follow",
+  jsonld = null
 } = Astro.props;
 
 const url = Astro.url;
@@ -39,6 +40,8 @@ const url = Astro.url;
     <meta property="og:locale" content="fr_FR" />
     <meta property="og:site_name" content="Survivalix" />
     <meta name="robots" content={robots} />
+
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 
     <!-- Google Analytics : seulement après l'accord du visiteur, et après le rendu initial pour ne pas bloquer le LCP -->
     <MesureAudience apresChargement />

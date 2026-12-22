@@ -53,7 +53,7 @@ const RUBRIQUES_DATA = [
     "slug": "manuel",
     "onglet": "01",
     "titre": "Le Manuel",
-    "desc": "Guides de fond, checklists, méthodes éprouvées.",
+    "desc": "Guides de fond, plan familial, méthodes éprouvées.",
     "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <rect x=\"14\" y=\"6\" width=\"36\" height=\"52\" rx=\"2\" stroke=\"#F5A623\" stroke-width=\"1.5\"/> <rect x=\"14\" y=\"6\" width=\"8\" height=\"52\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <line x1=\"28\" y1=\"18\" x2=\"44\" y2=\"18\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"28\" y1=\"26\" x2=\"44\" y2=\"26\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"28\" y1=\"34\" x2=\"44\" y2=\"34\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"28\" y1=\"42\" x2=\"38\" y2=\"42\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <circle cx=\"18\" cy=\"20\" r=\"1.5\" fill=\"#F5A623\"/> <circle cx=\"18\" cy=\"32\" r=\"1.5\" fill=\"#F5A623\"/> <circle cx=\"18\" cy=\"44\" r=\"1.5\" fill=\"#F5A623\"/> </svg>"
   },
   {
@@ -81,7 +81,7 @@ const RUBRIQUES_DATA = [
     "slug": "outils",
     "onglet": "04",
     "titre": "Les Outils",
-    "desc": "Calculateurs, checklists interactives, générateurs.",
+    "desc": "Plan familial en ligne, calculateurs, générateurs.",
     "svg": "<svg viewBox=\"0 0 64 64\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <rect x=\"6\" y=\"6\" width=\"16\" height=\"16\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <rect x=\"26\" y=\"6\" width=\"16\" height=\"16\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <rect x=\"6\" y=\"26\" width=\"16\" height=\"16\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <rect x=\"26\" y=\"26\" width=\"16\" height=\"16\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <line x1=\"10\" y1=\"14\" x2=\"18\" y2=\"14\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"30\" y1=\"11\" x2=\"38\" y2=\"11\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"30\" y1=\"16\" x2=\"34\" y2=\"16\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <line x1=\"10\" y1=\"34\" x2=\"18\" y2=\"34\" stroke=\"#F5A623\" stroke-width=\"1.5\" stroke-linecap=\"round\"/> <circle cx=\"46\" cy=\"46\" r=\"10\" stroke=\"#F5A623\" stroke-width=\"1.5\" fill=\"none\"/> <line x1=\"53\" y1=\"53\" x2=\"58\" y2=\"58\" stroke=\"#F5A623\" stroke-width=\"2\" stroke-linecap=\"round\"/> </svg>"
   },
   {
@@ -93,6 +93,38 @@ const RUBRIQUES_DATA = [
   }
 ];
 
+// ---------- Fiche d'identité de la marque pour Google et les IA (données structurées) ----------
+// Une seule écriture du nom : « Survivalix ». sameAs : uniquement les comptes reliés depuis le site.
+const SITE = Astro.site?.toString().replace(/\/$/, '') ?? 'https://www.survivalix.fr';
+const identite = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE}/#organisation`,
+      name: 'Survivalix',
+      url: `${SITE}/`,
+      logo: { '@type': 'ImageObject', url: `${SITE}/logo-survivalix.png`, width: 600, height: 246 },
+      description: "Site d'information grand public sur la préparation aux risques du quotidien : kit d'urgence 72 h, plan familial de mise en sûreté, coupures, inondations, premiers secours et recettes de conservation, d'après les consignes officielles.",
+      email: 'contact@survivalix.fr',
+      founder: { '@type': 'Person', name: 'Boris Bendjemla', url: `${SITE}/a-propos#qui-ecrit` },
+      sameAs: [
+        'https://www.instagram.com/survivalix_off/',
+        'https://www.facebook.com/people/SurvivaliX/61592139130811/',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE}/#site`,
+      name: 'Survivalix',
+      url: `${SITE}/`,
+      inLanguage: 'fr-FR',
+      description: 'Le site de survie pour tout le monde : guides pratiques, outils gratuits et recettes pour se préparer aux coupures, inondations et alertes, sans tomber dans le survivalisme extrême.',
+      publisher: { '@id': `${SITE}/#organisation` },
+    },
+  ],
+};
+
 const rubriques = RUBRIQUES_DATA.map((r) => {
   const fichier = `/images/rubriques/${r.slug}.jpg`;
   return { ...r, illustration: existsSync(`public${fichier}`) ? fichier : null };
@@ -100,6 +132,7 @@ const rubriques = RUBRIQUES_DATA.map((r) => {
 ---
 
 <Layout
+  jsonld={identite}
   title="Survivalix : le site de survie pour tout le monde"
   description="Guides, recettes, calculateurs et IA de survie pour urbains curieux. Kit 72h, autonomie, prepping sans clichés ni blabla. Sourcé, décalé, pour tout le monde."
 >
