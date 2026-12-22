@@ -3,7 +3,7 @@ title: "Sauce tomate maison en bocaux : la conserve qui tient toute l'année"
 seo_title: "Sauce tomate en bocaux : recette et sécurité de conservation"
 description: "Recette de sauce tomate en bocaux au bain-marie, sans autoclave : la méthode sûre pour transformer un surplus de tomates en réserve à garder un an."
 date: 2025-04-02
-updated: 2026-10-17
+updated: 2026-12-22
 tags: ["recette", "conserve", "longue-conservation", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/sauce-tomate-conserve-maison.jpg"
@@ -38,6 +38,9 @@ keywords:
   - "conserve maison"
   - "bain-marie"
   - "longue conservation"
+en_bref:
+  texte: "Pour une sauce tomate en bocaux, utilise des tomates seules et 2 cuillères à soupe de jus de citron en bouteille par bocal d'1 litre : cette acidité empêche le botulisme. Compte 40 minutes de bain-marie à partir de la pleine ébullition, davantage en altitude. Les bocaux se gardent jusqu'à un an, au frais et à l'abri de la lumière. Au moindre doute à l'ouverture, jette sans goûter."
+  source: "USDA / National Center for Home Food Preservation ; ANSES"
 ---
 
 Chaque été, des kilos de tomates finissent à la poubelle parce que le jardin ou le marché en donne plus qu'on ne peut en manger frais. Au-delà du geste économique et anti-gaspillage, la mise en conserve est l'un des moyens les plus fiables de se constituer une vraie réserve alimentaire longue durée avec un produit qu'on cuisine déjà chaque semaine.

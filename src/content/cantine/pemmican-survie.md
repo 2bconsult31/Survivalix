@@ -3,7 +3,7 @@ title: "Pemmican : la recette amérindienne des réserves longue durée"
 seo_title: "Pemmican : la recette de survie longue conservation"
 description: "Recette du pemmican : viande séchée et graisse fondue pour une réserve d'énergie compacte, à préparer chez soi en respectant les règles d'hygiène."
 date: 2025-02-26
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["recette", "viande-sechee", "longue-conservation", "energie", "kit-72h", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/pemmican-survie.jpg"
@@ -38,6 +38,9 @@ keywords:
   - "longue conservation"
   - "kit 72h"
   - "énergie"
+en_bref:
+  texte: "Le pemmican est un mélange à poids égal de viande séchée et de graisse fondue. Chauffe d'abord le bœuf à 71 °C à cœur, sèche-le 6 à 8 heures au four, réduis-le en poudre, puis mélange-le à la graisse chaude. Fait maison, il se garde quelques semaines au frais et au sec, et plus longtemps au réfrigérateur ou au congélateur."
+  source: "USDA FSIS, « Jerky and Food Safety » (température de la viande)"
 ---
 
 En 1909, Robert Peary affirme avoir atteint le pôle Nord, un exploit encore discuté par les historiens, après des semaines en autonomie sur la banquise. Dans ses traîneaux, avec des biscuits de mer et du lait condensé, l'aliment star de la ration quotidienne : du pemmican. Un mélange de viande séchée et de graisse fondue, hérité des peuples autochtones d'Amérique du Nord, notamment des chasseurs de bison des Grandes Plaines, capable de nourrir un homme par des températures où presque tout le reste gèle, pourrit ou s'alourdit inutilement.

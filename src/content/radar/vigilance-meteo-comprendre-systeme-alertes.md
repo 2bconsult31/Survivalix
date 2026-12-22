@@ -3,11 +3,14 @@ title: "Vigilance orange, rouge, jaune : ce que le système d'alerte météo dit
 seo_title: "Vigilance météo France : comprendre les couleurs d'alerte"
 description: "Orages en série fin août 2026 : ce que chaque couleur de vigilance météo signifie vraiment, et ce qu'il faut faire selon le niveau annoncé sur la carte."
 date: 2026-08-31
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["vigilance", "meteo", "alerte", "orages", "radar"]
 rubrique: "radar"
 image: "/images/radar/vigilance-meteo-comprendre-systeme-alertes.jpg"
 image_alt: "Illustration vintage d'une carte de France avec des zones colorées de vigilance météo et un poste radio ambre"
+en_bref:
+  texte: "La vigilance météo compte quatre couleurs. Vert : rien à signaler. Jaune : sois attentif si ton activité est exposée à la météo. Orange : un phénomène dangereux est prévu, suis son évolution et adapte tes déplacements. Rouge : le phénomène est d'une intensité exceptionnelle, applique strictement les consignes officielles. La carte est mise à jour au moins deux fois par jour, à 6h et 16h, sur vigilance.meteofrance.fr."
+  source: "Météo-France"
 ---
 
 Tu vois orange sur la carte, tu t'inquiètes une seconde puis tu oublies. Tu vois jaune, tu n'y penses même pas. Les deux réactions ratent l'essentiel du système.

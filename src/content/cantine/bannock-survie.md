@@ -3,7 +3,7 @@ title: "Bannock : le pain de survie qui se fait à la poêle, sans four, sans ex
 seo_title: "Pain de survie à la poêle : la recette du bannock en 25 min"
 description: "Farine, eau, sel : le Bannock est le pain plat d'origine écossaise adopté par les trappeurs et cuit sur le feu. Recette complète, variantes et conseils."
 date: 2025-02-15
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["recette", "pain", "survie", "sans-four", "camping", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/bannock-survie.jpg"
@@ -43,6 +43,8 @@ keywords:
   - "sans four"
   - "camping"
   - "poêle"
+en_bref:
+  texte: "Le bannock est un pain de survie qui cuit à la poêle, sans four ni temps de repos. Mélange 300 g de farine, une cuillère à café de levure chimique, une de sel, 2 cuillères à soupe d'huile et 150 à 180 ml d'eau. Forme une galette de 2 cm d'épaisseur, puis cuis-la à feu moyen, 10 à 12 minutes d'un côté et 8 à 10 de l'autre. Réchaud et feu de bois : toujours dehors."
 ---
 
 Farine, eau, sel, un peu de graisse : la recette du Bannock mériterait presque d'être tatouée sur l'avant-bras. Elle se passe de levure de boulanger, de four et de temps de repos. Une poêle, une source de chaleur et une vingtaine de minutes de patience suffisent. Le résultat : un pain chaud, nourrissant, qui sent bon le feu de camp et qui peut littéralement te sauver la mise quand il n'y a plus rien d'autre à manger.
