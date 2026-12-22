@@ -1,6 +1,9 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+// Encadré « En bref » affiché en tête d'article (src/components/EnBref.astro)
+const enBref = z.object({ texte: z.string(), source: z.string().optional() }).optional();
+
 const manuel = defineCollection({
   loader: glob({ pattern: '**/*.md', base: 'src/content/manuel' }),
   schema: z.object({
@@ -12,6 +15,7 @@ const manuel = defineCollection({
     tags: z.array(z.string()),
     image: z.string().optional(),
     image_alt: z.string().optional(),
+    en_bref: enBref,
     rubrique: z.string().optional(),
     checklist: z.string().optional(),
     // Lien vers un modèle à imprimer (page du site), affiché en bouton dans la colonne de droite
@@ -30,6 +34,7 @@ const cantine = defineCollection({
     tags: z.array(z.string()),
     image: z.string().optional(),
     image_alt: z.string().optional(),
+    en_bref: enBref,
     recette_png: z.string().optional(),
     temps_prep: z.string().optional(),
     temps_cuisson: z.string().optional(),
@@ -61,6 +66,7 @@ const atelier = defineCollection({
     tags: z.array(z.string()),
     image: z.string().optional(),
     image_alt: z.string().optional(),
+    en_bref: enBref,
     fiche_png: z.string().optional(),
     difficulte: z.string().optional(),
     duree: z.string().optional(),
@@ -79,6 +85,7 @@ const radar = defineCollection({
     tags: z.array(z.string()),
     image: z.string().optional(),
     image_alt: z.string().optional(),
+    en_bref: enBref,
     source: z.string().optional(),
     source_url: z.string().optional(),
   })

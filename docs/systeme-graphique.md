@@ -57,6 +57,9 @@ Les h3 des articles portent un onglet « 2.1 » (1er h3 de la 2e partie), compt�
 ### Tampon — `.tampon`
 Courte mention en capitales, Special Elite, cadre de 2 px, légèrement de travers (−2,5°). Ambre sur fond noir, rouge brique sur fond papier (automatique dans `.papier` et `.lecture-papier`). Deux ou trois mots au plus : « À retenir », « Conseil Survivalix ».
 
+### Encadré « En bref »
+En tête d'article, avant l'introduction : la réponse en 2 à 4 phrases, puis la source. Filet noir, bord haut et onglet ambre. Se remplit avec le champ `en_bref` du frontmatter (`texte`, et `source` si le texte contient une consigne ou un chiffre officiel), affiché par `src/components/EnBref.astro`. Tout ce qui y figure doit aussi être dans l'article, avec les mêmes chiffres.
+
 ### Encadré « À retenir »
 - **Sur le papier (articles)** : toute citation markdown (`>`) devient une fiche de consigne (double filet noir) avec le tampon « À retenir ». Ne l'utiliser que pour une consigne ou un conseil à retenir, pas pour une citation.
 - **Sur fond noir** : `.encadre-consigne` (double filet ambre) avec un `<span class="tampon">` en premier enfant, posé sur le bord. Utilisé pour les conseils des calculateurs et le conseil du résultat du quiz.

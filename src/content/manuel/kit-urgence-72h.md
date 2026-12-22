@@ -3,12 +3,15 @@ title: "Kit d'urgence 72h : la liste complète (sourcée, sans blabla)"
 seo_title: "Kit d'urgence 72h : la liste complète et sourcée"
 description: "La liste complète du kit 72h, poste par poste et sourcée, plus une checklist à imprimer gratuitement. Pour être prêt sans jouer les survivalistes."
 date: 2025-01-15
-updated: 2026-11-13
+updated: 2026-12-22
 tags: ["debutant", "kit", "urgence", "appartement"]
 rubrique: "manuel"
 image: "/images/articles/kit-urgence-72h.jpg"
 image_alt: "Kit d'urgence 72h : radio, lampe, trousse de secours, conserves et eau"
 checklist: "/ressources/checklist-kit-72h.png"
+en_bref:
+  texte: "Un kit d'urgence 72h permet de tenir trois jours chez soi : 6 litres d'eau par personne, de quoi manger sans cuisson et un ouvre-boîte manuel. Ajoute une lampe et une radio à piles, une batterie externe, une trousse de secours, tes médicaments, une couverture de survie, des copies de tes papiers et un peu d'espèces. Range-le dans un endroit facile d'accès et vérifie-le deux fois par an."
+  source: "SGDSN, guide « Tous responsables » ; info.gouv.fr"
 ---
 
 Il y a eu cette tempête qui a coupé l'électricité trois jours. Ces inondations qui ont bloqué les routes. Ce long weekend où les supermarchés étaient vides avant même qu'on comprenne ce qui se passait.

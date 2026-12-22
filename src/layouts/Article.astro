@@ -6,6 +6,7 @@ import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import '../styles/global.css';
 import ArticleSEO from '../components/ArticleSEO.astro';
+import EnBref from '../components/EnBref.astro';
 import RelatedArticles from '../components/RelatedArticles.astro';
 
 interface Props {
@@ -110,6 +111,7 @@ const pageTitle = frontmatter.seo_title || frontmatter.title;
 
     <div class="article-body">
       <article class="article-content lecture-papier">
+        <EnBref enBref={frontmatter.en_bref} />
         <slot />
       </article>
 

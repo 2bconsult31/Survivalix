@@ -575,7 +575,7 @@ button {
 }
 
 .lecture-papier p { margin-bottom: 1.4rem; }
-.lecture-papier > p:first-child { font-size: 1.25rem; line-height: 1.7; }
+.lecture-papier > :is(p:first-child, .en-bref + p) { font-size: 1.25rem; line-height: 1.7; }
 
 .lecture-papier h2 {
   color: var(--encre);
@@ -704,6 +704,28 @@ button {
   padding: 0.1rem 0.7rem;
 }
 :is(.papier, .lecture-papier) .tampon { color: var(--rouge); }
+
+/* Encadré « En bref » en tête d'article (src/components/EnBref.astro) :
+   filet simple et onglet ambre plein, pour ne pas le confondre avec « À retenir ». */
+.lecture-papier .en-bref {
+  position: relative;
+  margin: 0.6rem auto 2.4rem;
+  padding: 1.7rem 1.4rem 1.1rem;
+  background-color: #FFF8E9;
+  border: 2px solid var(--encre);
+  border-top: 6px solid var(--ambre);
+}
+.lecture-papier .en-bref p { margin: 0; max-width: none; }
+.lecture-papier .en-bref .tampon {
+  position: absolute;
+  top: -1.15rem;
+  left: 1rem;
+  transform: none;
+  background-color: var(--ambre);
+  color: var(--noir);
+  border-color: var(--encre);
+}
+.lecture-papier .en-bref .en-bref-source { margin-top: 0.7rem; font-size: 0.85rem; line-height: 1.4; }
 
 /* Encadré de consigne sur fond noir : double filet et tampon posé sur le bord.
    Variante sombre de l'encadré « À retenir » des articles. */
