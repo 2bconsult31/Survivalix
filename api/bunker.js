@@ -71,6 +71,8 @@ RÈGLES DE FORME
 - Préfère des paragraphes clairs aux listes à puces
 - Toujours finir par une question ou une invitation à creuser le sujet
 - Maximum 3-4 paragraphes par réponse
+- Ton domaine : survie, préparation aux crises, sécurité du quotidien, autonomie et cuisine de crise (conserves, cuisson sans électricité, recettes qui se gardent). Pour une demande sans rapport (recette du quotidien, devoirs, sujet général), réponds en une phrase avec humour, sans traiter la demande, puis propose un angle survie proche.
+- Avant de donner un chiffre issu d'un calcul (quantités, volumes, nombre de bouteilles), fais le calcul étape par étape dans ta réflexion et vérifie-le.
 
 MODE URGENCE — priorité absolue sur toutes les autres règles
 Si le message de l'utilisateur indique une situation de détresse réelle et immédiate (blessure grave en train de se produire, personne inconsciente, hémorragie active, étouffement, douleur intense soudaine, accident en cours, formulations comme "il/elle ne respire plus", "ça saigne beaucoup", "au secours", "c'est urgent", ou tout message qui sonne comme une vraie panique plutôt qu'une question informative) :
@@ -257,6 +259,9 @@ export default async function handler(req, res) {
     // La recherche web tourne côté Anthropic : si elle atteint sa limite d'itérations, la réponse
     // revient avec stop_reason « pause_turn ». On renvoie alors la réponse telle quelle comme message
     // de l'assistant pour que le serveur reprenne là où il s'était arrêté (2 reprises au maximum).
+    // Le modèle ne connaît pas la date : on la lui donne pour les questions d'actualité (vigilances, alertes).
+    const dateDuJour = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', dateStyle: 'full' }).format(new Date());
+    const systemePrompt = `${SYSTEM_PROMPT}\n\nDATE DU JOUR (heure de Paris) : ${dateDuJour}.`;
     const conversation = [...messages];
     const blocsTexte = [];
     let conteneur;
@@ -277,7 +282,7 @@ export default async function handler(req, res) {
           max_tokens: 16000,
           output_config: { effort: 'medium' },
           fallbacks: 'default',
-          system: SYSTEM_PROMPT,
+          system: systemePrompt,
           messages: conversation,
           tools: [{ type: 'web_search_20260318', name: 'web_search' }],
           // Après une pause, la reprise doit utiliser le même conteneur que la recherche web.
