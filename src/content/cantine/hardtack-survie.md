@@ -3,7 +3,7 @@ title: "Hardtack : le biscuit qui a survécu à des siècles de guerres (et il e
 seo_title: "Biscuit de survie : la recette du hardtack, 3 ingrédients"
 description: "Hardtack, cousin du pain de guerre des poilus : la recette pas à pas de ce biscuit de soldat et de marin à trois ingrédients, qui se garde des années."
 date: 2025-03-01
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["recette", "biscuit", "conservation", "historique", "survie", "cantine"]
 rubrique: "cantine"
 image: "/images/cantine/hardtack-survie.jpg"
@@ -40,6 +40,8 @@ keywords:
   - "biscuit de survie"
   - "biscuit de soldat"
   - "longue conservation"
+en_bref:
+  texte: "Le hardtack est un biscuit de survie à trois ingrédients : 315 g de farine blanche, 120 ml d'eau et une cuillère à café de sel. Étale la pâte à 8 mm, perce-la, puis cuis-la 15 minutes de chaque côté à 190 °C. Bien sec et enfermé dans un contenant hermétique, il se garde plusieurs années. Trempe-le avant de le manger : il est très dur."
 ---
 
 Il y a des pièces de Hardtack de la Guerre de Sécession exposées dans des musées américains. Elles ont plus de 160 ans, et elles ont toujours une tête de biscuit. (On ne te conseille pas d'y goûter.)

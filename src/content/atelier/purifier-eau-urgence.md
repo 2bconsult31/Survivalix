@@ -3,7 +3,7 @@ title: "Purifier l'eau en urgence : 4 méthodes sourcées quand le robinet ne su
 seo_title: "Purifier l'eau en urgence : 4 méthodes et leurs limites"
 description: "Ébullition, pastilles, filtre, UV : comment rendre potable une eau douteuse en urgence, ce que chaque méthode n'élimine pas, et la consigne à suivre avant tout."
 date: 2025-04-01
-updated: 2026-12-11
+updated: 2026-12-22
 tags: ["eau", "survie", "urgence", "purification", "autonomie", "atelier"]
 rubrique: "atelier"
 image: "/images/atelier/purifier-eau-urgence.jpg"
@@ -12,6 +12,9 @@ difficulte: "Facile"
 duree: "10 min à apprendre"
 materiel: "Casserole · Pastilles Micropur · Filtre LifeStraw"
 fiche_png: "/ressources/atelier/purifier-eau-urgence.png"
+en_bref:
+  texte: "Suis d'abord la consigne de ta mairie ou de l'agence régionale de santé : si l'eau est interdite à la consommation, passe à l'eau en bouteille. Quand il faut la faire bouillir, maintiens-la à gros bouillons pendant 5 minutes, dans un récipient couvert. L'ébullition élimine les microbes, mais pas les pollutions chimiques (pesticides, métaux lourds, PFAS)."
+  source: "consignes des agences régionales de santé (ARS)"
 ---
 
 Un message de la mairie tombe un matin : l'eau du robinet ne doit plus être bue jusqu'à nouvel ordre. Ou une crue a envahi le captage du village. Ou tu es coupé de tout, avec une source et une casserole. Dans ces moments-là, savoir rendre une eau douteuse buvable change tout, à condition de connaître les limites de chaque méthode.

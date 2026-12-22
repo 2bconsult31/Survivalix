@@ -1,0 +1,16 @@
+---
+// Encadré « En bref » en tête d'article : la réponse en 2 ou 3 phrases, puis sa source.
+// Rempli par le champ en_bref du frontmatter ; rien ne s'affiche s'il est absent.
+interface Props {
+  enBref?: { texte: string; source?: string };
+}
+const { enBref } = Astro.props;
+---
+
+{enBref && (
+  <aside class="en-bref" aria-labelledby="en-bref-titre">
+    <p class="tampon" id="en-bref-titre">En bref</p>
+    <p class="en-bref-texte">{enBref.texte.replaceAll("'", '’')}</p>
+    {enBref.source && <p class="en-bref-source">Source : {enBref.source}</p>}
+  </aside>
+)}
