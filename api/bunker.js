@@ -196,6 +196,24 @@ export async function isRateLimited(ip) {
   return counts.some((count, i) => count > keys[i].max);
 }
 
+const MAX_REPRISES = 2;
+
+// Avec la recherche web, la réponse arrive en plusieurs blocs de texte, découpés à chaque source
+// citée, souvent au milieu d'une phrase. On les recolle sans espace ajouté, sauf quand un bloc finit
+// une phrase et que le suivant en commence une (texte d'attente avant une recherche, par exemple).
+export function assemblerTexte(blocs) {
+  let resultat = '';
+  for (const bloc of blocs) {
+    if (!bloc) continue;
+    if (resultat && /[.!?:…]\s*$/.test(resultat) && /^\s*[A-ZÀ-ÖØ-Þ*#\-]/.test(bloc)) {
+      resultat = resultat.replace(/\s+$/, '') + '\n\n' + bloc.replace(/^\s+/, '');
+    } else {
+      resultat += bloc;
+    }
+  }
+  return resultat.trim();
+}
+
 // ---------- Handler ----------
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -236,34 +254,49 @@ export default async function handler(req, res) {
   const messages = body.messages.map(({ role, content }) => ({ role, content }));
 
   try {
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-api-key': apiKey,
-        'anthropic-version': '2023-06-01',
-      },
-      body: JSON.stringify({
-        model: 'claude-sonnet-4-6',
-        max_tokens: 2000,
-        system: SYSTEM_PROMPT,
-        messages,
-        tools: [{ type: 'web_search_20250305', name: 'web_search' }],
-      }),
-    });
+    // La recherche web tourne côté Anthropic : si elle atteint sa limite d'itérations, la réponse
+    // revient avec stop_reason « pause_turn ». On renvoie alors la réponse telle quelle comme message
+    // de l'assistant pour que le serveur reprenne là où il s'était arrêté (2 reprises au maximum).
+    const conversation = [...messages];
+    const blocsTexte = [];
+    for (let reprise = 0; reprise <= MAX_REPRISES; reprise += 1) {
+      const response = await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-api-key': apiKey,
+          'anthropic-version': '2023-06-01',
+        },
+        body: JSON.stringify({
+          model: 'claude-sonnet-4-6',
+          max_tokens: 2000,
+          system: SYSTEM_PROMPT,
+          messages: conversation,
+          tools: [{ type: 'web_search_20250305', name: 'web_search' }],
+        }),
+      });
 
-    const text = await response.text();
-    if (!response.ok) {
-      console.error(`[bunker] Erreur Anthropic ${response.status} : ${text.slice(0, 2000)}`);
-      return sendError(res, 502, 'Le Bunker est momentanément indisponible. Réessaie un peu plus tard.');
+      const text = await response.text();
+      if (!response.ok) {
+        console.error(`[bunker] Erreur Anthropic ${response.status} : ${text.slice(0, 2000)}`);
+        return sendError(res, 502, 'Le Bunker est momentanément indisponible. Réessaie un peu plus tard.');
+      }
+
+      const data = JSON.parse(text);
+      for (const block of data.content || []) {
+        if (block.type === 'text' && typeof block.text === 'string') blocsTexte.push(block.text);
+      }
+      if (data.stop_reason !== 'pause_turn') break;
+      if (reprise === MAX_REPRISES) {
+        console.error('[bunker] Réponse toujours en pause après les reprises autorisées.');
+        break;
+      }
+      conversation.push({ role: 'assistant', content: data.content });
     }
 
-    const data = JSON.parse(text);
-    // On ne renvoie au navigateur que le texte de la réponse.
-    const content = (data.content || [])
-      .filter((block) => block.type === 'text' && typeof block.text === 'string')
-      .map((block) => ({ type: 'text', text: block.text }));
-    return res.status(200).json({ content });
+    // On ne renvoie au navigateur que le texte, en un seul bloc.
+    const reponse = assemblerTexte(blocsTexte);
+    return res.status(200).json({ content: reponse ? [{ type: 'text', text: reponse }] : [] });
   } catch (err) {
     console.error('[bunker] Erreur serveur :', err);
     return sendError(res, 500, 'Le Bunker est momentanément indisponible. Réessaie un peu plus tard.');
