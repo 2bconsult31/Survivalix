@@ -1,600 +1,172 @@
 ---
+// Page d'entrée des débutants (refaite le 22 décembre 2026, à la demande de Boris).
+// Principe : une page courte qui oriente, sans recopier les guides. Le détail est dans le kit 72 h,
+// la liste de courses et les outils : ici, on aide chacun à trouver SON point de départ.
 import Layout from '../layouts/Layout.astro';
+import ImageOpt from '../components/ImageOpt.astro';
+
+const parcours = [
+  {
+    onglet: 'ZÉRO',
+    titre: 'Je pars de zéro',
+    texte: "Tu n'as rien de prévu chez toi. On commence par le kit d'urgence pour tenir 72 heures, puis on étale les achats sur cinq semaines pour ne rien dépenser d'un coup.",
+    image: '/images/articles/kit-urgence-72h.jpg',
+    liens: [
+      { href: '/manuel/kit-urgence-72h', label: "La liste du kit d'urgence 72 h" },
+      { href: '/manuel/liste-courses-prepper-debutant', label: 'Les achats semaine par semaine' },
+    ],
+  },
+  {
+    onglet: 'FAMILLE',
+    titre: "J'ai une famille",
+    texte: "Enfants, conjoint, parents âgés, animaux : le plus utile est de savoir qui fait quoi le jour où ça arrive. Le plan familial se remplit en ligne en une dizaine de minutes.",
+    image: '/images/manuel/plan-familial-mise-en-surete.jpg',
+    liens: [
+      { href: '/outils/plan-familial', label: 'Remplir mon plan familial en ligne' },
+      { href: '/manuel/kit-urgence-bebe-nourrisson', label: "Le kit d'urgence pour un bébé" },
+    ],
+  },
+  {
+    onglet: 'RISQUES',
+    titre: 'Je veux connaître mes risques',
+    texte: "Inondation, site industriel, tempête : chaque commune a les siens. En quelques minutes sur Géorisques, tu sais à quoi te préparer en priorité, et comment lire les alertes météo.",
+    image: '/images/articles/risques-pres-de-chez-soi.jpg',
+    liens: [
+      { href: '/manuel/risques-pres-de-chez-soi', label: 'Trouver les risques de ma commune' },
+      { href: '/radar/vigilance-meteo-comprendre-systeme-alertes', label: 'Comprendre les couleurs de vigilance' },
+    ],
+  },
+];
+
+const semaines = [
+  { n: '1', titre: "L'eau", detail: '6 litres par personne, le repère officiel pour 72 heures.' },
+  { n: '2', titre: 'La nourriture', detail: 'Trois jours de repas qui se mangent sans cuisson.' },
+  { n: '3', titre: 'La lumière', detail: 'Lampe frontale, piles, batterie externe chargée.' },
+  { n: '4', titre: 'Les papiers', detail: 'Copies des documents, ordonnances, numéros sur papier.' },
+  { n: '5', titre: 'Les soins', detail: 'Trousse de secours et radio à piles ou à manivelle.' },
+];
 ---
-
-<Layout 
+<Layout
   title="Par où commencer ? — Survivalix"
-  description="Tu débarques sur Survivalix ? Voilà le chemin le plus court pour être prêt sans devenir parano. Guide de démarrage pour les débutants complets."
+  description="Débutant en préparation aux crises ? Fais le point en 10 questions, puis choisis ton parcours : partir de zéro, protéger ta famille ou connaître tes risques."
 >
+  <div class="ci">
+    <div class="ci-entete">
+      <p class="ci-etiquette">// POUR LES DÉBUTANTS //</p>
+      <h1>Par où commencer&nbsp;?</h1>
+      <p class="ci-chapo">Tu n'as encore rien préparé, et tu ne sais pas par quel bout prendre le sujet. Bonne nouvelle : il n'y a ni bunker à creuser ni stock à constituer pour un an. Quelques minutes pour faire le point, puis un parcours selon ta situation.</p>
+    </div>
 
-  <div class="page-header">
-    <div class="page-label">PROTOCOLE D'INITIALISATION</div>
-    <h1>Par où commencer ?</h1>
-    <p class="page-desc">
-      Tu n'as jamais préparé quoi que ce soit. Tu ne sais pas ce qu'est un kit 72h. 
-      Tu penses que le prepping c'est pour les paranos. Parfait — t'es exactement au bon endroit.
-    </p>
+    <section class="ci-test fiche" data-onglet="ÉTAPE 1" aria-labelledby="ci-test-titre">
+      <div>
+        <h2 id="ci-test-titre">Fais le point en 10 questions</h2>
+        <p>Eau, nourriture, lumière, trousse de secours, coupures : l'évaluateur te donne un score sur 100 et la liste de tes manques, du plus urgent au moins pressé. Rien n'est enregistré.</p>
+      </div>
+      <a class="ci-bouton" href="/outils/evaluateur-preparation">Faire le test</a>
+    </section>
+
+    <section class="ci-bloc" aria-labelledby="ci-parcours-titre">
+      <p class="ci-etiquette">// ÉTAPE 2 //</p>
+      <h2 id="ci-parcours-titre">Choisis ton parcours</h2>
+      <div class="ci-parcours">
+        {parcours.map((p) => (
+          <article class="ci-carte fiche" data-onglet={p.onglet}>
+            <ImageOpt class="ci-carte-img" src={p.image} alt="" sizes="(min-width: 960px) 360px, (min-width: 640px) 50vw, 100vw" />
+            <div class="ci-carte-corps">
+              <h3>{p.titre}</h3>
+              <p>{p.texte}</p>
+              <ul>
+                {p.liens.map((l) => (
+                  <li><a href={l.href}>{l.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="ci-bloc" aria-labelledby="ci-semaines-titre">
+      <p class="ci-etiquette">// LE KIT EN 5 SEMAINES //</p>
+      <h2 id="ci-semaines-titre">Un achat par semaine, et c'est prêt</h2>
+      <ol class="ci-semaines">
+        {semaines.map((s) => (
+          <li class="ci-semaine">
+            <span class="ci-semaine-n" aria-hidden="true">{s.n}</span>
+            <span class="ci-semaine-texte"><strong>Semaine {s.n} : {s.titre}.</strong> {s.detail}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="ci-suite"><a href="/manuel/liste-courses-prepper-debutant">Le détail de chaque semaine, avec le budget</a></p>
+    </section>
+
+    <section class="ci-bloc ci-fin" aria-labelledby="ci-fin-titre">
+      <h2 id="ci-fin-titre" class="ci-visuellement-cache">Pour aller plus loin</h2>
+      <a class="ci-bonus fiche" data-onglet="QUIZ" href="/survivant">
+        <strong>Quel survivant es-tu ?</strong>
+        <span>Ton profil en situation de crise, en 2 minutes, pour finir sur une note plus légère.</span>
+      </a>
+      <a class="ci-bonus fiche" data-onglet="IA" href="/bunker">
+        <strong>Une question précise ?</strong>
+        <span>Le Bunker IA répond à toute heure, sans jugement, d'après les consignes officielles.</span>
+      </a>
+    </section>
   </div>
-
-  <section class="intro">
-    <div class="intro-inner">
-      <div class="intro-texte">
-        <p>
-          La survie quotidienne, c'est pas une question de bunker ou d'arsenal. 
-          C'est juste être capable de tenir 72 heures sans dépendre de personne — 
-          parce que les crises arrivent, et les premières heures sont souvent les plus chaotiques, le temps que les secours s'organisent.
-        </p>
-        <p>
-          Ce guide te donne le chemin le plus court pour aller de zéro à "je suis prêt" 
-          sans te ruiner, sans devenir parano, et sans passer ta vie à stocker des conserves.
-        </p>
-      </div>
-      <div class="intro-stats">
-        <div class="intro-stat fiche">
-          <span class="intro-stat-num">72h</span>
-          <span class="intro-stat-label">L'autonomie minimum recommandée</span>
-        </div>
-        <div class="intro-stat fiche">
-          <span class="intro-stat-num">5</span>
-          <span class="intro-stat-label">Semaines pour être prêt</span>
-        </div>
-        <div class="intro-stat fiche">
-          <span class="intro-stat-num">6 L</span>
-          <span class="intro-stat-label">D'eau par personne pour 72h, le repère officiel</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="etapes">
-    <div class="section-label">PLAN D'ACTION</div>
-    <h2>Les 5 étapes dans l'ordre</h2>
-
-    <div class="etapes-list">
-
-      <div class="etape">
-        <div class="etape-left">
-          <div class="etape-num">01</div>
-          <div class="etape-line"></div>
-        </div>
-        <div class="etape-content">
-          <div class="etape-semaine">SEMAINE 1</div>
-          <h3>L'eau en premier</h3>
-          <p>
-            Sans eau, ton corps lâche l'affaire en quelques jours à peine, et encore plus vite quand il fait chaud. C'est la priorité absolue, sans discussion. 
-            Cette semaine, tu achètes 6 litres d'eau en bouteille par personne (le repère officiel pour 72h) et tu les ranges 
-            dans un endroit accessible — pas à la cave, pas au sous-sol.
-          </p>
-          <div class="etape-action">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M32 8 C32 8 16 24 16 36 C16 44.8 23.2 52 32 52 C40.8 52 48 44.8 48 36 C48 24 32 8 32 8Z" stroke="#F5A623" stroke-width="1.5" fill="none"/>
-              <path d="M24 38 C24 38 26 44 32 44" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-            <span>Achète 6L d'eau par personne</span>
-          </div>
-          <a href="/outils/calculateur-stock-eau" class="etape-lien">Calculer mon stock d'eau →</a>
-        </div>
-      </div>
-
-      <div class="etape">
-        <div class="etape-left">
-          <div class="etape-num">02</div>
-          <div class="etape-line"></div>
-        </div>
-        <div class="etape-content">
-          <div class="etape-semaine">SEMAINE 2</div>
-          <h3>La nourriture pour 3 jours</h3>
-          <p>
-            Pas besoin de rations militaires. Des conserves que tu manges déjà, 
-            des biscuits, du chocolat, des fruits secs. Le tout doit se manger sans cuisson 
-            ni réfrigération. Et oui — n'oublie pas l'ouvre-boîte.
-          </p>
-          <div class="etape-action">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="16" y="20" width="32" height="36" rx="2" stroke="#F5A623" stroke-width="1.5"/>
-              <path d="M24 20 C24 14 28 10 32 10 C36 10 40 14 40 20" stroke="#F5A623" stroke-width="1.5" fill="none"/>
-              <line x1="22" y1="32" x2="42" y2="32" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="22" y1="40" x2="42" y2="40" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-            <span>3 jours de conserves et snacks</span>
-          </div>
-          <a href="/manuel/kit-urgence-72h" class="etape-lien">Voir la liste complète →</a>
-        </div>
-      </div>
-
-      <div class="etape">
-        <div class="etape-left">
-          <div class="etape-num">03</div>
-          <div class="etape-line"></div>
-        </div>
-        <div class="etape-content">
-          <div class="etape-semaine">SEMAINE 3</div>
-          <h3>La lumière et l'énergie</h3>
-          <p>
-            Une coupure d'électricité la nuit, ça déstabilise immédiatement. 
-            Une lampe frontale, des piles de rechange, une bougie et un briquet en dépannage (jamais sans surveillance, la lampe reste ta meilleure amie). 
-            Et surtout — une batterie externe chargée pour ton téléphone.
-          </p>
-          <div class="etape-action">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="32" cy="28" r="14" stroke="#F5A623" stroke-width="1.5"/>
-              <line x1="32" y1="8" x2="32" y2="14" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="32" y1="42" x2="32" y2="48" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="12" y1="28" x2="18" y2="28" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="46" y1="28" x2="52" y2="28" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M28 52 L36 52" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M30 56 L34 56" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-            <span>Lampe frontale + batterie externe</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="etape">
-        <div class="etape-left">
-          <div class="etape-num">04</div>
-          <div class="etape-line"></div>
-        </div>
-        <div class="etape-content">
-          <div class="etape-semaine">SEMAINE 4</div>
-          <h3>Les documents et les médicaments</h3>
-          <p>
-            Photocopies de tes documents dans une pochette étanche, tes médicaments sur ordonnance 
-            en réserve, quelques espèces en petites coupures. Et les numéros importants 
-            écrits sur papier — si ton téléphone est mort, tu t'en souviendras pas.
-          </p>
-          <div class="etape-action">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="14" y="8" width="28" height="36" rx="2" stroke="#F5A623" stroke-width="1.5"/>
-              <line x1="20" y1="18" x2="36" y2="18" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="20" y1="24" x2="36" y2="24" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <line x1="20" y1="30" x2="30" y2="30" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M34 34 L54 54" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-              <rect x="36" y="32" width="16" height="10" rx="1" stroke="#F5A623" stroke-width="1.5"/>
-            </svg>
-            <span>Documents + médicaments + espèces</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="etape etape-last">
-        <div class="etape-left">
-          <div class="etape-num etape-num-last">05</div>
-        </div>
-        <div class="etape-content">
-          <div class="etape-semaine">SEMAINE 5</div>
-          <h3>La trousse de secours et le reste</h3>
-          <p>
-            Pansements, désinfectant, paracétamol, couverture de survie. 
-            Et un couteau multifonction, un sifflet, du duct tape. 
-            Tu as maintenant un kit 72h complet. Teste-le une nuit sans électricité 
-            chez toi — tu découvriras ce qui manque avant que ça compte.
-          </p>
-          <div class="etape-action">
-            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="12" y="20" width="40" height="32" rx="2" stroke="#F5A623" stroke-width="1.5"/>
-              <line x1="32" y1="28" x2="32" y2="44" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
-              <line x1="24" y1="36" x2="40" y2="36" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
-              <path d="M24 20 C24 14 28 10 32 10 C36 10 40 14 40 20" stroke="#F5A623" stroke-width="1.5" fill="none"/>
-            </svg>
-            <span>Kit 72h complet — tu es prêt</span>
-          </div>
-          <a href="/manuel/kit-urgence-72h" class="etape-lien">Voir le guide complet →</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="profil-cta">
-    <div class="profil-cta-inner">
-      <div class="section-label">ÉTAPE BONUS</div>
-      <h2>Découvre ton profil Survivant</h2>
-      <p>
-        Chaque personne a un profil naturel en situation de crise. 
-        Le Bâtisseur, le Nourricier, l'Explorateur, le Technicien... 
-        Fais le quiz en 2 minutes et reçois ta carte collector personnalisée.
-      </p>
-      <a href="/survivant" class="btn-primary">Faire le quiz →</a>
-    </div>
-  </section>
-
-  <section class="ressources-rapides">
-    <div class="section-label">RESSOURCES CLÉS</div>
-    <h2>Les pages essentielles</h2>
-    <div class="ressources-grid">
-      <a href="/manuel/kit-urgence-72h" class="ressource-card fiche">
-        <div class="ressource-icon">
-          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="12" y="20" width="40" height="32" rx="2" stroke="#F5A623" stroke-width="1.5"/>
-            <line x1="32" y1="28" x2="32" y2="44" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
-            <line x1="24" y1="36" x2="40" y2="36" stroke="#F5A623" stroke-width="2" stroke-linecap="round"/>
-            <path d="M24 20 C24 14 28 10 32 10 C36 10 40 14 40 20" stroke="#F5A623" stroke-width="1.5" fill="none"/>
-          </svg>
-        </div>
-        <div class="ressource-texte">
-          <h3>Kit 72h complet</h3>
-          <p>La liste complète, le budget, les erreurs à éviter.</p>
-        </div>
-        <span class="ressource-arrow">→</span>
-      </a>
-      <a href="/outils/calculateur-stock-eau" class="ressource-card fiche">
-        <div class="ressource-icon">
-          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M32 8 C32 8 16 24 16 36 C16 44.8 23.2 52 32 52 C40.8 52 48 44.8 48 36 C48 24 32 8 32 8Z" stroke="#F5A623" stroke-width="1.5" fill="none"/>
-            <path d="M24 38 C24 38 26 44 32 44" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </div>
-        <div class="ressource-texte">
-          <h3>Calculateur eau</h3>
-          <p>Combien de litres stocker pour ta famille.</p>
-        </div>
-        <span class="ressource-arrow">→</span>
-      </a>
-      <a href="/bunker" class="ressource-card fiche">
-        <div class="ressource-icon">
-          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="12" y="20" width="40" height="32" rx="2" stroke="#F5A623" stroke-width="1.5"/>
-            <rect x="20" y="28" width="8" height="6" rx="1" stroke="#F5A623" stroke-width="1.5"/>
-            <rect x="36" y="28" width="8" height="6" rx="1" stroke="#F5A623" stroke-width="1.5"/>
-            <line x1="24" y1="42" x2="40" y2="42" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round"/>
-            <line x1="32" y1="12" x2="32" y2="20" stroke="#F5A623" stroke-width="1.5"/>
-            <circle cx="32" cy="10" r="3" stroke="#F5A623" stroke-width="1.5"/>
-          </svg>
-        </div>
-        <div class="ressource-texte">
-          <h3>Assistant IA Bunker</h3>
-          <p>Pose toutes tes questions, sans jugement.</p>
-        </div>
-        <span class="ressource-arrow">→</span>
-      </a>
-    </div>
-  </section>
-
 </Layout>
 
 <style>
-  .page-header {
-    text-align: center;
-    padding: 3rem 0 2.5rem;
-    border-bottom: 1px solid #1a1a1a;
-    margin-bottom: 3rem;
-  }
+  .ci { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+  .ci-etiquette { font-family: 'Oswald', sans-serif; font-size: 0.75rem; letter-spacing: 3px; color: var(--kaki-texte); margin: 0 0 0.6rem; }
+  .ci h2 { font-family: 'Special Elite', cursive; color: #F5A623; font-size: clamp(1.4rem, 3.5vw, 2rem); line-height: 1.25; margin: 0 0 1.25rem; }
 
-  .page-label {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.75rem;
-    color: var(--kaki-texte);
-    letter-spacing: 4px;
-    margin-bottom: 1rem;
-  }
+  .ci-entete { text-align: center; padding: 3rem 0 2.5rem; max-width: 44rem; margin: 0 auto; }
+  .ci-entete h1 { font-family: 'Special Elite', cursive; font-size: clamp(2rem, 6vw, 3.4rem); color: #F5A623; letter-spacing: 2px; margin: 0 0 1rem; line-height: 1.15; }
+  .ci-chapo { font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 1.15rem; line-height: 1.7; color: #F5E6C8; margin: 0; }
 
-  .page-header h1 {
-    font-family: 'Special Elite', cursive;
-    font-size: clamp(2rem, 6vw, 3.5rem);
-    color: #F5A623;
-    letter-spacing: 3px;
-    margin-bottom: 1rem;
-  }
+  /* Étape 1 : le test, mis en avant */
+  .ci-test { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; align-items: center; padding: 1.75rem 1.5rem; background: #111; margin-bottom: 3.5rem; }
+  @media (min-width: 760px) { .ci-test { grid-template-columns: minmax(0, 1fr) auto; padding: 2rem 2.25rem; } }
+  .ci-test h2 { margin-bottom: 0.6rem; }
+  .ci-test p { font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 1.05rem; line-height: 1.65; color: #F5E6C8; margin: 0; }
+  .ci-bouton { display: inline-block; justify-self: start; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; background: #F5A623; color: #0d0d0d; padding: 0.95rem 1.8rem; min-height: 44px; }
+  .ci-bouton:hover, .ci-bouton:focus-visible { background: #c4811a; }
+  .ci-bouton:focus-visible { outline: 2px solid #F5E6C8; outline-offset: 3px; }
 
-  .page-desc {
-    font-size: 1.05rem;
-    font-weight: 300;
-    max-width: 600px;
-    margin: 0 auto;
-    line-height: 1.7;
-  }
+  .ci-bloc { margin-bottom: 3.5rem; }
 
-  .intro {
-    padding: 3rem 0;
-    border-bottom: 1px solid #1a1a1a;
-    margin-bottom: 3rem;
-  }
+  /* Étape 2 : trois parcours illustrés */
+  .ci-parcours { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem 1.5rem; }
+  @media (min-width: 640px) { .ci-parcours { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 960px) { .ci-parcours { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .ci-carte { display: flex; flex-direction: column; background: #111; overflow: hidden; }
+  .ci-carte :global(.ci-carte-img) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+  .ci-carte-corps { padding: 1.25rem 1.25rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
+  .ci-carte h3 { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.3rem; color: #F5A623; margin: 0 0 0.6rem; letter-spacing: 0.5px; }
+  .ci-carte p { font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 1rem; line-height: 1.65; color: #F5E6C8; margin: 0 0 1rem; }
+  .ci-carte ul { list-style: none; padding: 0; margin: auto 0 0; display: grid; gap: 0.55rem; }
+  .ci-carte li a, .ci-suite a { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 0.98rem; color: #F5A623; text-decoration: underline; text-underline-offset: 3px; }
+  .ci-carte li a::after, .ci-suite a::after { content: ' →'; }
+  .ci-carte li a:hover, .ci-suite a:hover { color: #F5E6C8; }
 
-  .intro-inner {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
+  /* Le kit en 5 semaines : frise compacte */
+  .ci-semaines { list-style: none; padding: 0; margin: 0 0 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; }
+  @media (min-width: 900px) { .ci-semaines { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .ci-semaine { display: flex; gap: 0.85rem; align-items: flex-start; border: 1px solid var(--filet, #4a4a4a); border-top: 3px solid #F5A623; background: #111; padding: 1rem; }
+  @media (min-width: 900px) { .ci-semaine { flex-direction: column; } }
+  .ci-semaine-n { flex: none; font-family: 'Special Elite', cursive; font-size: 2rem; line-height: 1; color: #F5A623; }
+  .ci-semaine-texte { font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 0.98rem; line-height: 1.55; color: #F5E6C8; }
+  .ci-semaine-texte strong { font-weight: 700; color: #F5E6C8; display: block; }
+  .ci-suite { margin: 0; }
 
-  /* Texte en tête, puis les 3 repères côte à côte (plus de grand vide à gauche) */
-  .intro-texte { max-width: 760px; margin: 0 auto; }
+  /* Pour finir : quiz et Bunker */
+  .ci-fin { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 1.5rem; }
+  @media (min-width: 760px) { .ci-fin { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .ci-bonus { display: block; background: #111; padding: 1.4rem 1.5rem; text-decoration: none; }
+  .ci-bonus strong { display: block; font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1.2rem; color: #F5A623; margin-bottom: 0.4rem; }
+  .ci-bonus span { font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 1rem; line-height: 1.6; color: #F5E6C8; }
+  .ci-bonus:hover { background: #141414; }
+  .ci-bonus:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+  .ci-bonus:focus-visible { outline: 2px solid #F5A623; outline-offset: 3px; }
 
-  .intro-texte p {
-    font-size: 1.1rem;
-    line-height: 1.85;
-    font-weight: 300;
-    margin-bottom: 1rem;
-  }
-
-  .intro-stats {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.25rem;
-    max-width: 760px;
-    width: 100%;
-    margin: 0 auto;
-  }
-
-  @media (min-width: 600px) {
-    .intro-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  }
-
-  .intro-stat {
-    background-color: #111;
-    padding: 1rem 1.2rem;
-  }
-
-  .intro-stat-num {
-    display: block;
-    font-family: 'Special Elite', cursive;
-    font-size: 2rem;
-    color: #F5A623;
-    line-height: 1;
-    margin-bottom: 0.3rem;
-  }
-
-  .intro-stat-label {
-    display: block;
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.78rem;
-    opacity: 0.6;
-    letter-spacing: 1px;
-  }
-
-  .etapes {
-    padding: 3rem 0;
-    border-bottom: 1px solid #1a1a1a;
-    margin-bottom: 3rem;
-  }
-
-  .section-label {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.75rem;
-    color: var(--kaki-texte);
-    letter-spacing: 4px;
-    margin-bottom: 1rem;
-  }
-
-  .etapes h2,
-  .profil-cta h2,
-  .ressources-rapides h2 {
-    font-family: 'Special Elite', cursive;
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
-    color: #F5A623;
-    margin-bottom: 2.5rem;
-    border: none;
-    padding: 0;
-  }
-
-  .etapes-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .etape {
-    display: grid;
-    grid-template-columns: 60px 1fr;
-    gap: 1.5rem;
-  }
-
-  .etape-left {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .etape-num {
-    font-family: 'Special Elite', cursive;
-    width: 50px;
-    height: 50px;
-    border: 2px solid #F5A623;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1rem;
-    color: #F5A623;
-    flex-shrink: 0;
-  }
-
-  .etape-num-last {
-    border-color: #F5A623;
-    background-color: #F5A623;
-    color: #0d0d0d;
-  }
-
-  .etape-line {
-    width: 2px;
-    flex: 1;
-    background-color: #1e1e1e;
-    margin: 0.5rem 0;
-    min-height: 40px;
-  }
-
-  .etape-content {
-    padding-bottom: 2.5rem;
-  }
-
-  .etape-last .etape-content {
-    padding-bottom: 0;
-  }
-
-  .etape-semaine {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.75rem;
-    color: var(--kaki-texte);
-    letter-spacing: 3px;
-    margin-bottom: 0.5rem;
-  }
-
-  .etape-content h3 {
-    font-family: 'Special Elite', cursive;
-    font-size: clamp(1.1rem, 3vw, 1.4rem);
-    color: #F5E6C8;
-    margin-bottom: 0.8rem;
-    border: none;
-    padding: 0;
-  }
-
-  .etape-content p {
-    font-size: 0.95rem;
-    line-height: 1.8;
-    font-weight: 300;
-    margin-bottom: 1rem;
-  }
-
-  .etape-action {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-    background-color: #111;
-    border: 1px solid var(--filet);
-    border-top: 3px solid #F5A623;
-    padding: 0.8rem 1rem;
-    margin-bottom: 1rem;
-  }
-
-  .etape-action svg {
-    width: 28px;
-    height: 28px;
-    flex-shrink: 0;
-  }
-
-  .etape-action span {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.88rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-  }
-
-  .etape-lien {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.82rem;
-    font-weight: 700;
-    color: #F5A623;
-    text-decoration: none;
-    letter-spacing: 1px;
-    transition: opacity 0.2s;
-  }
-
-  .etape-lien:hover { opacity: 0.7; }
-
-  .profil-cta {
-    padding: 3rem 0;
-    border-bottom: 1px solid #1a1a1a;
-    margin-bottom: 3rem;
-    text-align: center;
-  }
-
-  .profil-cta-inner {
-    max-width: 600px;
-    margin: 0 auto;
-    border: 2px solid #F5A623;
-    padding: 2.5rem 2rem;
-    position: relative;
-  }
-
-  .profil-cta-inner::before {
-    content: '';
-    position: absolute;
-    top: 8px; left: 8px;
-    right: -8px; bottom: -8px;
-    border: 1px solid #222;
-    z-index: -1;
-  }
-
-  .profil-cta .section-label { margin-bottom: 1rem; }
-
-  .profil-cta p {
-    font-size: 0.95rem;
-    font-weight: 300;
-    line-height: 1.7;
-    margin-bottom: 1.5rem;
-  }
-
-  .btn-primary {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-decoration: none;
-    background-color: #F5A623;
-    color: #0d0d0d;
-    padding: 0.9rem 2rem;
-    border: 2px solid #F5A623;
-    transition: all 0.2s;
-    display: inline-block;
-  }
-
-  .btn-primary:hover {
-    background-color: #c4811a;
-    border-color: #c4811a;
-  }
-
-  .ressources-rapides {
-    padding: 3rem 0;
-  }
-
-  .ressources-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    margin-top: 1.5rem;
-  }
-
-  .ressource-card {
-    display: flex;
-    align-items: center;
-    gap: 1.2rem;
-    background-color: #0d0d0d;
-    border: 1px solid var(--filet);
-    border-top: 3px solid #F5A623;
-    padding: 1.2rem;
-    text-decoration: none;
-    transition: border-color 0.2s, transform 0.2s;
-  }
-
-  .ressource-card:hover {
-    background-color: #141414;
-    transform: translateX(4px);
-  }
-
-  .ressource-icon {
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-  }
-
-  .ressource-icon svg { width: 100%; height: 100%; }
-
-  .ressource-texte { flex: 1; }
-
-  .ressource-texte h3 {
-    font-family: 'Oswald', sans-serif;
-    font-size: 0.95rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    margin-bottom: 0.2rem;
-    border: none;
-    padding: 0;
-    color: #ffffff;
-  }
-
-  .ressource-texte p {
-    font-size: 0.78rem;
-    font-weight: 300;
-    margin: 0;
-    opacity: 0.55;
-  }
-
-  .ressource-arrow {
-    font-family: 'Oswald', sans-serif;
-    font-size: 1.2rem;
-    color: #F5A623;
-    flex-shrink: 0;
-    transition: transform 0.2s;
-  }
-
-  .ressource-card:hover .ressource-arrow { transform: translateX(4px); }
+  .ci-visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
