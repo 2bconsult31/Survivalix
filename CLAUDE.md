@@ -42,6 +42,14 @@
   2. Supprimer les constructions « ce n'est pas X, c'est Y » et « pas de X, pas de Y » quand elles servent d'effet : dire directement la chose.
   3. Éviter les introductions et les conclusions génériques. L'article commence par une situation concrète ou une information utile, et se termine sur une action, pas sur une morale.
   4. Varier la longueur des phrases et la structure des paragraphes d'un article à l'autre. Pas de formules répétées entre articles (même accroche, même transition, même chute).
+- Anti-répétition et utilité (leçon de « Stocker de l'eau en appartement », sorti de l'index Google puis réécrit le 25 décembre 2026). Relire chaque article en entier avant livraison et vérifier :
+  1. Une information ou un chiffre clé est expliqué une seule fois dans le corps du texte. Le reprendre seulement dans l'encadré « En bref » ou un tableau, s'il y est utile.
+  2. La FAQ répond à des questions que l'article n'a pas traitées. Une question dont la réponse est déjà plus haut est supprimée.
+  3. Tutoiement partout, sans mélange avec le vouvoiement. Le « vous » est réservé à plusieurs personnes (la famille, le foyer).
+  4. Aucune affirmation générale sans source, surtout en introduction (« la majorité des Français », « des dizaines de communes »).
+  5. L'article tient la promesse de son titre et apporte du concret qu'on ne trouve pas dans le guide officiel : calcul, tableau, cas pratique, marche à suivre.
+  6. Ce qui relève d'un autre article y est renvoyé par un lien, sans être recopié.
+  7. Au moins 3 autres articles font un lien vers la page, dans leur texte.
 - Frontmatter : seo_title de 60 caractères maximum, description de 140 à 160 caractères.
 - À chaque modification de fond d'un article, mettre à jour le champ updated.
 - Pas de grossièretés dans les textes du site.
