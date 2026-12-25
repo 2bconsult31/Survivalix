@@ -28,7 +28,7 @@ Rien d'autre ne compte tant que ce point n'est pas réglé. Direction ton superm
 - Des packs de bouteilles d'eau 1,5L, format que tu utilises déjà : vise 6 litres par personne minimum (le repère officiel pour 72 heures), et plus si tu veux de la marge
 - Rien de spécialisé nécessaire à ce stade, sauf si tu veux ajouter des [pastilles de purification](https://www.amazon.fr/s?k=pastilles+purification+eau+micropur&tag=survivalix31-21) pour une eau de secours douteuse
 
-Si tu veux calculer précisément ton besoin selon la taille de ton foyer, notre [calculateur de stock d'eau](/outils/calculateur-stock-eau) fait le calcul en 30 secondes.
+Si tu veux calculer précisément ton besoin selon la taille de ton foyer, notre [calculateur de stock d'eau](/outils/calculateur-stock-eau) fait le calcul en 30 secondes. Pour le rangement et les dates, suis notre guide de la [réserve d'eau en appartement](/manuel/stocker-eau-appartement).
 
 ### Semaine 2 : la nourriture qui se garde longtemps
 

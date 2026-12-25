@@ -71,7 +71,7 @@ L'eau est partie, mais le logement n'est pas redevenu sûr pour autant. Le guide
 
 **Pareil pour le gaz.** Aucune remise en service avant le contrôle de l'installation par un professionnel. Si ça sent le gaz, tu ne touches à rien d'électrique, tu sors, et tu appelles depuis l'extérieur.
 
-**Ne bois pas l'eau du robinet** tant que le service de distribution ou la mairie ne l'a pas formellement autorisé. En attendant, eau en bouteille. Et même si l'eau coule normalement, fais vérifier ton installation : l'inondation a pu créer des fuites.
+**Ne bois pas l'eau du robinet** tant que le service de distribution ou la mairie ne l'a pas formellement autorisé. En attendant, eau en bouteille, d'où l'intérêt d'avoir une [réserve d'eau chez soi](/manuel/stocker-eau-appartement). Et même si l'eau coule normalement, fais vérifier ton installation : l'inondation a pu créer des fuites.
 
 **Jette les aliments** qui ont été en contact avec l'eau ou qui sont restés dans un frigo ou un congélateur hors service.
 

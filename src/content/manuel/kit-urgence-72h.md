@@ -39,7 +39,7 @@ Jusqu'à ce que le robinet ne coule plus.
 
 Le minimum recommandé par les autorités est de **6 litres par personne pour 72h**, soit environ 2 litres par jour, et ça, c'est surtout pour boire. Pour la toilette et la vaisselle, il faudra en prévoir en plus. Et prévois plus large si tu peux : quand il fait chaud, avec un enfant, ou si tu dois marcher, tu consommes davantage.
 
-Pour connaître le total de ton foyer, notre [calculateur de stock d'eau](/outils/calculateur-stock-eau) fait la multiplication à ta place.
+Pour connaître le total de ton foyer, notre [calculateur de stock d'eau](/outils/calculateur-stock-eau) fait la multiplication à ta place. Et si tu manques de rangement, voici [où stocker l'eau dans un appartement](/manuel/stocker-eau-appartement).
 
 **Ce qu'il faut avoir :**
 - Bouteilles d'eau minérale fermées (format 1,5L, plus maniables qu'un bidon)

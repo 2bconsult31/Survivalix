@@ -93,7 +93,7 @@ Identifiez les lieux frais accessibles près de chez vous (bibliothèque, ciném
 
 Achetez un [thermomètre intérieur](https://www.amazon.fr/s?k=thermometre+interieur&tag=survivalix31-21). Vous ne pouvez pas gérer ce que vous ne mesurez pas. Un appartement qui semble "chaud" peut être à 32°C ou à 42°C, et la différence est critique.
 
-Constituez un stock d'eau suffisant : minimum 2L par personne et par jour. En canicule sévère, les rayons peuvent se vider rapidement. Notre guide complet sur le stockage de l'eau en appartement vous explique comment faire.
+Constituez un stock d'eau suffisant : minimum 2L par personne et par jour. En canicule sévère, les rayons peuvent se vider rapidement. Notre guide pour [stocker de l'eau en appartement](/manuel/stocker-eau-appartement) vous explique comment faire.
 
 Si vous avez des proches âgés ou vulnérables dans votre entourage : créez dès maintenant un protocole d'appel quotidien pour les périodes de vigilance orange et rouge. Un simple accord suffit : on s'appelle tous les jours jusqu'à la fin de l'épisode.
 

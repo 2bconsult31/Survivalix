@@ -118,7 +118,7 @@ Quelques erreurs classiques qui peuvent transformer un effort de purification en
 
 **Utiliser les pastilles sur de l'eau trouble sans pré-filtrage.** Les particules en suspension protègent les bactéries de l'action chimique et absorbent le chlore avant qu'il n'atteigne les pathogènes.
 
-**Boire une eau traitée qui sent le carburant ou les produits chimiques.** Aucune des quatre méthodes ne la rend sûre. Dans ce cas, eau en bouteille uniquement.
+**Boire une eau traitée qui sent le carburant ou les produits chimiques.** Aucune des quatre méthodes ne la rend sûre. Dans ce cas, eau en bouteille uniquement : une [réserve prête à l'avance](/manuel/stocker-eau-appartement) t'évite d'avoir à choisir.
 
 **Croire que le filtre seul suffit dans tous les contextes.** Un filtre arrête bactéries et parasites, mais pas les virus. La bonne pratique, la plus prudente : combiner filtre + pastilles (ou ébullition).
 
