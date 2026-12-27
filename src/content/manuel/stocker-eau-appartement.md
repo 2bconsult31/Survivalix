@@ -28,7 +28,7 @@ Le tableau traduit ces litres en packs de 6 × 1,5 L, arrondis au pack supérieu
 | 3 personnes | 18 L, soit 2 packs | 42 L, soit 5 packs | environ 45 kg |
 | 4 personnes | 24 L, soit 3 packs | 56 L, soit 7 packs | environ 63 kg |
 
-C'est un minimum, pensé surtout pour boire. Ajoute de la marge s'il fait très chaud, si un traitement t'oblige à boire davantage ou si tu as un animal. Avec un bébé, l'eau des biberons se choisit à part : notre [kit d'urgence bébé](/manuel/kit-urgence-bebe-nourrisson) explique laquelle prendre.
+C'est un minimum, pensé surtout pour boire. Ajoute de la marge pendant une [canicule](/radar/canicule-ville-2026), si un traitement t'oblige à boire davantage ou si tu as un animal. Avec un bébé, l'eau des biberons se choisit à part : notre [kit d'urgence bébé](/manuel/kit-urgence-bebe-nourrisson) explique laquelle prendre.
 
 Un foyer plus grand, une durée différente ? Le [calculateur de stock d'eau](/outils/calculateur-stock-eau) fait la multiplication pour toi.
 
