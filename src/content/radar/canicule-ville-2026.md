@@ -1,9 +1,9 @@
 ---
-title: "Canicule en ville : ce que personne ne vous dit vraiment (et comment tenir)"
-seo_title: "Canicule 2026 : Survivre à la Chaleur en Appartement"
-description: "72 départements en rouge le 25 juin 2026 : pourquoi la ville encaisse plus mal la chaleur, et des conseils concrets et sourcés pour tenir en appartement."
+title: "Canicule en ville : comment tenir dans un appartement surchauffé"
+seo_title: "Canicule en appartement : comment garder la fraîcheur"
+description: "Volets, courants d'air, ventilateur, lieux frais : comment tenir pendant une canicule en appartement, et reconnaître un coup de chaleur à temps."
 date: 2026-07-11
-updated: 2026-10-17
+updated: 2026-12-27
 tags: ["canicule", "chaleur", "ville", "urgence", "2026", "radar"]
 rubrique: "radar"
 image: "/images/radar/canicule-ville-2026.jpg"
@@ -12,91 +12,89 @@ source: "Météo-France, Santé publique France, info.gouv.fr"
 source_url: "https://www.info.gouv.fr/actualite/canicule-conseils-et-mesures"
 ---
 
-En juin 2026, la France a vécu quelque chose d'inédit : une canicule précoce, intense, généralisée. Le 25 juin 2026, 72 départements en vigilance rouge canicule, le niveau maximal : du jamais-vu depuis la création de la vigilance canicule en 2004, selon le bilan climatique de juin 2026 de Météo-France. Et des nuits tropicales à la chaîne, sans jamais repasser sous les 20 °C. Le gouvernement a dû activer d'urgence un nouveau plan ORSEC Chaleurs extrêmes, un dispositif jusqu'ici réservé aux situations exceptionnelles.
+Le 25 juin 2026, 72 départements étaient en vigilance rouge canicule. Météo-France a compté 14 jours de vague de chaleur d'affilée, du 17 au 30, et le mois de juin le plus chaud jamais mesuré en France. En ville, la nuit n'apportait même plus de répit. Voici comment préparer ton appartement, et quoi surveiller chez toi et chez tes proches, avant le prochain épisode.
 
-Le problème : Météo-France le constate, les canicules sont devenues nettement plus fréquentes et plus intenses. Ce qui était exceptionnel revient de plus en plus souvent. Et la plupart des Français, comme leurs logements, n'y sont pas préparés.
+## Pourquoi la ville reste chaude la nuit
 
-## 2026 : la canicule n'est plus exceptionnelle
+Le béton et le goudron emmagasinent la chaleur le jour et la rendent la nuit. Il y a peu d'arbres pour faire de l'ombre, et l'air circule mal entre des immeubles serrés. C'est l'îlot de chaleur urbain. Dans une brochure sur le sujet, Météo-France montre une nuit d'août 2003 où l'écart dépassait 8 °C entre Paris et la campagne voisine.
 
-Il y a à peine 50 ans, la même canicule de juin 2026 aurait affiché 3,5 °C de moins. Ce chiffre résume à lui seul pourquoi les records tombent les uns après les autres. Le changement climatique rend les canicules plus fréquentes, plus longues et plus intenses.
+Le corps récupère mal quand la nuit reste chaude, et la fatigue s'accumule. Un appartement sous les toits ou plein sud cumule les handicaps : tu n'y es pour rien, mais tu peux limiter les dégâts.
 
-En juillet 2026, face à la répétition des vagues de chaleur, le gouvernement a dévoilé une première version de son nouveau plan ORSEC Chaleurs extrêmes. Le but : faire agir de concert tous les acteurs publics face à des épisodes aussi violents.
+## Garder l'appartement frais : le programme de la journée
 
-Traduction concrète pour un citoyen ordinaire : l'État s'organise. Mais dans les premières heures d'un épisode caniculaire, vous êtes seul avec votre appartement, vos voisins vulnérables, et ce que vous avez préparé, ou pas.
+| Moment | Ce que tu fais |
+|---|---|
+| Tôt le matin | Aère en grand tant qu'il fait plus frais dehors que dedans |
+| Dès que le soleil touche une vitre | Ferme volets, stores et rideaux de ce côté |
+| Quand il fait plus chaud dehors | Ferme les fenêtres. Exception : côté ombre, si tu peux créer un courant d'air |
+| Après-midi | N'utilise ni four ni plaques : repas froids |
+| Quand l'air extérieur redevient plus frais | Ouvre tout, des deux côtés du logement si possible |
 
-## L'îlot de chaleur urbain : pourquoi la ville tue plus que la campagne
+Le repère à suivre est l'écart entre l'intérieur et l'extérieur, pas l'heure. Deux [thermomètres](https://www.amazon.fr/s?k=thermometre+interieur&tag=survivalix31-21), un dedans et un dehors à l'ombre, t'évitent de deviner.
 
-L'îlot de chaleur urbain, c'est l'écart de température nocturne entre la ville, plus chaude, et la campagne alentour, plus fraîche. Trop bétonnée, la ville part avec un handicap : des sols qui retiennent peu d'eau, peu d'arbres pour faire de l'ombre, des matériaux comme le béton ou le goudron qui emmagasinent la chaleur, et des bâtiments si serrés que l'air circule mal.
+Un linge humide suspendu devant une fenêtre ouverte côté ombre aide aussi à rafraîchir la pièce.
 
-Résultat : en pleine canicule, une ville peut être 5 à 8°C plus chaude que la campagne alentour la nuit. Et c'est la nuit qui tue, quand le corps n'a pas le temps de récupérer entre deux journées de chaleur intense.
+## Le ventilateur : utile, jusqu'à un certain point
 
-Les vraies solutions sont structurelles et collectives. Exiger d'un locataire coincé dans un studio sous les toits qu'il « gère bien » 40 °C, c'est lui mettre sur le dos les failles d'un système qui n'a jamais été pensé pour ce climat.
+Il ne refroidit pas l'air : il aide la sueur à s'évaporer. Mouille-toi la peau avant de t'asseoir devant, et place un pain de glace ou un sac de glaçons devant l'appareil.
 
-C'est dit. Maintenant voilà ce qu'on peut faire, à titre individuel, dans l'attente que les villes s'adaptent.
+L'Organisation mondiale de la santé recommande de ne l'utiliser que si la température de la pièce est inférieure à 40 °C. Au-dessus, il peut réchauffer le corps. Dans une pièce très chaude, il ne remplace jamais quelques heures dans un lieu frais.
 
-## Les gestes qui sauvent (vraiment)
+## Prendre soin de son corps
 
-Pas les conseils génériques qu'on ressort chaque été. Les gestes qui font réellement la différence.
+- **Bois régulièrement**, avant d'avoir soif. Limite le café, le thé et les sodas, et évite l'alcool, qui favorise la déshydratation.
+- **Mouille-toi le visage et les avant-bras** plusieurs fois par jour.
+- **Prends des douches à température ambiante**, ni froides ni chaudes, comme le recommande le ministère de la Santé.
+- **Mange assez**, même sans appétit : crudités, fruits, soupes froides.
+- **Reste à l'intérieur ou dans un lieu frais aux heures les plus chaudes**, et repousse les sorties à la fin de la journée. Pas d'effort physique intense entre 12 h et 18 h.
 
-**Boire avant d'avoir soif.** Au moins 1,5 à 2 litres d'eau par jour, même sans soif. Et pensez à rappeler aux personnes âgées de boire régulièrement : elles sentent moins la soif. La sensation de soif est un signal tardif : en canicule, quand vous avez soif, vous êtes déjà légèrement déshydraté.
+**Tu prends un traitement ?** Certains médicaments gênent l'adaptation du corps à la chaleur. Demande conseil à ton médecin ou à ton pharmacien, et n'arrête rien de ta propre initiative.
 
-**Éviter l'alcool.** L'alcool est diurétique : il vous fait perdre de l'eau. Une bière fraîche en terrasse semble logique par 38°C. C'est contre-productif.
+## Quand l'appartement devient trop chaud
 
-**Les heures à éviter absolument.** Évitez de sortir entre 12 h et 16 h. Et si la chaleur devient extrême, restez à l'abri et ne mettez le nez dehors qu'aux heures les plus fraîches.
+Si ton logement ne redescend plus la nuit, pars quelques heures : bibliothèque, cinéma, supermarché, piscine, ou chez un proche mieux logé. Ta mairie peut t'indiquer les lieux climatisés ouverts au public.
 
-**Se mouiller, pas se doucher froid.** Douche ou bain frais (pas froid), 2 à 3 fois par jour. Une douche trop froide provoque une vasoconstriction : le corps se ferme pour retenir la chaleur, l'effet inverse de ce qu'on cherche. Tiède est plus efficace que froid.
+Depuis juillet 2026, le plan ORSEC « chaleurs extrêmes » prévoit aussi des centres de protection dans chaque département. Le Gouvernement l'a présenté le 2 juillet et activé pour la première fois le 10 juillet, dans les départements en vigilance rouge. L'ouverture des centres dépend du préfet : la consigne locale est à chercher auprès de la préfecture ou de la mairie. Pour savoir ce que veut dire chaque couleur, lis notre guide de la [vigilance météo](/radar/vigilance-meteo-comprendre-systeme-alertes).
 
-**Mouiller ses poignets et son cou.** Les zones où les vaisseaux sanguins sont proches de la peau (poignets, tempes, cou, creux des coudes) : y passer de l'eau fraîche rafraîchit le sang qui circule. Simple, efficace, zéro équipement.
+## Coup de chaleur : les signes qui imposent d'appeler le 15
 
-## Votre appartement : le transformer en refuge frais
+- Une température corporelle **au-dessus de 39 °C**, une peau chaude, rouge et sèche
+- Des maux de tête intenses, des vertiges, des nausées
+- Des propos incohérents, une démarche instable, un comportement inhabituel
+- Une perte de connaissance
 
-La stratégie contre-intuitive qui fonctionne : fenêtres fermées toute la journée, grandes ouvertes la nuit, quand l'air extérieur se rafraîchit. L'instinct est d'ouvrir pour faire entrer de l'air. En canicule, l'air extérieur est plus chaud que l'air intérieur : ouvrir les fenêtres en journée revient à chauffer l'appartement.
+Un seul de ces signes après une exposition à la chaleur suffit pour appeler le **15** ou le **112**. Une peau encore moite n'exclut pas le coup de chaleur.
 
-**Le protocole efficace :**
-- Dès le lever du soleil : volets et rideaux fermés côté soleil levant
-- Journée : tout fermé, rideaux épais ou draps sombres sur les fenêtres exposées
-- Dès que l'air extérieur passe sous la température intérieure (souvent après 22h) : tout ouvrir en grand, créer un courant d'air
+**En attendant les secours :**
 
-Appartement sous les toits, maison mal isolée, chambre plein sud : pendant une canicule, ces logements peuvent devenir dangereux. Si votre logement dépasse régulièrement les 35°C malgré toutes les précautions, ne restez pas. Identifiez en avance un lieu frais accessible : bibliothèque municipale, supermarché, cinéma, musée. Dans chaque département, le gouvernement recense des centres de protection : des lieux frais, accessibles à tous, ouverts selon les vigilances Météo-France.
+1. Installe la personne à l'ombre, dans l'endroit le plus frais possible.
+2. Déshabille-la et asperge-la d'eau, ou couvre-la de linges humides.
+3. Évente-la ou crée un courant d'air.
+4. Ne lui donne à boire que si elle est bien consciente. Pas d'aspirine ni de paracétamol : ces médicaments ne traitent pas le coup de chaleur et peuvent aggraver son état.
+5. Si elle ne répond plus, suis les consignes du 15 et nos [gestes de premiers secours](/manuel/premiers-secours-gestes-qui-sauvent).
 
-**Un ventilateur ne refroidit pas l'air.** Il déplace l'air, ce qui accélère l'évaporation de la sueur et crée une sensation de fraîcheur. Au-delà de 40°C, un ventilateur peut devenir contre-productif en soufflant de l'air plus chaud que la température corporelle. Un ventilateur + un bol d'eau froide ou de glaçons devant = refroidissement par évaporation, beaucoup plus efficace.
+## Les proches à appeler chaque jour
 
-## Les personnes à risque : qui surveiller en priorité
+Les personnes de plus de 65 ans ressentent moins la soif et la chaleur. Les nourrissons se déshydratent en quelques heures. Les femmes enceintes, les malades chroniques et les personnes qui travaillent dehors sont aussi plus exposées.
 
-Le coup de chaleur, c'est l'hyperthermie dans sa forme la plus grave : le corps n'arrive plus à réguler sa température, qui peut passer au-dessus de 40 °C. Urgence vitale.
+Au téléphone, évite le « ça va ? », auquel tout le monde répond oui. Demande plutôt :
 
-Les personnes les plus vulnérables : personnes âgées (moins bonne régulation thermique, sensation de soif atténuée), nourrissons et jeunes enfants, personnes souffrant de maladies cardiovasculaires ou respiratoires, personnes sous certains médicaments (diurétiques, bêtabloquants, antidépresseurs).
+- Il fait combien chez toi, là, maintenant ?
+- Qu'est-ce que tu as bu depuis ce matin ?
+- Tu as dormi cette nuit ?
+- Tu peux aller où cet après-midi ?
 
-Garder un œil sur les plus fragiles : appeler régulièrement les proches âgés, vérifier la température chez eux. Un appel quotidien à un parent âgé qui vit seul peut littéralement sauver une vie. La canicule de 2003 a tué parce que des personnes âgées sont restées seules, sans contact, dans des appartements qui dépassaient les 40°C.
+Une réponse confuse ou inhabituelle doit t'alerter. Si tu ne peux pas passer, demande à un voisin.
 
-**Le numéro canicule :** le numéro vert "Canicule info service" est réactivé chaque été par le gouvernement. Gratuit, disponible en journée, pour toute question ou signalement.
+Pour une question qui n'est pas urgente, Canicule info service répond au **0 800 06 66 66** pendant les épisodes de chaleur, tous les jours de 9 h à 19 h, gratuitement.
 
-## Le coup de chaleur : reconnaître et agir vite
+## À faire avant juin
 
-Ce qui doit alerter : plus de 40 °C de température corporelle, peau rouge et sèche (la personne ne transpire plus), confusion, violents maux de tête, nausées, parfois perte de connaissance. Au moindre doute, appelez tout de suite le 15 (SAMU). En attendant les secours : allongez la personne au frais, mouillez-la généreusement d'eau fraîche sur tout le corps et faites-lui de l'air. C'est le geste le plus important.
+1. **Inscris tes proches âgés, isolés ou handicapés au registre de leur commune.** La mairie les contacte pendant les fortes chaleurs. L'inscription est ouverte toute l'année.
+2. **Repère deux lieux frais** proches de chez toi, avec leurs horaires d'été et du dimanche.
+3. **Occulte les vitres exposées** : volets, stores extérieurs ou film anti-chaleur. Si tu es locataire, demande l'accord du propriétaire avant toute installation fixe.
+4. **Prépare une [réserve d'eau](/manuel/stocker-eau-appartement)**, et de quoi tenir si [la chaleur fait sauter le courant](/radar/canicule-reseau-electrique-2026).
 
-La distinction cruciale à connaître :
+Le registre ne prend qu'un appel à la mairie. Commence par lui.
 
-**Coup de chaleur** (urgence vitale) : peau sèche et chaude, confusion, température > 40°C → appel 15 immédiat.
-
-**Épuisement par la chaleur** (sérieux mais non vital immédiatement) : transpiration abondante, fatigue intense, nausées, crampes → repos à l'ombre, hydratation, surveillance.
-
-Si le doute existe entre les deux : appelez le 15. Mieux vaut un appel inutile qu'une urgence non prise en charge.
-
-## Ce qu'il faut préparer avant la prochaine canicule
-
-Une nouvelle canicule viendra : voici de quoi être prêts.
-
-**À faire maintenant :**
-
-Identifiez les lieux frais accessibles près de chez vous (bibliothèque, cinéma, centre commercial) et notez leurs horaires. En cas de canicule sévère, ces lieux peuvent devenir des refuges officiels.
-
-Achetez un [thermomètre intérieur](https://www.amazon.fr/s?k=thermometre+interieur&tag=survivalix31-21). Vous ne pouvez pas gérer ce que vous ne mesurez pas. Un appartement qui semble "chaud" peut être à 32°C ou à 42°C, et la différence est critique.
-
-Constituez un stock d'eau suffisant : minimum 2L par personne et par jour. En canicule sévère, les rayons peuvent se vider rapidement. Notre guide pour [stocker de l'eau en appartement](/manuel/stocker-eau-appartement) vous explique comment faire.
-
-Si vous avez des proches âgés ou vulnérables dans votre entourage : créez dès maintenant un protocole d'appel quotidien pour les périodes de vigilance orange et rouge. Un simple accord suffit : on s'appelle tous les jours jusqu'à la fin de l'épisode.
-
----
-
-*Sources : Météo-France (dont le « Bilan climatique de juin 2026 »), Santé publique France, info.gouv.fr, "Canicule, conseils et mesures" (juillet 2026), ministère de l'Intérieur, ELSAN, Greenly, adaptation-changement-climatique.gouv.fr.*
+*Sources : Météo-France (« Bilan climatique de juin 2026 », brochure sur l'îlot de chaleur urbain) ; ministère de la Santé et Santé.fr (« Fortes chaleurs et canicule : se protéger et protéger ses proches », « Tout savoir sur le coup de chaleur ») ; Service Public, conseils de l'Ademe pour le logement (mai 2026) ; Santé publique France ; info.gouv.fr (« Canicule : conseils et mesures ») ; Organisation mondiale de la santé (ventilateurs).*
