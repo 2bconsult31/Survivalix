@@ -3,7 +3,7 @@ title: "Vague de grand froid : ce que change la vigilance, et ce qu'il faut fair
 seo_title: "Grand froid : ce que change la vigilance, les bons gestes"
 description: "Veille grand froid jusqu'au 31 mars : ce que change une vigilance orange ou rouge de Météo-France, et les gestes officiels chez soi et dehors pour se protéger."
 date: 2026-12-10
-updated: 2026-12-10
+updated: 2027-01-01
 tags: ["grand-froid", "vigilance", "hiver", "meteo", "radar"]
 rubrique: "radar"
 image: "/images/radar/vague-grand-froid-vigilance.jpg"
@@ -52,7 +52,7 @@ Les signes d'alerte de l'hypothermie sont discrets au début : chair de poule, f
 
 ## En voiture : seulement si c'est indispensable
 
-Avec de la neige ou du verglas, la consigne officielle est de ne prendre la voiture qu'en cas d'obligation forte, après avoir vérifié l'état des routes sur Bison Futé. Si tu pars, préviens un proche de ton trajet et emporte de quoi attendre : boissons chaudes en thermos, couvertures, vêtements chauds, médicaments habituels, téléphone chargé. Si tu dois dégager la voiture, ne laisse pas tourner le moteur et vérifie que le pot d'échappement n'est pas bouché par la neige. Notre liste pour la [trousse de secours de voiture](/manuel/trousse-secours-voiture) complète l'équipement, et si la serrure résiste le matin, voici comment [débloquer une serrure gelée](/atelier/serrure-gelee-debloquer) sans rien casser.
+Avec de la neige ou du verglas, la consigne officielle est de ne prendre la voiture qu'en cas d'obligation forte, après avoir vérifié l'état des routes sur Bison Futé. Si tu pars, préviens un proche de ton trajet et emporte de quoi attendre : boissons chaudes en thermos, couvertures, vêtements chauds, médicaments habituels, téléphone chargé. Si tu te retrouves coincé, notre guide [bloqué en voiture par la neige](/manuel/bloque-voiture-neige) explique comment tenir la nuit. Si tu dois dégager la voiture, ne laisse pas tourner le moteur et vérifie que le pot d'échappement n'est pas bouché par la neige. Notre liste pour la [trousse de secours de voiture](/manuel/trousse-secours-voiture) complète l'équipement, et si la serrure résiste le matin, voici comment [débloquer une serrure gelée](/atelier/serrure-gelee-debloquer) sans rien casser.
 
 ## Les voisins et les personnes à la rue
 

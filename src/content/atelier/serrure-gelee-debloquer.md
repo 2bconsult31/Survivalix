@@ -66,7 +66,7 @@ Une serrure gèle parce que de l'eau y est entrée. Deux habitudes limitent les 
 - avant l'hiver, injecte un lubrifiant spécial serrure dans les barillets de la voiture, du portail et de la boîte aux lettres, en suivant la notice du produit ;
 - après un lavage de voiture ou une grosse pluie suivie d'une nuit froide, laisse les portières ouvertes quelques minutes pour que les joints sèchent, puis passe un chiffon sec dessus.
 
-Garde aussi dans la voiture de quoi attendre au chaud si tu restes bloqué sur la route : notre liste pour la [trousse de secours de voiture](/manuel/trousse-secours-voiture) et le guide pour [affronter une panne de chauffage](/manuel/panne-chauffage-hiver-que-faire) à la maison complètent l'équipement d'hiver.
+Garde aussi dans la voiture de quoi attendre au chaud si tu restes bloqué sur la route : notre guide [bloqué en voiture par la neige](/manuel/bloque-voiture-neige) et le guide pour [affronter une panne de chauffage](/manuel/panne-chauffage-hiver-que-faire) à la maison complètent l'équipement d'hiver.
 
 Ce soir, glisse un dégivrant pour serrure dans ton sac ou ta boîte aux lettres : demain matin, c'est là que tu le chercheras, pas dans la voiture.
 

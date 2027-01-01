@@ -3,7 +3,7 @@ title: "La trousse de secours voiture : ce qui la différencie de celle de la ma
 seo_title: "Trousse de secours voiture : contenu et où la ranger"
 description: "Triangle, gilet, trousse de secours : ce qui est obligatoire en France, ce qui est conseillé, et pourquoi le coffre n'est pas toujours le bon endroit."
 date: 2025-05-21
-updated: 2026-10-17
+updated: 2027-01-01
 tags: ["voiture", "urgence", "sante", "debutant"]
 rubrique: "manuel"
 image: "/images/articles/trousse-secours-voiture.jpg"
@@ -38,6 +38,8 @@ Au-delà du strict minimum légal (triangle + gilet), voici ce qui a vraiment sa
 - Un briquet ou des allumettes, rangés loin de toute source de chaleur directe (un briquet peut représenter un risque en cas de surchauffe extrême)
 
 **Ce qu'il vaut mieux éviter de laisser en permanence**, surtout en été : tout médicament sensible à la chaleur, les bouteilles d'eau en plastique (la chaleur n'arrange ni le goût ni le plastique : mieux vaut les renouveler souvent), et l'électronique (batteries externes, téléphones de secours) dont les batteries lithium vieillissent mal quand elles cuisent au soleil.
+
+L'hiver, ajoute de quoi attendre plusieurs heures : la liste est dans notre guide [bloqué en voiture par la neige](/manuel/bloque-voiture-neige).
 
 ## Où ranger concrètement
 
