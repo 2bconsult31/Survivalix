@@ -1,73 +1,106 @@
 ---
-title: "Kit d'urgence bébé et nourrisson : ce que le kit standard ne couvre pas"
-seo_title: "Kit d'urgence bébé : ce que le kit 72h ne prévoit pas"
-description: "La liste officielle du kit 72h prévoit petits pots et lait infantile, et c'est à peu près tout. Voici comment compléter ton kit par âge, du biberon au stock."
+title: "Kit d'urgence bébé et nourrisson : lait, eau, couches, les quantités pour 72 heures"
+seo_title: "Kit d'urgence bébé : lait, eau et couches pour 72 h"
+description: "Combien de lait, d'eau et de couches prévoir pour un bébé pendant 72 h ? Les quantités par âge, le biberon sans électricité et les gestes contre le froid."
 date: 2026-08-13
-updated: 2026-12-11
+updated: 2027-01-01
 tags: ["kit urgence", "bébé", "nourrisson", "biberon", "manuel"]
 rubrique: "manuel"
 image: "/images/articles/kit-urgence-bebe-nourrisson.jpg"
 image_alt: "Illustration vintage d'une mère portant son bébé en écharpe à côté d'un kit d'urgence ouvert contenant biberons, couverture et trousse de secours"
 ---
 
-Le kit d'urgence 72h recommandé par la Sécurité civile tient sur une infographie. Radio à piles, trousse de premiers secours, conserves, vêtements chauds, couverture de survie, lampe de poche, papiers dans une pochette étanche. Un poste entier de la liste officielle est consacré à la nourriture non périssable, et le bébé y apparaît en trois mots, glissés entre parenthèses : « petits pots bébé ». Le guide « Tous responsables » du SGDSN (2025) ajoute le lait infantile 1er âge prêt à l'emploi. Pour le reste (eau du biberon, couches, change), c'est à toi de construire le module bébé.
+Ton bébé de trois mois boit cinq biberons par jour. Le courant est coupé, l'eau du robinet est déclarée non potable, et la boîte de lait est au quart. Combien de temps tiens-tu ?
 
-La liste officielle vise un foyer générique, sans détailler chaque profil. Mais si tu as un nourrisson à la maison, ces quelques mots ne suffisent pas à couvrir ce qui change vraiment. Un bébé invalide d'un coup trois des quatre piliers du kit standard : l'eau qu'il faut mesurer et sécuriser pour un biberon, l'alimentation qui dépend de son âge et pas d'une boîte de conserve, et la gestion de la chaleur, radicalement différente pour un petit corps qui perd sa chaleur bien plus facilement qu'un adulte. Le kit pour adulte reste valable. Il lui faut simplement un module bébé à côté, préparé à l'avance.
+La liste officielle du kit d'urgence ne répond pas à cette question. Elle mentionne les petits pots, et le guide « Tous responsables » du SGDSN y ajoute le lait 1er âge prêt à l'emploi. Voici de quoi calculer le reste. Cette réserve vient en plus du [kit 72 h](/manuel/kit-urgence-72h) des adultes.
 
-## Ce qu'un bébé change dans un kit déjà prêt
+## Combien de lait et d'eau pour 72 heures ?
 
-Un adulte peut tenir 72 heures sur des conserves et de l'eau embouteillée sans y penser deux fois. Un nourrisson non. Son alimentation dépend d'un dosage précis, d'une eau dont la composition compte, et d'un intervalle de temps court entre préparation et consommation. Il perd sa chaleur plus facilement qu'un adulte, et il ne peut ni bouger pour se réchauffer ni te dire qu'il a froid, ce qui change complètement la logique du matériel « chaleur » du kit classique. Et son hygiène (couches, change, lavage) n'a pas d'équivalent dans le sac standard.
+Les volumes par jour sont les repères moyens de mpedia, le site des pédiatres de ville. La colonne de droite est notre calcul : le haut de la fourchette, multiplié par trois jours.
 
-Le bon réflexe : ajouter un module séparé plutôt qu'une copie miniature du kit adulte, pensé pour l'âge exact du bébé au moment où tu le prépares, car ce qu'il faut à 2 mois n'a presque rien à voir avec ce qu'il faut à 18 mois. Notre [générateur de kit 72h](/outils/generateur-kit-72h) le fait pour toi : indique l'âge du bébé, il ajoute le module adapté à ta checklist.
+| Âge | Biberons par jour | Lait par jour | À prévoir pour 72 h |
+|---|---|---|---|
+| 0 à 1 mois | 6 à 8 | 420 à 720 ml | 2,2 litres |
+| 1 à 2 mois | 5 à 7 | 540 à 840 ml | 2,5 litres |
+| 2 à 4 mois | 5 à 6 | 600 à 900 ml | 2,7 litres |
+| 4 à 6 mois | 4 à 5 | 720 ml à 1 litre | 3 litres |
+| 6 à 12 mois | 3 à 4 | 500 à 800 ml | 2,4 litres, plus les repas |
 
-## Le kit selon l'âge
+Ce sont des moyennes, pour un bébé né à terme. **Si le tien boit plus, ou s'il a été prématuré, pars de ses quantités à lui** et demande l'avis de son médecin. Ajoute un jour de marge si tu peux.
 
-**0-6 mois, allaité.** Le plus simple sur le papier : pas de préparation, pas d'eau à gérer, le lait est toujours prêt. Mais l'allaitement dépend de l'état de la mère : une mère épuisée, mal hydratée ou séparée de son bébé peut avoir du mal à allaiter comme d'habitude, même si, une fois l'allaitement bien installé, le manque de lait reste rare d'après Santé publique France. Prévois quand même une solution de secours : une petite quantité de lait infantile 1er âge en poudre, au cas où.
+Pour le lait en poudre, compte une mesurette rase pour 30 ml d'eau. Trois litres demandent donc 100 mesurettes : vérifie sur l'étiquette combien la boîte en contient. **Respecte toujours ce dosage**, même si la réserve baisse. Un biberon allongé à l'eau nourrit mal le bébé et peut le mettre en danger.
 
-**0-6 mois, au biberon.** C'est le profil le plus exigeant du kit. Il faut du lait en poudre 1er âge en quantité suffisante pour 72 heures (calcule à partir du nombre de biberons par jour indiqué sur la boîte pour l'âge de ton bébé, puis ajoute de la marge ; le guide du SGDSN cite aussi le lait 1er âge liquide prêt à l'emploi, pratique quand l'eau manque), une eau adaptée réservée exclusivement à cet usage, et des biberons stériles ou un moyen de les nettoyer sans eau chaude courante. C'est ce profil qui structure la suite de cet article.
+Prends le lait qu'il boit déjà. Une crise est un mauvais moment pour en changer.
 
-**6-12 mois, diversifié.** L'alimentation s'élargit : petits pots, compotes, céréales infantiles. Garde quand même une réserve de lait, beaucoup de bébés à cet âge en dépendent encore en complément.
+## Poudre ou lait liquide ?
 
-**12-24 mois.** Le plus proche du kit adulte : petits pots et conserves adaptées font l'affaire. Le point de vigilance se déplace vers l'hygiène et le confort : un doudou, un jeu, un vêtement chaud en plus.
+| Critère | Poudre | Liquide prêt à l'emploi |
+|---|---|---|
+| Besoin d'eau | Oui, adaptée aux nourrissons | Non |
+| Place et poids | Faibles | Élevés |
+| Meilleur usage | Rester chez soi avec de l'eau sûre | Départ, ou eau coupée |
 
-Dans les quatre cas, une constante : vérifie l'âge réel de ton enfant avant de figer le contenu du sac, et pas l'âge qu'il avait quand tu l'as préparé.
+Le plus solide est de panacher : du liquide pour les 24 premières heures, de la poudre pour la suite.
 
-## Préparer un biberon quand l'eau et l'électricité ne suivent plus
+**Et si tu allaites ?** Continue, c'est la solution qui demande le moins de matériel. Pense à ta propre réserve d'eau et de nourriture. Garde une petite quantité de lait 1er âge si une séparation est possible, après en avoir parlé à ta sage-femme ou à ton médecin.
 
-C'est le point technique qui fait la différence entre un kit qui rassure et un kit qui fonctionne vraiment. Les repères qui suivent s'appuient sur l'ANSES (l'agence nationale de sécurité sanitaire de l'alimentation) et sur l'Assurance maladie.
+## Préparer un biberon sans électricité
 
-L'eau du robinet peut servir pour un biberon, à condition de la prendre froide, de la laisser couler un moment avant, et de te méfier des vieux immeubles où traînent encore des canalisations en plomb (ta mairie peut te dire ce que vaut ton eau). En cas de doute ou de coupure du réseau, passe à une eau en bouteille portant la mention « convient pour la préparation des aliments des nourrissons » ; une fois entamée, frigo et 24 heures maximum. Ne prends jamais une eau filtrée par une carafe : l'ANSES la déconseille pour les biberons, car l'eau filtrée à la maison peut se charger en microbes.
+1. **Lave-toi les mains**, ou utilise une solution hydroalcoolique si l'eau manque.
+2. **Choisis l'eau.** Une bouteille portant la mention « convient à l'alimentation des nourrissons » est le choix le plus sûr en crise. L'eau du robinet convient si elle est déclarée potable : froide, après l'avoir laissée couler. Jamais d'eau de carafe filtrante, déconseillée par l'Anses pour les biberons.
+3. **Verse l'eau, puis la poudre**, sans tasser la mesurette.
+4. **Donne-le à température ambiante.** Le chauffer n'est pas nécessaire. Pas de micro-ondes, qui crée des points brûlants, et pas de réchaud dans la maison, à cause du [monoxyde de carbone](/manuel/monoxyde-carbone-logement).
+5. **Jette ce qui reste au bout d'une heure.**
 
-Le biberon se prépare dans l'idéal juste avant la tétée. Si tu dois le préparer à l'avance (coupure prolongée, sortie forcée), ça doit rester exceptionnel : range-le au fond du réfrigérateur, à 4 °C maximum (jamais dans la porte), et seulement si ton frigo tient encore le froid. Donne-le le plus vite possible, et une fois sorti du frigo, dans l'heure. À température ambiante sans réfrigération possible, le délai tombe à une heure également : au-delà, jette-le, ne le reconserve pas.
+**Le piège, c'est la bouteille ouverte.** Une eau pour biberons entamée se garde 24 heures au maximum, et au réfrigérateur. Sans frigo, achète de petits formats de 33 ou 50 cl plutôt que des bouteilles d'un litre et demi.
 
-Le micro-ondes est à éviter dans tous les cas, coupure ou pas : la chaleur se répartit mal et crée des points brûlants qui ne se voient pas de l'extérieur. Bonne nouvelle : un biberon de lait infantile peut se donner à température ambiante, le chauffer n'est utile que s'il sort du réfrigérateur (Ameli, ANSES). Et pendant une coupure, jamais de réchaud de camping à l'intérieur pour faire un bain-marie : risque d'intoxication au monoxyde de carbone. Pour le nettoyage sans lave-vaisselle, un écouvillon et de l'eau chaude savonneuse suffisent ; la stérilisation systématique n'est pas nécessaire en usage domestique courant, selon les mêmes recommandations.
+Prépare les biberons un par un. Pour la vaisselle, prévois un écouvillon, du liquide vaisselle, une réserve d'eau séparée et au moins trois biberons propres d'avance. Stériliser n'est pas nécessaire à la maison pour un bébé en bonne santé, si le matériel est bien lavé.
 
-## La chaleur, le vrai risque chez le nourrisson
+## Après 6 mois : les repas
 
-Le kit adulte standard inclut une couverture de survie. Ne la pose jamais directement sur un bébé. Les autorités de santé sont claires : rien ne doit pouvoir recouvrir le visage d'un nourrisson, qui ne sait pas repousser seul ce qui le gêne. Une feuille de plastique fin qui glisse et ne laisse pas passer l'air, c'est exactement ce qu'il faut tenir loin de son nez.
+Compte ses repas d'une journée normale, multiplie par trois et prends des petits pots qu'il connaît déjà, en portions d'un seul repas : un pot ouvert se conserve mal sans frigo. Ajoute des cuillères et deux bavoirs. Pas de [barres énergétiques](/cantine/barres-energetiques-sans-cuisson) au miel : l'Anses déconseille le miel avant un an.
 
-À l'intérieur, pendant une [coupure de chauffage](/manuel/panne-chauffage-hiver-que-faire), la chaleur d'un adulte tout contre lui aide bébé à rester au chaud. Dehors par grand froid, en revanche, Ameli et le site 1000 premiers jours déconseillent le porte-bébé : immobile, l'enfant risque l'hypothermie et des gelures aux membres. Pour une évacuation dans le froid, mieux vaut une poussette ou un landau où il peut bouger, bien couvert. Complète avec plusieurs couches de vêtements superposées plutôt qu'un seul gros pull, et couvre bien sa tête, ses mains et ses pieds. Peau froide, rougeurs, bébé anormalement mou ou engourdi : chez l'enfant, ce sont les signaux de refroidissement à prendre au sérieux.
+## Le garder au chaud, sans danger
 
-## Hygiène et couches : les quantités réelles pour 72h
+**À l'intérieur**, superpose des couches fines, puis la gigoteuse. Une couverture, même de survie, ne va jamais dans son lit : elle peut recouvrir son visage. Si la pièce refroidit malgré tout, porte-le contre toi, visage dégagé, sans t'endormir avec lui. Notre guide de la [panne de chauffage](/manuel/panne-chauffage-hiver-que-faire) explique quoi demander au propriétaire.
 
-Les besoins varient fortement selon l'âge et d'un bébé à l'autre. Pour un kit 72h, le plus fiable reste ton propre compteur : note combien de couches ton bébé utilise sur une journée ordinaire, multiplie par trois et ajoute une bonne marge, plutôt qu'un stock pile-poil.
+**Dehors par grand froid**, Ameli et le site 1000 premiers jours déconseillent le porte-bébé : l'enfant y reste immobile et se refroidit. Préfère une poussette ou un landau, avec la tête, les mains et les pieds couverts.
 
-Ajoute des lingettes ou un lot de gants de toilette lavables si l'eau vient à manquer, une crème pour l'érythème fessier, et un sac étanche pour isoler les couches usagées si l'évacuation des déchets est perturbée. Ces quantités sont des repères de planification, pas des règles absolues : adapte-les à ton bébé, pas l'inverse.
+**S'il semble refroidi** (peau froide, mou, endormi de façon inhabituelle), prends sa température. Sous 36,5 °C, mpedia conseille de le mettre en peau à peau contre toi, couvert, la tête protégée, et de demander rapidement un avis médical. Pas de bouillotte contre lui, à cause du risque de brûlure. **Appelle le 15 tout de suite** s'il est inconscient, très difficile à réveiller, s'il refuse de téter ou respire lentement ou irrégulièrement.
 
-## Santé et papiers
+## Couches, santé et papiers : la liste
 
-Glisse une copie du carnet de santé, ou une photo à jour sur ton téléphone, en complément papier si possible. Ajoute les ordonnances en cours et un thermomètre électronique : avant 2 ans, la HAS et Ameli considèrent la prise rectale comme la référence, l'aisselle venant en second choix. Les modèles frontaux sont pratiques, mais un peu de sueur ou un courant d'air peut fausser leur mesure.
+- **Couches** : compte celles d'une journée ordinaire, multiplie par quatre. Le quatrième jour sert de marge.
+- **Change** : lingettes, crème pour le siège, sacs fermés pour les couches sales.
+- **Vêtements** : deux tenues complètes, un bonnet, des chaussettes, une gigoteuse chaude.
+- **[Thermomètre électronique](https://www.amazon.fr/s?k=thermometre+electronique+bebe&tag=survivalix31-21)** et ses piles. Avant deux ans, la prise rectale est la référence.
+- **Traitements et ordonnances**, avec une copie du carnet de santé. Le paracétamol se dose selon le poids : fais noter la dose par son médecin et mets-la à jour quand il grandit.
+- **Doudou ou tétine** en double.
 
-Sur les médicaments, un point de prudence important : la dose de paracétamol chez un nourrisson se calcule au poids, pas à l'âge, et varie selon la formulation. Ne stocke jamais une dose « au cas où » sans validation de ton pédiatre ou médecin traitant. En cas de doute sur une fièvre ou un état inhabituel du bébé, l'avis médical prime toujours sur ce que dit un article, celui-ci compris.
+Avant 3 mois, une température de 38 °C ou plus impose de voir un médecin en urgence, même sans autre signe.
 
-## Le kit bébé périme plus vite que les autres
+## Quand vérifier ce kit ?
 
-Une boîte de lait en poudre entamée ne se garde qu'environ un mois (parfois moins selon le fabricant : lis l'étiquette), donc celle du kit reste fermée jusqu'au jour J. Les couches, elles, deviennent vite trop petites : un bébé qui grandit peut rendre un stock inadapté en quelques semaines. Vérifie-le bien plus souvent que le kit adulte, qui se contente d'un contrôle par an : ajuste les tailles de couches, la quantité de lait selon le rythme réel de ton enfant, et la taille des vêtements de rechange.
+À chaque changement de taille de couches. C'est le rappel le plus simple : tu verras en même temps les vêtements trop petits, le volume des biberons qui a changé et les dates du lait. Garde la boîte du kit fermée, car une boîte ouverte ne se conserve qu'environ un mois, parfois moins selon la marque.
 
-Ce module bébé complète ton [kit d'urgence 72h](/manuel/kit-urgence-72h) déjà en place, et se transporte facilement dans ton [sac d'évacuation](/manuel/sac-evacuation) si vous devez partir vite. Pour la partie eau du foyer, notre guide sur [stocker l'eau en appartement](/manuel/stocker-eau-appartement) t'aide à calculer les volumes au-delà du seul biberon. Et si un incident survient malgré tout, les [gestes de premiers secours](/manuel/premiers-secours-gestes-qui-sauvent) restent la même base, adaptée à la fragilité d'un nourrisson.
+Le plus économique est de faire tourner : tu utilises la boîte du kit, et tu la remplaces par celle que tu viens d'acheter. Si tu dois partir, tout doit tenir dans un seul sac, à côté de ton [sac d'évacuation](/manuel/sac-evacuation).
 
-Côté matériel, quelques repères concrets : du [lait infantile 1er âge en poudre](https://www.amazon.fr/s?k=lait+infantile+1er+age+poudre&tag=survivalix31-21) en format voyage pour le stock d'urgence, une eau minérale spéciale nourrissons à garder à part du reste du foyer, une gigoteuse chaude pour les nuits sans chauffage, à la place d'une couverture, et un thermomètre électronique bébé à embout souple pour une mesure fiable.
+## Questions fréquentes
 
-Revois le module bébé à chaque changement de tranche d'âge : ce stock suit la croissance de l'enfant, bien plus vite que celle du reste de la famille.
+### Que faire s'il ne reste plus de lait ?
 
-*Sources : ANSES (« Biberon : comment le préparer et le conserver ? », carafes filtrantes), Ameli (« Bien préparer un biberon », « Bien se protéger du froid », « Comment bien prendre la température ? », « Comment bien coucher un bébé ? »), HAS (« Prise en charge de la fièvre chez l'enfant »), 1000 premiers jours (« Protéger bébé des températures extrêmes »), Santé publique France (« Le Guide de l'allaitement maternel »), SGDSN (guide « Tous responsables », 2025), Enedis (consignes en cas de coupure), Sécurité civile — kit d'urgence 72h (securite-civile.interieur.gouv.fr).*
+N'attends pas le dernier biberon. Appelle une pharmacie, la maternité, la PMI ou ta mairie, et le 15 si le bébé n'a plus rien à boire. Ne remplace pas son lait par du lait de vache ou une boisson végétale : ils ne couvrent pas ses besoins.
+
+### Et avec des jumeaux ?
+
+Multiplie tout par deux, sauf le thermomètre et la crème. Marque les biberons au nom de chacun.
+
+### Peut-on faire la liste automatiquement ?
+
+Oui. Notre [générateur de kit 72 h](/outils/generateur-kit-72h) ajoute les articles du bébé selon son âge, avec des cases à cocher.
+
+---
+
+Ce soir, note le nombre de biberons et de couches de la journée. Avec ces deux chiffres, tu peux acheter la bonne quantité dès demain.
+
+*Sources : mpedia, Association française de pédiatrie ambulatoire (quantités de lait, température basse, fièvre) ; Anses (« Biberon : comment le préparer et le conserver ? », carafes filtrantes, miel) ; Ameli (« Bien préparer un biberon », « Comment bien coucher un bébé ? », « Bien se protéger du froid », fièvre de l'enfant) ; 1000 premiers jours (températures extrêmes) ; HAS (fièvre chez l'enfant) ; SGDSN (guide « Tous responsables », 2025) ; sécurité civile (kit d'urgence 72 h).*

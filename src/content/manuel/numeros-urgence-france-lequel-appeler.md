@@ -3,7 +3,7 @@ title: "Les numéros d'urgence en France : lequel appeler, et pourquoi ça compt
 seo_title: "Numéros d'urgence en France : lequel appeler ?"
 description: "15, 17, 18, 112, 114 et six autres numéros que beaucoup ignorent. Le guide complet pour savoir lequel appeler en cas d'urgence, sans hésiter une seconde."
 date: 2026-09-18
-updated: 2026-12-22
+updated: 2027-01-01
 tags: ["numeros urgence", "15", "17", "18", "112", "manuel"]
 rubrique: "manuel"
 image: "/images/articles/numeros-urgence-france-lequel-appeler.jpg"
@@ -83,6 +83,9 @@ Ne raccroche pas. Explique la situation à l'opérateur, il te redirige ou trans
 **Le 112 fonctionne-t-il sans réseau mobile du tout ?**
 Non : sans aucun réseau capté, même par un autre opérateur que le tien, aucun appel n'est possible, urgence ou pas.
 
+**Un vieux téléphone peut-il encore appeler les secours ?**
+Pas forcément. Avec l'arrêt de la 2G, puis de la 3G, certains appareils ne pourront plus joindre le 112, prévient l'Arcep. Fais vérifier le tien par ton opérateur : notre guide pour [communiquer en situation de crise](/manuel/communiquer-situation-crise) donne la question à lui poser.
+
 **Puis-je envoyer un SMS au 15, 17 ou 18 si je ne peux pas parler ?**
 Non, ces numéros ne prennent pas les SMS. Pour écrire, c'est le 114 (n'importe quelle urgence) ou le 31177 (agression dans les trains SNCF et sur le réseau RATP).
 
@@ -90,4 +93,4 @@ Non, ces numéros ne prennent pas les SMS. Pour écrire, c'est le 114 (n'importe
 
 Si une situation te met dans le doute au moment où elle arrive, le [Bunker IA](/bunker) peut t'aider à clarifier en quelques secondes lequel de ces numéros correspond à ta situation précise, y compris pour ce qui n'est pas listé ici noir sur blanc. Ensuite, écris ces numéros sur papier et glisse-les dans ton [kit d'urgence 72h](/manuel/kit-urgence-72h), puis lis nos guides sur [la communication en situation de crise](/manuel/communiquer-situation-crise) et [les gestes de premiers secours](/manuel/premiers-secours-gestes-qui-sauvent).
 
-*Sources : Service-public.fr, ministère de l'Intérieur (Ma Sécurité), Gendarmerie nationale, urgence114.fr, RATP, ministère de la Mer, 3114.fr, Assemblée nationale (question écrite n°12117).*
+*Sources : Service-public.fr, ministère de l'Intérieur (Ma Sécurité), Gendarmerie nationale, urgence114.fr, RATP, ministère de la Mer, 3114.fr, Arcep (extinction de la 2G et de la 3G, 27 novembre 2026), Assemblée nationale (question écrite n°12117).*

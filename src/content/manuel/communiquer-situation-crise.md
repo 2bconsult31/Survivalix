@@ -1,59 +1,98 @@
 ---
 title: "Communiquer en situation de crise : rester joignable quand le réseau tombe"
-seo_title: "Communiquer en crise : rester joignable sans réseau"
-description: "Quand les réseaux mobiles saturent ou tombent, voici comment rester en contact avec tes proches et savoir ce qui se passe vraiment autour de toi."
+seo_title: "Réseau coupé : comment joindre ses proches en crise"
+description: "Réseau saturé ou coupé : le SMS à envoyer, le contact relais, ce qui marche sans antenne, et le point à vérifier sur ton téléphone pour joindre le 112."
 date: 2025-02-12
-updated: 2026-10-17
+updated: 2027-01-01
 tags: ["communication", "famille", "radio"]
 rubrique: "manuel"
 image: "/images/articles/communiquer-situation-crise.jpg"
 image_alt: "Radio à manivelle et talkie-walkie posés sur une table près d'une fenêtre"
 ---
 
-Il est 22h un soir de tempête. Ta mère habite à trente kilomètres. Tu essaies de l'appeler : ça sonne dans le vide. Tu retentes. Occupé. Un texto ne part pas, la petite roue tourne indéfiniment.
+22 h, un soir de tempête. Ta mère habite à trente kilomètres, et ton appel sonne dans le vide. Tu rappelles : occupé. Avant d'essayer une troisième fois, envoie ceci :
 
-À cet instant précis, le pire, c'est de ne pas savoir.
+> Je vais bien. Je suis à la maison avec Léa. Téléphone à 60 %. Je rallume à 23 h. Pas besoin de rappeler.
 
-Cette situation se désamorce avec un peu d'organisation, sans matériel particulier : une soirée de préparation peut t'éviter des heures d'angoisse le jour où ça compte.
+Ce message répond aux quatre questions que se posent tes proches : comment tu vas, où tu es, avec qui, et quand ils auront d'autres nouvelles. Enregistre-le dès maintenant dans les notes de ton téléphone, il ne restera que les détails à changer.
 
-## Pourquoi le réseau lâche en premier
+## Pourquoi un SMS passe quand l'appel échoue
 
-Ce n'est presque jamais la tempête elle-même qui coupe ton téléphone. C'est ce qui se passe juste après.
+Un appel a besoin d'une liaison continue. Un SMS pèse très peu et peut attendre qu'un créneau se libère. Si l'envoi échoue, ton téléphone te le signale : réessaie quelques minutes plus tard, sans insister toutes les dix secondes.
 
-Deux mécanismes, la plupart du temps : les antennes-relais tournent sur une batterie de secours pensée pour encaisser une coupure brève, pas une panne qui s'éternise. Or après une tempête, le courant peut mettre des heures à revenir. Pendant la tempête Ciarán en 2023, l'Arcep rapporte qu'un opérateur a constaté que 90 % de ses antennes hors service l'étaient faute d'électricité, et non à cause du vent. Et même quand le réseau tient physiquement, il sature : des milliers de personnes essaient d'appeler en même temps au même endroit, exactement comme une route à une voie où tout le monde freine d'un coup.
+C'est aussi une consigne officielle : en cas de crise, les autorités demandent d'éviter de téléphoner, pour laisser les lignes aux secours. Un appel reste justifié si quelqu'un est en danger.
 
-Un détail qui vaut le coup d'être connu : un appel d'urgence comme le 112 peut, en principe, passer par l'antenne d'un opérateur concurrent si la tienne est hors service. Ce n'est pas une garantie absolue, puisqu'il faut qu'au moins un réseau capte dans le coin, mais c'est une bonne raison de réessayer plutôt que d'abandonner au premier échec. Pour savoir quel numéro composer selon la situation, on a fait le tri dans notre guide des [numéros d'urgence en France](/manuel/numeros-urgence-france-lequel-appeler).
+Le réseau peut aussi s'éteindre complètement, le plus souvent faute de courant. Après la tempête Ciarán, en 2023, un opérateur a constaté que 90 % de ses antennes hors service l'étaient à cause d'une panne d'électricité, rapporte l'Arcep. Les batteries de secours des antennes ne tiennent qu'un temps. Envoie donc tes nouvelles **dès le début de la coupure**, pendant que ça capte encore.
 
-Résultat concret : les appels vocaux passent mal, mais les SMS, eux, survivent souvent plus longtemps. Ils demandent beaucoup moins de bande passante et peuvent rester en file d'attente jusqu'à ce qu'un petit créneau se libère. Le réflexe à avoir n'est donc pas "insister en rappelant", mais basculer vers le texto dès les premiers signes de galère.
+## Ton téléphone peut-il encore appeler le 112 ?
 
-## Le contact hors-zone, l'idée que personne n'a
+La question se pose depuis l'arrêt de la 2G, qui devait s'achever fin 2026 en métropole. La 3G suivra entre 2028 et fin 2029. L'Arcep, le gendarme des télécoms, a alerté le 27 novembre 2026 : certains téléphones capables de téléphoner en 4G envoient encore leurs **appels d'urgence** uniquement par la 2G ou la 3G. Leur propriétaire risque de le découvrir au pire moment.
 
-Voici une astuce que la Croix-Rouge américaine glisse dans ses plans familiaux d'urgence, et qu'on croise encore rarement de ce côté de l'Atlantique : au lieu que chaque membre de la famille essaie de joindre tout le monde localement, on désigne une seule personne, qui habite loin de la zone concernée, par exemple un cousin dans une autre région ou un ami à l'autre bout du pays.
+| Ton téléphone | Ce qui l'attend |
+|---|---|
+| 2G seulement | Il ne fonctionne plus là où la 2G est éteinte |
+| 3G, ou 4G sans appels en 4G (VoLTE) | Il ne pourra plus appeler quand la 3G s'arrêtera |
+| 4G ou 5G avec VoLTE | Les appels passent, mais le 112 est à faire confirmer |
 
-Pourquoi ça marche mieux ? Parce qu'en cas de crise locale, le réseau saturé, c'est celui de la zone touchée. Un appel vers l'extérieur de cette zone a souvent plus de chances de passer qu'un appel entre deux personnes qui sont toutes les deux dans la tempête.
+Pose cette question par écrit à ton opérateur, avec le modèle exact de l'appareil : « Mon téléphone peut-il appeler les numéros d'urgence en 4G, sans la 2G ni la 3G ? » Fais-le aussi pour le vieux portable d'un parent ou celui qui dort dans la boîte à gants. N'appelle pas le 112 pour tester : tu occuperais une ligne de secours.
 
-La consigne à donner à toute la famille est simple : "En cas de coup dur, tu appelles Untel, tu lui dis que tu vas bien et où tu es. Lui centralise, et si quelqu'un d'autre appelle pour avoir des nouvelles, c'est lui qui répond."
+Si ton opérateur ne capte pas, tente quand même l'appel d'urgence : il peut passer par le réseau d'un concurrent. Pour choisir entre le 15, le 17, le 18 et le 114 par SMS, garde notre fiche des [numéros d'urgence](/manuel/numeros-urgence-france-lequel-appeler).
 
-Ça prend cinq minutes à décider un dimanche soir à table. Et ça évite que cinq personnes s'épuisent à essayer de se joindre entre elles alors qu'un seul point de passage suffirait.
+## Choisir un contact relais, loin de chez vous
 
-## Ce qui marche encore quand le réseau mobile ne marche plus
+Quand la famille est dispersée, chacun cherche à joindre tous les autres. À cinq, cela fait dix conversations à établir sur un réseau déjà encombré. Avec un relais, il suffit de cinq messages.
 
-**La [radio à piles ou à manivelle](https://www.amazon.fr/s?k=radio+manivelle+piles+urgence&tag=survivalix31-21).** Elle ne sert pas à appeler qui que ce soit, mais à recevoir les informations officielles diffusées localement. C'est l'un des canaux sur lesquels les autorités comptent quand internet et le réseau mobile sont à plat : le ministère de l'Intérieur a même signé une convention avec Radio France pour y diffuser ses messages d'alerte.
+Le principe figure dans le modèle officiel de plan familial, et la Croix-Rouge américaine le recommande aussi : une seule personne, qui habite une autre région, reçoit les nouvelles de tout le monde et les redistribue. Choisis quelqu'un de calme, qui répond à ses messages, et demande-lui son accord.
 
-**Les talkies-walkies.** Ne te fie pas trop à la portée inscrite sur l'emballage : elle est mesurée dans des conditions idéales, à vue dégagée. En ville, entre les immeubles et le béton, elle fond nettement. Pour rester en contact avec un voisin ou entre deux points d'un même quartier, ça reste redoutablement efficace et ça ne dépend d'aucune antenne.
+Donne-lui trois consignes :
 
-**Le sifflet.** Basique, mais un son aigu porte bien plus loin qu'une voix humaine si tu dois signaler ta position à des secours ou à des proches qui te cherchent.
+1. Noter l'heure et le contenu de chaque message reçu.
+2. Répondre à ceux qui demandent des nouvelles, pour que personne ne rappelle sur place.
+3. Alerter les secours si un proche dit être en danger et ne peut pas appeler lui-même.
 
-**Un point de rendez-vous physique fixé à l'avance.** Le meilleur système de communication reste parfois de ne pas avoir besoin de communiquer : si toute la famille sait que "en cas de problème, on se retrouve devant la boulangerie de la place", le téléphone devient presque accessoire.
+Son numéro va dans le [plan familial de mise en sûreté](/manuel/plan-familial-mise-en-surete), et sur une carte en papier dans chaque portefeuille. Sans batterie, personne ne se souvient d'un numéro.
 
-## Rester informé sans tomber dans la rumeur
+## Qu'est-ce qui marche encore sans réseau ?
 
-Une crise attire son lot de fausses informations, souvent relayées de bonne foi par des gens paniqués. En France, le dispositif **FR-Alert** envoie directement des alertes officielles sur les téléphones dans la zone concernée en cas de danger majeur : [inondation](/manuel/inondation-logement-que-faire), attentat, accident industriel. Il ne nécessite aucune inscription, aucune application : c'est un signal envoyé par les antennes-relais elles-mêmes, comme une notification système. Seule condition : un téléphone allumé et hors mode avion. Sur certains modèles, vérifie aussi que les « alertes d'urgence sans fil » sont activées dans les réglages.
+| Moyen | À quoi il sert | Sa limite |
+|---|---|---|
+| Point de rendez-vous fixé d'avance | Se retrouver sans se parler | Ne sert que si tout le monde le connaît |
+| Radio à piles ou à manivelle | Recevoir les consignes officielles | Ne permet pas de répondre |
+| Talkies-walkies | Parler d'un immeuble à l'autre | Portée très réduite par les murs |
+| Mot sur la porte ou chez le voisin | Dire où tu es parti, et quand | À donner au voisin plutôt qu'à afficher, à cause des cambrioleurs |
+| Sifflet | Signaler ta position aux secours | Aucun message possible |
 
-Les stations de radio locales (le réseau ici, ex-France Bleu, en tête) et les comptes officiels de la préfecture ou de la mairie restent des sources bien plus fiables qu'un message qui tourne sur un groupe WhatsApp de quartier. Une bonne règle simple : une information qui te fait peur et que tu ne peux vérifier qu'auprès de gens paniqués comme toi mérite d'attendre confirmation avant d'être relayée plus loin.
+**La [radio à piles ou à manivelle](https://www.amazon.fr/s?k=radio+manivelle+piles+urgence&tag=survivalix31-21)** est le premier achat à faire. Le ministère de l'Intérieur a signé une convention avec Radio France pour y diffuser ses messages d'alerte. Cherche la fréquence de ta station locale maintenant, et colle-la au dos de l'appareil.
 
-## Ce qu'il faut faire, concrètement, cette semaine
+**Pour les talkies-walkies**, choisis des modèles « PMR446 », utilisables sans licence. Leur puissance est limitée à 0,5 watt, et la portée annoncée sur la boîte suppose un terrain dégagé. Fais l'essai entre chez toi et chez la personne à joindre avant de compter dessus, et convenez du canal.
 
-Fais-le cette semaine. Réunis les gens avec qui tu veux rester en contact en cas de coup dur, et décidez ensemble de qui sera le contact hors-zone. Écrivez ce numéro sur un papier que chacun garde dans son portefeuille, en plus du téléphone, qui peut être à plat ou hors service. Le [plan familial de mise en sûreté](/manuel/plan-familial-mise-en-surete) réunit ce contact, le point de rendez-vous et les autres consignes sur une seule feuille à imprimer.
+## FR-Alert : reçois-tu vraiment les alertes ?
 
-*Sources : Ministère de l'Intérieur (« FR-Alert : être informé en temps réel pour mieux se protéger » ; convention avec Radio France), SGDSN (guide « Tous responsables face aux risques, agissons »), info.gouv.fr (« Se préparer à une situation d'urgence »), Arcep (note « Résilience des réseaux télécoms », 2025).*
+En cas de danger grave, les autorités peuvent faire sonner les téléphones présents dans la zone. Il n'y a ni inscription ni application. L'alerte est diffusée par les antennes, séparément des SMS, et la saturation ne la bloque pas.
+
+Trois situations t'en privent : un téléphone éteint, le mode avion, ou un appareil qui ne capte ni la 4G ni la 5G. Vérifie aussi tes réglages :
+
+- **iPhone** : Réglages, Notifications, tout en bas de l'écran.
+- **Android** : dans les réglages, cherche « alertes d'urgence ». Le nom du menu change selon la marque.
+
+Pour le reste, une information compte si elle vient de la préfecture, de la mairie ou de la radio. Un message transféré « par un ami pompier » attend d'être confirmé avant d'être partagé.
+
+## Faire durer la batterie
+
+- Baisse la luminosité et active l'économie d'énergie.
+- Coupe le Wi-Fi et le Bluetooth s'ils ne servent à rien.
+- Dans une zone sans réseau, le téléphone s'épuise à chercher une antenne. Le mode avion l'économise, mais il bloque aussi FR-Alert : ne l'active que si tu suis la radio, et rallume à heure fixe.
+- À plusieurs, gardez un seul téléphone allumé et éteignez les autres.
+
+Si la panne se prolonge, notre guide de la [coupure d'électricité longue](/manuel/coupure-electricite-longue) prend le relais pour le froid, le frigo et la lumière.
+
+## L'essai de dimanche, en 15 minutes
+
+1. Envoie le SMS type à ton futur contact relais et demande-lui de jouer le jeu.
+2. Recopie son numéro sur une carte pour chaque membre de la famille.
+3. Écris à ton opérateur pour la question du 112.
+4. Allume la radio et trouve la station locale.
+
+Si une étape coince, tu as trouvé la faille un jour où elle ne coûte rien.
+
+*Sources : Arcep (« Extinction des réseaux mobiles 3G » et recommandations du 27 novembre 2026 ; calendrier de fermeture de la 2G et de la 3G ; note « Résilience des réseaux », mai 2025 ; règles des fréquences PMR446) ; ministère de l'Intérieur (« Tout savoir sur le dispositif national FR-Alert », convention avec Radio France) ; SGDSN (guide « Tous responsables ») ; sécurité civile (plan familial de mise en sûreté) ; Croix-Rouge américaine (contact hors zone).*
